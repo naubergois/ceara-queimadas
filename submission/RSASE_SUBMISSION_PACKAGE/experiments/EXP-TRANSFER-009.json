@@ -1,0 +1,127 @@
+{
+  "experiment": "EXP-TRANSFER-009",
+  "purpose": "Month-resolved MapBiomas Fire Col.5 burned GeoTIFF vs INPE focos and CE+\u03c4* alert rates (municipality\u00d7month, Jul\u2013Dec 2024\u20132025)",
+  "synthetic": false,
+  "mapbiomas": {
+    "product": "mapbiomas_fire_collection5_monthly_burned_v1",
+    "pixel_value": "month 1-12",
+    "years": [
+      "2024",
+      "2025"
+    ],
+    "months": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "source": "https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/"
+  },
+  "n_mun_month": 720,
+  "ba_month_detected_by_focos_recall": 0.9970887918486172,
+  "focos_month_precision_vs_ba": 0.9553695955369595,
+  "correlations": {
+    "overall": {
+      "burned_ha_vs_n_focos": {
+        "rho": 0.842614452809967,
+        "pvalue": 3.5416705032169346e-195,
+        "n": 720
+      },
+      "burned_ha_vs_alert_rate_cal": {
+        "rho": 0.24282416718236874,
+        "pvalue": 0.000145167346406453,
+        "n": 240
+      }
+    },
+    "by_state": {
+      "CE": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.6661657447193333,
+          "pvalue": 1.8911843393044094e-24,
+          "n": 180
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.3299699904391652,
+          "pvalue": 0.010032048038604401,
+          "n": 60
+        }
+      },
+      "MA": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.8393434763302158,
+          "pvalue": 5.3841983765936415e-49,
+          "n": 180
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.5613248832573033,
+          "pvalue": 3.0763915646413392e-06,
+          "n": 60
+        }
+      },
+      "PI": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.778109475467426,
+          "pvalue": 8.633292461027343e-38,
+          "n": 180
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.3612599915286844,
+          "pvalue": 0.004569688411882252,
+          "n": 60
+        }
+      },
+      "TO": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.8534905960791532,
+          "pvalue": 2.865500808331746e-52,
+          "n": 180
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.11406118641979297,
+          "pvalue": 0.38552277404741425,
+          "n": 60
+        }
+      }
+    },
+    "by_year": {
+      "2024": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.8431264170216826,
+          "pvalue": 1.722255042416288e-98,
+          "n": 360
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.34437244262403477,
+          "pvalue": 0.00011743588790293378,
+          "n": 120
+        }
+      },
+      "2025": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.8329271080351376,
+          "pvalue": 5.090018871101339e-94,
+          "n": 360
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.2199117944669131,
+          "pvalue": 0.015803581385333856,
+          "n": 120
+        }
+      }
+    },
+    "state_demeaned": {
+      "burned_ha_vs_n_focos": {
+        "rho": 0.8061242977873734,
+        "pvalue": 9.126327073902576e-166,
+        "n": 720
+      },
+      "burned_ha_vs_alert_rate_cal": {
+        "rho": 0.108061755916263,
+        "pvalue": 0.09487193497801334,
+        "n": 240
+      }
+    }
+  }
+}

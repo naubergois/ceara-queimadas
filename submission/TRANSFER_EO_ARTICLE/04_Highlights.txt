@@ -1,0 +1,5 @@
+Real INPE dry seasons 2023–2025; Open-Meteo multi-source stack
+CE+τ* ΔP on MA 2025 +13.7 pp (95% CI +9.5–+18.3); holds in 2023–24
+Leakage OK; LOMO CE 0.88±0.08; top-30 stable on MA, weaker on PI/TO
+Trade-off explicit: MA FP↓ with FN↑; baseline wins on low-prevalence TO
+Hotspot prioritization protocol—not burned-area mapping

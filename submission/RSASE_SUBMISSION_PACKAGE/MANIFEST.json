@@ -1,0 +1,64 @@
+{
+  "journal": "Remote Sensing Applications: Society and Environment (Elsevier)",
+  "journal_abbrev": "RSASE",
+  "portal": "https://www.editorialmanager.com/rsase/default.aspx",
+  "alt_portal": "https://submit.elsevier.com/RSASE",
+  "article_type": "Research Article",
+  "title": "Cross-State Transfer and Threshold Calibration of a Multi-Source Near-Real-Time Municipal Fire-Alert Framework in Northeastern Brazil",
+  "date_built": "2026-09-23",
+  "abstract_words_approx": 240,
+  "pdf_words_approx": 4600,
+  "keywords": [
+    "wildfire",
+    "remote sensing",
+    "geographic transfer",
+    "threshold calibration",
+    "natural hazards",
+    "operational monitoring"
+  ],
+  "highlights": [
+    "CE\to MA/PI/TO hotspot protocol on real INPE+Open-Meteo data",
+    "Leakage check: no same-day fire_t; MA precision 76.4%\to73.4%",
+    "CE+\u03c4* trade-off: MA FP 142\to38 but FN 4\to90 (single season 2025)",
+    "\u03c4* on each target cal slice; baseline still wins on Tocantins",
+    "High-recall watchlist vs low-false-alarm queue\u2014agency choice"
+  ],
+  "related_manuscript": {
+    "id": "JAG-D-26-04609",
+    "journal": "International Journal of Applied Earth Observation and Geoinformation",
+    "status": "Under Review",
+    "note": "Different journal; operational CE fusion vs this cross-state transfer paper"
+  },
+  "plan_b": [
+    "Fire (MDPI)",
+    "International Journal of Disaster Risk Reduction",
+    "Geo-spatial Information Science"
+  ],
+  "experiments": [
+    "EXP-TRANSFER-001",
+    "EXP-TRANSFER-002",
+    "EXP-TRANSFER-003",
+    "EXP-TRANSFER-004",
+    "EXP-TRANSFER-005",
+    "EXP-TRANSFER-006",
+    "EXP-TRANSFER-007"
+  ],
+  "files": [
+    "01_Manuscript.pdf",
+    "02_LaTeX_Source.zip",
+    "03_Cover_Letter.pdf",
+    "04_Highlights.txt",
+    "05_Graphical_Abstract.png",
+    "08_Author_Statement.pdf",
+    "JOURNAL_DECISION.md",
+    "ORCID_AUTHORS.md",
+    "experiments"
+  ],
+  "improvements_round": "related-work DA+calibration; study-area spatial fig; cover letter EXP-004",
+  "pdf_pages": 27,
+  "perplexity_fit": 7.0,
+  "perplexity_verdict": "REVISE FIRST \u2192 tempered claims applied",
+  "data_integrity": "DATA_INTEGRITY.md \u2014 real INPE+Open-Meteo only; EXP-005 leakage",
+  "note": "Multi-year 2024+2025 + LOMO + leakage; real INPE only for 006",
+  "quality_round": "3 seasons 2023-25 + bootstrap dP + confusion + top-30"
+}

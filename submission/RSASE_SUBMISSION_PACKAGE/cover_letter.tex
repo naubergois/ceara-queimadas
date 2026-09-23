@@ -1,0 +1,57 @@
+% ============================================================
+% Cover Letter — Transfer EO (standalone new article) → RSASE
+% ============================================================
+\documentclass[a4paper,12pt]{letter}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\signature{Nauber Gois\\On behalf of all co-authors}
+\address{%
+  Universidade de Fortaleza (UNIFOR)\\
+  Fortaleza, Cear\'{a}, Brazil\\
+  \texttt{naubergois@gmail.com}
+}
+
+\begin{document}
+
+\begin{letter}{%
+  Editor-in-Chief\\
+  \textit{Remote Sensing Applications: Society and Environment}\\
+  Elsevier
+}
+
+\opening{Dear Editor-in-Chief,}
+
+We submit a Research Article entitled:
+
+\begin{quote}
+\textbf{Cross-State Transfer and Threshold Calibration of a Multi-Source\\
+Near-Real-Time Municipal Fire-Alert Framework in Northeastern Brazil}
+\end{quote}
+
+for consideration in \textit{Remote Sensing Applications: Society and Environment} (RSASE).
+
+\medskip
+\textbf{Why RSASE.}\
+The manuscript is an applied remote-sensing study with direct municipal use: dry-season fire-alert prioritization for civil-defense operations in northeastern Brazil. Rather than proposing a new fire detector, it answers an operational question---when a Cear\'{a}-tuned YES threshold transfers to Maranh\~{a}o, Piau\'{i}, and Tocantins, when it fails, and how cheaply agencies can retune $\tau$. That framing (hazards, EO products, and decision support) matches RSASE's emphasis on environmental applications with societal relevance.
+
+\medskip
+\textbf{Contribution.}\
+This is a self-contained study (EXP-TRANSFER-001--004). A CE-trained municipal alert score loses precision under zero-shot transfer (to $\approx$61\% on MA/PI and 35.7\% on Tocantins) as YES prevalence falls from 81\% to 16\%. Per-state $\tau^*$ chosen only on a labeled calibration slice recovers precision on MA/PI, cuts false YES alerts from 142 to 38 on Maranh\~{a}o, and can match or beat target-trained precision---while a simple fire-count baseline still leads on Tocantins. Domain-shift diagnostics (SMD on drought and fire$_t$; Cerrado share) explain the TO failure mode. The practical message: share the open EO pipeline, publish state-specific operating points, and keep a local baseline before cutover.
+
+\medskip
+\textbf{Declarations.}\
+This manuscript is original, has not been published previously, and is not under consideration elsewhere. All five authors approved this version and agree with submission to RSASE. We declare no competing interests. The study uses publicly available satellite and meteorological products; no human subjects were involved.
+
+\medskip
+We include Highlights, CRediT author statement, and reproducibility tables/JSON. We hope the manuscript is suitable for peer review.
+
+\closing{Sincerely,}
+
+\end{letter}
+\end{document}

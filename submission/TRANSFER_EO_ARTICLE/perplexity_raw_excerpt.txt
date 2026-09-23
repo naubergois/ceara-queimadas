@@ -1,0 +1,194 @@
+Novo
+Computer
+Artefatos
+Personalizar
+Projetos
+Sessões
+Nauber Gois
+Pro
+Resposta
+Links
+Imagens
+Compartilhar
+Baixar o Comet
+Act as JAG (Int J Applied Earth Observation and Geoinformation) associate editor. Review this draft paper briefly.
+
+Title: Transferable Multi-Source Wildfire Risk Fusion for Semi-Arid Biomes: Extending FIRMS–Climate–Land-Cover Alerting Beyond the Caatinga
+
+Claims: Open FIRMS+Open-Meteo+MapBiomas fusion for municipal YES/UNCERTAIN/NO alerts. Ceará dry season 2025: fused 84.2% precision / 91.8% recall vs INPE (184 days, 24573 hotspots). Zero-shot same threshold to Maranhão 57.5%/99.5% and Piauí 60.1%/96.4%. FIRMS spatial-match baseline recall 15.7%. Proposes per-state threshold calibration and modular GOES ABI / Sentinel-3 nodes. Companion operational Ceará paper is Under Review (JAG-D-26-04609). Gaps: full FIRMS-only three-class season table not finished; no Cerrado pilot yet.
+
+Answer with numbered sections:
+1. JAG fit score /10
+2. Novelty vs incremental / overlap with companion
+3. Top 5 desk-reject risks
+4. Must-fix method gaps before submit
+5. Title/abstract tweaks
+6. Probabilities: desk pass; final accept after 1-2 revisions
+7. Plan B journals
+Be critical and specific.
+Mostrar menos
+22:59
+Pesquisado
+4 s
+1. JAG fit score: 7/10
+
+The manuscript is substantively within JAG’s remit: it uses Earth-observation-derived active-fire information, geoinformation, climate data, land cover, and spatial uncertainty to support environmental monitoring and wildfire management. JAG explicitly welcomes applied EO, geospatial analytics/GeoAI, data quality, spatial uncertainty, and environmental-management relevance; wildfire remote sensing is also clearly adjacent to the journal’s current thematic interests.
+sciencedirect
++1
+
+The present framing, however, reads closer to an operational alert-system evaluation than a strong EO/geoinformation-methodology contribution. That distinction will determine editorial triage. To fit JAG well, make the central contribution a rigorously validated, transferable spatiotemporal fusion and calibration framework—not “we connected three open APIs and issued municipal alerts.”
+
+Editorial fit verdict: potentially suitable, but only if the methods and validation are elevated from a promising regional demonstrator to a reproducible transferability study with explicit uncertainty, baselines, and non-leakage controls.
+
+2. Novelty, incrementality, and overlap
+Novelty assessment: moderate, not yet clearly high
+
+The attractive element is not FIRMS, Open-Meteo, MapBiomas, or municipal alert labels individually. All are established sources or operational concepts. The potentially publishable novelty is the combination of:
+
+A transparent and low-cost multi-source fusion protocol for daily municipal wildfire-risk/alert classification.
+
+A zero-shot cross-state transfer experiment from Ceará to Maranhão and Piauí.
+
+A calibrated versus uncalibrated deployment analysis that quantifies the performance cost of geographic transfer.
+
+An explicit uncertainty/abstention class—provided “UNCERTAIN” is algorithmically principled rather than a threshold buffer.
+
+A modular sensor architecture showing what GOES ABI and Sentinel-3 would add, supported by evidence rather than a roadmap diagram.
+
+As currently described, I would classify it as methodologically incremental with a potentially useful operational contribution. The performance pattern is itself interesting: very high recall outside Ceará (99.5% in Maranhão; 96.4% in Piauí) coupled with materially lower precision (57.5% and 60.1%) strongly suggests a calibration/domain-shift story. But that story must be demonstrated rigorously, not merely reported.
+
+Companion-paper overlap: high-risk unless sharply partitioned
+
+The companion operational Ceará paper under review creates the most serious strategic issue. A JAG editor will ask whether this submission repackages:
+
+The same Ceará 2025 data window.
+
+The same FIRMS–Open-Meteo–MapBiomas pipeline.
+
+The same municipal alert task.
+
+The same INPE reference data.
+
+The same performance results: 84.2% precision, 91.8% recall, 184 days, and 24,573 hotspots.
+
+If the answer is yes for all or most items, this may be viewed as salami slicing or duplicate submission in substance—even if the text, tables, and title differ.
+
+Required division of intellectual contribution:
+
+Dimension	Companion Ceará paper	Proposed JAG paper
+Core question	Can an operational municipal alerting workflow support Ceará?	Does a fusion model transfer across semi-arid biomes/states, and how should it be calibrated?
+Study scope	Ceará only; operational deployment	Ceará as source domain; Maranhão and Piauí as external target domains
+Main evidence	Operational performance, workflow usability, alert product	Cross-domain validation, calibration experiments, domain-shift diagnosis, uncertainty analysis
+Ceará results	May report core local validation	Should be reduced to training/source-domain characterization, or clearly reused with disclosure
+Main contribution	Implementation/use case	Generalizable methodological inference
+Essential new analyses	None if already reported	Leave-one-state-out design; target-state calibration curves; ablations; confidence intervals; spatial/temporal robustness
+Manuscript relationship	Must be cited as companion/under review if policy permits	Must state precisely what is new and non-overlapping
+
+Do not submit to JAG until you can write a blunt, one-paragraph Related Manuscript Declaration identifying the companion manuscript number, its title, its data period, and the exact non-overlap. Send the companion manuscript and a point-by-point overlap table to the handling editor at submission. Concealing it is much worse than acknowledging it.
+
+3. Top five desk-reject risks
+
+Insufficiently original fusion claim.
+“FIRMS + weather + land cover” can look like routine GIS rule integration unless you define a new fusion formulation, explain why each information stream changes decisions, and benchmark it against credible alternatives. JAG seeks high-quality contributions, including geospatial mapping, big spatiotemporal analytics, GeoAI, and data-quality/uncertainty work—not merely an application dashboard.
+sciencedirect
+
+Companion-manuscript duplication or fragmented publication.
+The same Ceará season, data sources, target variable, pipeline, benchmark, and headline score are a major editorial concern. If Ceará is the principal evidence in both papers, the JAG version may be rejected without review for overlap or lack of incremental advance.
+
+Invalid or unclear ground truth.
+“Versus INPE” is insufficient. Is INPE a hotspot product, a burned-area product, occurrence/incident record, municipal official report, or an alert product? It cannot automatically be treated as truth if it shares upstream satellite observations or detection logic with FIRMS. This raises circularity, label-noise, and temporal-alignment concerns.
+
+Metric inflation from class imbalance and alert definition.
+Precision/recall alone do not establish a useful three-class municipal system. A high-recall detector can generate excessive alerts, especially in Maranhão and Piauí. The reported 57.5–60.1% precision means roughly 40–42% of positive alerts may be false positives under the stated reference definition. Editors will want prevalence, confusion matrices, classwise performance, PR curves, false-alert burden, lead time, and uncertainty.
+
+Overclaiming “semi-arid biome” transferability.
+Ceará, Maranhão, and Piauí are not interchangeable ecological domains, and Maranhão/Piauí include broad Cerrado influence. Without a genuine Cerrado pilot, the title’s “beyond the Caatinga” is defensible only as state-level geographic transfer—not as demonstrated biome-level generalization. Calling it transferable across “semi-arid biomes” before testing a defined Cerrado domain invites a desk rejection for claim–evidence mismatch.
+
+4. Must-fix method gaps
+A. Finish the complete baseline matrix
+
+You explicitly note that the full FIRMS-only three-class season table is unfinished. That is non-negotiable. Include, for every state and the complete evaluation season:
+
+Model or rule	Ceará	Maranhão	Piauí	Required output
+FIRMS-only	Yes	Yes	Yes	3×3 confusion matrix; precision, recall, F1, specificity, MCC; support
+Climate-only	Yes	Yes	Yes	Same
+Land-cover-only	Yes	Yes	Yes	Same
+FIRMS + climate	Yes	Yes	Yes	Same
+FIRMS + land cover	Yes	Yes	Yes	Same
+Climate + land cover	Yes	Yes	Yes	Same
+Full fusion	Yes	Yes	Yes	Same
+Full fusion, target-calibrated	Optional source	Yes	Yes	Same
+A simple statistical/ML comparator	Yes	Yes	Yes	Same
+
+The reported FIRMS spatial-match recall of 15.7% is suspiciously low relative to common expectations for active-fire data, though it may be valid under a strict municipal/day matching definition. You must make that denominator and matching rule transparent. Otherwise, reviewers may infer that the baseline was unintentionally disadvantaged.
+
+B. Define the prediction task precisely
+
+The paper must state, in one formal paragraph and one schematic:
+
+Unit of analysis: municipality-day, municipality-week, pixel-day, or event-day?
+
+Forecast horizon: contemporaneous detection, next-day warning, 
+𝑡
++
+1
+t+1 to 
+𝑡
++
+𝑘
+t+k prediction, or retrospective classification?
+
+Classes: exact operational definitions of YES, UNCERTAIN, and NO.
+
+Decision time: data availability cutoff in local time and alert issuance time.
+
+Spatial support: municipal polygon, buffer, grid-cell aggregation, or nearest-neighbor matching.
+
+Target label: what INPE signal means, how it is temporally and spatially aligned, and how duplicate records are handled.
+
+Treatment of missing/late observations: especially cloud effects, polar-orbit overpass timing, and weather-data latency.
+
+If FIRMS observations from day 
+𝑡
+t produce an alert labelled by INPE events from the same day, this is a detection/fusion system, not a predictive wildfire-risk system. That can still be publishable, but title, abstract, terminology, and operational claims must accurately say “alert classification” or “near-real-time fire alerting,” not “risk forecasting.”
+
+C. Prove external validation and prevent leakage
+
+Use a strict design such as:
+
+Freeze all thresholds after tuning solely in Ceará.
+
+Apply the frozen system once to Maranhão and Piauí.
+
+Report zero-shot results with 95% confidence intervals.
+
+Calibrate thresholds using a clearly separated target-state calibration set.
+
+Evaluate calibration on later target-state data not used in any threshold selection.
+
+If possible, use a second season or temporal holdout to test whether calibration survives year-to-year variability.
+
+At minimum, report uncertainty by bootstrap confidence intervals clustered at municipality and/or date level; daily observations are not independent. A naïve row-level bootstrap over municipal-day records will understate uncertainty because fires and weather are spatially and temporally autocorrelated.
+
+D. Establish that the fusion truly adds value
+
+An ablation table is essential, but explain why sources contribute:
+
+FIRMS: direct active-fire evidence, detection geometry, overpass/sensor context, confidence/FRP if available.
+
+Open-Meteo: meteorological predisposition or contemporaneous fire-weather conditions; specify variables, forecast/reanalysis origin, resolution, and observation availability.
+
+MapBiomas: fuel/land-use context; state product collection/version, class crosswalk, temporal vintage, and treatment of annual-map lag.
+
+For a rule-based fusion model, provide every rule, threshold, tie-breaker, and
+
+Fontes
+15
+
+Nao era Terminator. Tinha piloto
+
+Pesquisar
+Computer
+Modelo
+Adicionar arquivos ou ferramentas
+Adicionar arquivos ou ferramentas

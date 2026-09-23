@@ -1,0 +1,719 @@
+{
+  "experiment": "EXP-TRANSFER-005",
+  "purpose": "Label-leakage / same-day fire_t ablation on real INPE+Open-Meteo municipality-day packs",
+  "data_provenance": {
+    "CE": {
+      "municipalities": [
+        "CRATEUS",
+        "SOBRAL",
+        "ICO",
+        "SANTA QUITERIA",
+        "QUITERIANOPOLIS",
+        "ARACATI",
+        "CARIRE",
+        "GRANJA",
+        "ACOPIARA",
+        "QUIXERAMOBIM",
+        "CANINDE",
+        "BOA VIAGEM",
+        "VICOSA DO CEARA",
+        "IPUEIRAS",
+        "TAUA"
+      ],
+      "total_focos": 24573,
+      "num_days": 184,
+      "mean_cerrado_share": 0.0,
+      "n_train": 1875,
+      "n_cal": 270,
+      "n_test": 555,
+      "X_shape": [
+        2700,
+        7
+      ],
+      "y_yes_test": 0.8108108108108109,
+      "data_source": "INPE BDQueimadas municipality-day + Open-Meteo archive drought + INPE bioma Cerrado share"
+    },
+    "MA": {
+      "municipalities": [
+        "MIRADOR",
+        "BALSAS",
+        "ALTO PARNAIBA",
+        "BARRA DO CORDA",
+        "GRAJAU",
+        "CAXIAS",
+        "FERNANDO FALCAO",
+        "BENEDITO LEITE",
+        "RIACHAO",
+        "ALDEIAS ALTAS",
+        "SAO FELIX DE BALSAS",
+        "COLINAS",
+        "BURITI BRAVO",
+        "CAROLINA",
+        "LAGOA DO MATO"
+      ],
+      "total_focos": 233854,
+      "num_days": 184,
+      "mean_cerrado_share": 0.9948239224456178,
+      "n_train": 1875,
+      "n_cal": 270,
+      "n_test": 555,
+      "X_shape": [
+        2700,
+        7
+      ],
+      "y_yes_test": 0.3837837837837838,
+      "data_source": "INPE BDQueimadas municipality-day + Open-Meteo archive drought + INPE bioma Cerrado share"
+    },
+    "PI": {
+      "municipalities": [
+        "URUCUI",
+        "BAIXA GRANDE DO RIBEIRO",
+        "CANTO DO BURITI",
+        "SANTA FILOMENA",
+        "RIBEIRO GONCALVES",
+        "FLORIANO",
+        "SEBASTIAO LEAL",
+        "SAO MIGUEL DO TAPUIO",
+        "PIMENTEIRAS",
+        "PALMEIRAIS",
+        "PARNAGUA",
+        "BOM JESUS",
+        "GUADALUPE",
+        "REGENERACAO",
+        "BURITI DOS MONTES"
+      ],
+      "total_focos": 145220,
+      "num_days": 184,
+      "mean_cerrado_share": 0.5442252780957865,
+      "n_train": 1875,
+      "n_cal": 270,
+      "n_test": 555,
+      "X_shape": [
+        2700,
+        7
+      ],
+      "y_yes_test": 0.3567567567567568,
+      "data_source": "INPE BDQueimadas municipality-day + Open-Meteo archive drought + INPE bioma Cerrado share"
+    },
+    "TO": {
+      "municipalities": [
+        "PARANA",
+        "ARRAIAS",
+        "LAGOA DA CONFUSAO",
+        "FORMOSO DO ARAGUAIA",
+        "MATEIROS",
+        "LIZARDA",
+        "PIUM",
+        "PONTE ALTA DO TOCANTINS",
+        "GOIATINS",
+        "RIO SONO",
+        "PONTE ALTA DO BOM JESUS",
+        "NATIVIDADE",
+        "TOCANTINIA",
+        "NOVO JARDIM",
+        "DIANOPOLIS"
+      ],
+      "total_focos": 201307,
+      "num_days": 184,
+      "mean_cerrado_share": 1.0,
+      "n_train": 1875,
+      "n_cal": 270,
+      "n_test": 555,
+      "X_shape": [
+        2700,
+        7
+      ],
+      "y_yes_test": 0.16036036036036036,
+      "data_source": "INPE BDQueimadas municipality-day + Open-Meteo archive drought + INPE bioma Cerrado share"
+    }
+  },
+  "feature_layout": [
+    "fire_t-2",
+    "fire_t-1",
+    "fire_t",
+    "om_drought",
+    "cerrado_share",
+    "persistence",
+    "fire_t_dup"
+  ],
+  "ablation_sets": {
+    "full": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "no_same_day_fire": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "lags_climate_land": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "openmeteo_land": [
+      3,
+      4
+    ]
+  },
+  "results": [
+    {
+      "ablation": "full",
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "CE",
+      "zero_shot": {
+        "precision": 0.8444022770398482,
+        "recall": 0.9888888888888889,
+        "tp": 445,
+        "fp": 82,
+        "fn": 5,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 450
+      },
+      "calibrated": {
+        "precision": 0.9079601990049752,
+        "recall": 0.8111111111111111,
+        "tp": 365,
+        "fp": 37,
+        "fn": 85,
+        "thresh": 0.625,
+        "n": 555,
+        "yes_support": 450
+      },
+      "tau_star": 0.625
+    },
+    {
+      "ablation": "full",
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "MA",
+      "zero_shot": {
+        "precision": 0.5954415954415955,
+        "recall": 0.9812206572769953,
+        "tp": 209,
+        "fp": 142,
+        "fn": 4,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 213
+      },
+      "calibrated": {
+        "precision": 0.7639751552795031,
+        "recall": 0.5774647887323944,
+        "tp": 123,
+        "fp": 38,
+        "fn": 90,
+        "thresh": 0.7,
+        "n": 555,
+        "yes_support": 213
+      },
+      "tau_star": 0.7
+    },
+    {
+      "ablation": "full",
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "PI",
+      "zero_shot": {
+        "precision": 0.5878787878787879,
+        "recall": 0.9797979797979798,
+        "tp": 194,
+        "fp": 136,
+        "fn": 4,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 198
+      },
+      "calibrated": {
+        "precision": 0.6862745098039216,
+        "recall": 0.7070707070707071,
+        "tp": 140,
+        "fp": 64,
+        "fn": 58,
+        "thresh": 0.475,
+        "n": 555,
+        "yes_support": 198
+      },
+      "tau_star": 0.475
+    },
+    {
+      "ablation": "full",
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "TO",
+      "zero_shot": {
+        "precision": 0.35684647302904565,
+        "recall": 0.9662921348314607,
+        "tp": 86,
+        "fp": 155,
+        "fn": 3,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 89
+      },
+      "calibrated": {
+        "precision": 0.44366197183098594,
+        "recall": 0.7078651685393258,
+        "tp": 63,
+        "fp": 79,
+        "fn": 26,
+        "thresh": 0.37499999999999994,
+        "n": 555,
+        "yes_support": 89
+      },
+      "tau_star": 0.37499999999999994
+    },
+    {
+      "ablation": "no_same_day_fire",
+      "keep": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "target": "CE",
+      "zero_shot": {
+        "precision": 0.8409090909090909,
+        "recall": 0.9866666666666667,
+        "tp": 444,
+        "fp": 84,
+        "fn": 6,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 450
+      },
+      "calibrated": {
+        "precision": 0.8951219512195122,
+        "recall": 0.8155555555555556,
+        "tp": 367,
+        "fp": 43,
+        "fn": 83,
+        "thresh": 0.6,
+        "n": 555,
+        "yes_support": 450
+      },
+      "tau_star": 0.6
+    },
+    {
+      "ablation": "no_same_day_fire",
+      "keep": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "target": "MA",
+      "zero_shot": {
+        "precision": 0.6135693215339233,
+        "recall": 0.9765258215962441,
+        "tp": 208,
+        "fp": 131,
+        "fn": 5,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 213
+      },
+      "calibrated": {
+        "precision": 0.734375,
+        "recall": 0.6619718309859155,
+        "tp": 141,
+        "fp": 51,
+        "fn": 72,
+        "thresh": 0.525,
+        "n": 555,
+        "yes_support": 213
+      },
+      "tau_star": 0.525
+    },
+    {
+      "ablation": "no_same_day_fire",
+      "keep": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "target": "PI",
+      "zero_shot": {
+        "precision": 0.599388379204893,
+        "recall": 0.98989898989899,
+        "tp": 196,
+        "fp": 131,
+        "fn": 2,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 198
+      },
+      "calibrated": {
+        "precision": 0.6652173913043479,
+        "recall": 0.7727272727272727,
+        "tp": 153,
+        "fp": 77,
+        "fn": 45,
+        "thresh": 0.49999999999999994,
+        "n": 555,
+        "yes_support": 198
+      },
+      "tau_star": 0.49999999999999994
+    },
+    {
+      "ablation": "no_same_day_fire",
+      "keep": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "target": "TO",
+      "zero_shot": {
+        "precision": 0.3705357142857143,
+        "recall": 0.9325842696629213,
+        "tp": 83,
+        "fp": 141,
+        "fn": 6,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 89
+      },
+      "calibrated": {
+        "precision": 0.430939226519337,
+        "recall": 0.8764044943820225,
+        "tp": 78,
+        "fp": 103,
+        "fn": 11,
+        "thresh": 0.35,
+        "n": 555,
+        "yes_support": 89
+      },
+      "tau_star": 0.35
+    },
+    {
+      "ablation": "lags_climate_land",
+      "keep": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "target": "CE",
+      "zero_shot": {
+        "precision": 0.845691382765531,
+        "recall": 0.9377777777777778,
+        "tp": 422,
+        "fp": 77,
+        "fn": 28,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 450
+      },
+      "calibrated": {
+        "precision": 0.8894348894348895,
+        "recall": 0.8044444444444444,
+        "tp": 362,
+        "fp": 45,
+        "fn": 88,
+        "thresh": 0.5499999999999999,
+        "n": 555,
+        "yes_support": 450
+      },
+      "tau_star": 0.5499999999999999
+    },
+    {
+      "ablation": "lags_climate_land",
+      "keep": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "target": "MA",
+      "zero_shot": {
+        "precision": 0.5852090032154341,
+        "recall": 0.8544600938967136,
+        "tp": 182,
+        "fp": 129,
+        "fn": 31,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 213
+      },
+      "calibrated": {
+        "precision": 0.676056338028169,
+        "recall": 0.676056338028169,
+        "tp": 144,
+        "fp": 69,
+        "fn": 69,
+        "thresh": 0.475,
+        "n": 555,
+        "yes_support": 213
+      },
+      "tau_star": 0.475
+    },
+    {
+      "ablation": "lags_climate_land",
+      "keep": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "target": "PI",
+      "zero_shot": {
+        "precision": 0.5866666666666667,
+        "recall": 0.8888888888888888,
+        "tp": 176,
+        "fp": 124,
+        "fn": 22,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 198
+      },
+      "calibrated": {
+        "precision": 0.5548780487804879,
+        "recall": 0.9191919191919192,
+        "tp": 182,
+        "fp": 146,
+        "fn": 16,
+        "thresh": 0.125,
+        "n": 555,
+        "yes_support": 198
+      },
+      "tau_star": 0.125
+    },
+    {
+      "ablation": "lags_climate_land",
+      "keep": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "target": "TO",
+      "zero_shot": {
+        "precision": 0.3333333333333333,
+        "recall": 0.7415730337078652,
+        "tp": 66,
+        "fp": 132,
+        "fn": 23,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 89
+      },
+      "calibrated": {
+        "precision": 0.3287671232876712,
+        "recall": 0.8089887640449438,
+        "tp": 72,
+        "fp": 147,
+        "fn": 17,
+        "thresh": 0.125,
+        "n": 555,
+        "yes_support": 89
+      },
+      "tau_star": 0.125
+    },
+    {
+      "ablation": "openmeteo_land",
+      "keep": [
+        3,
+        4
+      ],
+      "target": "CE",
+      "zero_shot": {
+        "precision": 0.8108108108108109,
+        "recall": 1.0,
+        "tp": 450,
+        "fp": 105,
+        "fn": 0,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 450
+      },
+      "calibrated": {
+        "precision": 0.8108108108108109,
+        "recall": 1.0,
+        "tp": 450,
+        "fp": 105,
+        "fn": 0,
+        "thresh": 0.05,
+        "n": 555,
+        "yes_support": 450
+      },
+      "tau_star": 0.05
+    },
+    {
+      "ablation": "openmeteo_land",
+      "keep": [
+        3,
+        4
+      ],
+      "target": "MA",
+      "zero_shot": {
+        "precision": 0.3837837837837838,
+        "recall": 1.0,
+        "tp": 213,
+        "fp": 342,
+        "fn": 0,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 213
+      },
+      "calibrated": {
+        "precision": 0.3837837837837838,
+        "recall": 1.0,
+        "tp": 213,
+        "fp": 342,
+        "fn": 0,
+        "thresh": 0.05,
+        "n": 555,
+        "yes_support": 213
+      },
+      "tau_star": 0.05
+    },
+    {
+      "ablation": "openmeteo_land",
+      "keep": [
+        3,
+        4
+      ],
+      "target": "PI",
+      "zero_shot": {
+        "precision": 0.3567567567567568,
+        "recall": 1.0,
+        "tp": 198,
+        "fp": 357,
+        "fn": 0,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 198
+      },
+      "calibrated": {
+        "precision": 0.3567567567567568,
+        "recall": 1.0,
+        "tp": 198,
+        "fp": 357,
+        "fn": 0,
+        "thresh": 0.05,
+        "n": 555,
+        "yes_support": 198
+      },
+      "tau_star": 0.05
+    },
+    {
+      "ablation": "openmeteo_land",
+      "keep": [
+        3,
+        4
+      ],
+      "target": "TO",
+      "zero_shot": {
+        "precision": 0.16036036036036036,
+        "recall": 1.0,
+        "tp": 89,
+        "fp": 466,
+        "fn": 0,
+        "thresh": 0.3,
+        "n": 555,
+        "yes_support": 89
+      },
+      "calibrated": {
+        "precision": 0.16036036036036036,
+        "recall": 1.0,
+        "tp": 89,
+        "fp": 466,
+        "fn": 0,
+        "thresh": 0.05,
+        "n": 555,
+        "yes_support": 89
+      },
+      "tau_star": 0.05
+    }
+  ],
+  "baselines_fire_t_gt_0": {
+    "CE": {
+      "precision": 0.8891257995735607,
+      "recall": 0.9266666666666666,
+      "tp": 417,
+      "fp": 52,
+      "fn": 33,
+      "n": 555,
+      "yes_support": 450
+    },
+    "MA": {
+      "precision": 0.7113821138211383,
+      "recall": 0.8215962441314554,
+      "tp": 175,
+      "fp": 71,
+      "fn": 38,
+      "n": 555,
+      "yes_support": 213
+    },
+    "PI": {
+      "precision": 0.7191489361702128,
+      "recall": 0.8535353535353535,
+      "tp": 169,
+      "fp": 66,
+      "fn": 29,
+      "n": 555,
+      "yes_support": 198
+    },
+    "TO": {
+      "precision": 0.45864661654135336,
+      "recall": 0.6853932584269663,
+      "tp": 61,
+      "fp": 72,
+      "fn": 28,
+      "n": 555,
+      "yes_support": 89
+    }
+  },
+  "figures": [
+    "/Volumes/NAUBER/HomeOffload/projects/QueimandasGemeosDigitais/ceara-queimadas/figures/transfer-eo-leakage-ablation.png"
+  ],
+  "integrity": {
+    "cross_check_exp002_ma_fp_zero": 142,
+    "cross_check_exp002_ma_fp_cal": 38,
+    "note": "Packs rebuilt from INPE CSV + Open-Meteo JSON caches; no synthetic rows."
+  }
+}

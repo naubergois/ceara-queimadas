@@ -1,0 +1,5 @@
+Real INPE 2023–2025; CE+τ* MA ΔP +13.7 pp (CI +9.5–+18.3)
+MA near-statewide (212 mun) keeps CE+τ* P=72.2%; random-40=71.8%
+MapBiomas Fire: annual ρ=0.93; monthly ρ=0.84 (99.7% BA-month recall)
+Leakage OK; LOMO CE 0.88±0.08; PI/TO degrade outside top-15
+Hotspot prioritization—not daily burned-area mapping

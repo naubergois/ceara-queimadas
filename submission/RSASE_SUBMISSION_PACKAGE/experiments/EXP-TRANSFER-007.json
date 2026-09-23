@@ -1,0 +1,464 @@
+{
+  "experiment": "EXP-TRANSFER-007",
+  "purpose": "Three-season replication + 3-class confusion + bootstrap \u0394P + top-30 sensitivity",
+  "synthetic": false,
+  "multiyear_ce2025": [
+    {
+      "train": "CE2025",
+      "test_year": "2023",
+      "target": "MA",
+      "yes_prev": 0.6558558558558558,
+      "zero": {
+        "precision": 0.7328918322295805,
+        "recall": 0.9120879120879121,
+        "tp": 332,
+        "fp": 121,
+        "fn": 32
+      },
+      "calibrated": {
+        "precision": 0.7924528301886793,
+        "recall": 0.8076923076923077,
+        "tp": 294,
+        "fp": 77,
+        "fn": 70
+      },
+      "tau_star": 0.44999999999999996,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.06025262164483415,
+        "ci95": [
+          0.03616800485337305,
+          0.08226595773144602
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2023",
+      "target": "PI",
+      "yes_prev": 0.4972972972972973,
+      "zero": {
+        "precision": 0.6094986807387863,
+        "recall": 0.8369565217391305,
+        "tp": 231,
+        "fp": 148,
+        "fn": 45
+      },
+      "calibrated": {
+        "precision": 0.6450617283950617,
+        "recall": 0.7572463768115942,
+        "tp": 209,
+        "fp": 115,
+        "fn": 67
+      },
+      "tau_star": 0.35,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.03523363391641456,
+        "ci95": [
+          0.013327273368890382,
+          0.05706830963051253
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2023",
+      "target": "TO",
+      "yes_prev": 0.518918918918919,
+      "zero": {
+        "precision": 0.6218905472636815,
+        "recall": 0.8680555555555556,
+        "tp": 250,
+        "fp": 152,
+        "fn": 38
+      },
+      "calibrated": {
+        "precision": 0.6233766233766234,
+        "recall": 1.0,
+        "tp": 288,
+        "fp": 174,
+        "fn": 0
+      },
+      "tau_star": 0.05,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.0014667597742125738,
+        "ci95": [
+          -0.014777446766798957,
+          0.018792971734148244
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2024",
+      "target": "MA",
+      "yes_prev": 0.6918918918918919,
+      "zero": {
+        "precision": 0.7858672376873662,
+        "recall": 0.9557291666666666,
+        "tp": 367,
+        "fp": 100,
+        "fn": 17
+      },
+      "calibrated": {
+        "precision": 0.8156028368794326,
+        "recall": 0.8984375,
+        "tp": 345,
+        "fp": 78,
+        "fn": 39
+      },
+      "tau_star": 0.39999999999999997,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.029570208099912964,
+        "ci95": [
+          0.013446129435341903,
+          0.04903753892385784
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2024",
+      "target": "PI",
+      "yes_prev": 0.47927927927927927,
+      "zero": {
+        "precision": 0.6035805626598465,
+        "recall": 0.8872180451127819,
+        "tp": 236,
+        "fp": 155,
+        "fn": 30
+      },
+      "calibrated": {
+        "precision": 0.6736111111111112,
+        "recall": 0.7293233082706767,
+        "tp": 194,
+        "fp": 94,
+        "fn": 72
+      },
+      "tau_star": 0.42499999999999993,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.06922218603962496,
+        "ci95": [
+          0.04145814945572237,
+          0.10004765795206977
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2024",
+      "target": "TO",
+      "yes_prev": 0.3081081081081081,
+      "zero": {
+        "precision": 0.4548022598870056,
+        "recall": 0.9415204678362573,
+        "tp": 161,
+        "fp": 193,
+        "fn": 10
+      },
+      "calibrated": {
+        "precision": 0.4562841530054645,
+        "recall": 0.9766081871345029,
+        "tp": 167,
+        "fp": 199,
+        "fn": 4
+      },
+      "tau_star": 0.22499999999999998,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.0016177995717361067,
+        "ci95": [
+          -0.007143640461703264,
+          0.012548554595810685
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2025",
+      "target": "MA",
+      "yes_prev": 0.3837837837837838,
+      "zero": {
+        "precision": 0.5862068965517241,
+        "recall": 0.8779342723004695,
+        "tp": 187,
+        "fp": 132,
+        "fn": 26
+      },
+      "calibrated": {
+        "precision": 0.7216494845360825,
+        "recall": 0.6572769953051644,
+        "tp": 140,
+        "fp": 54,
+        "fn": 73
+      },
+      "tau_star": 0.475,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.13699517385377308,
+        "ci95": [
+          0.09502494864270412,
+          0.18338746368350864
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2025",
+      "target": "PI",
+      "yes_prev": 0.3567567567567568,
+      "zero": {
+        "precision": 0.580327868852459,
+        "recall": 0.8939393939393939,
+        "tp": 177,
+        "fp": 128,
+        "fn": 21
+      },
+      "calibrated": {
+        "precision": 0.6419753086419753,
+        "recall": 0.7878787878787878,
+        "tp": 156,
+        "fp": 87,
+        "fn": 42
+      },
+      "tau_star": 0.35,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.0627064040410641,
+        "ci95": [
+          0.03481116625705511,
+          0.09298776353969165
+        ]
+      }
+    },
+    {
+      "train": "CE2025",
+      "test_year": "2025",
+      "target": "TO",
+      "yes_prev": 0.16036036036036036,
+      "zero": {
+        "precision": 0.354978354978355,
+        "recall": 0.9213483146067416,
+        "tp": 82,
+        "fp": 149,
+        "fn": 7
+      },
+      "calibrated": {
+        "precision": 0.354978354978355,
+        "recall": 0.9213483146067416,
+        "tp": 82,
+        "fp": 149,
+        "fn": 7
+      },
+      "tau_star": 0.3,
+      "delta_precision_cal_minus_zero": {
+        "delta_mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "confusion_2025": {
+    "CE": {
+      "zero_shot": {
+        "thresh": 0.3,
+        "matrix_NO_UNC_YES": [
+          [
+            10,
+            0,
+            83
+          ],
+          [
+            12,
+            0,
+            0
+          ],
+          [
+            24,
+            0,
+            426
+          ]
+        ]
+      },
+      "ce_calibrated": {
+        "thresh": 0.675,
+        "matrix_NO_UNC_YES": [
+          [
+            59,
+            0,
+            34
+          ],
+          [
+            12,
+            0,
+            0
+          ],
+          [
+            104,
+            0,
+            346
+          ]
+        ]
+      }
+    },
+    "MA": {
+      "zero_shot": {
+        "thresh": 0.3,
+        "matrix_NO_UNC_YES": [
+          [
+            165,
+            0,
+            74
+          ],
+          [
+            45,
+            0,
+            58
+          ],
+          [
+            26,
+            0,
+            187
+          ]
+        ]
+      },
+      "ce_calibrated": {
+        "thresh": 0.475,
+        "matrix_NO_UNC_YES": [
+          [
+            223,
+            0,
+            16
+          ],
+          [
+            65,
+            0,
+            38
+          ],
+          [
+            73,
+            0,
+            140
+          ]
+        ]
+      }
+    },
+    "PI": {
+      "zero_shot": {
+        "thresh": 0.3,
+        "matrix_NO_UNC_YES": [
+          [
+            193,
+            0,
+            104
+          ],
+          [
+            36,
+            0,
+            24
+          ],
+          [
+            21,
+            0,
+            177
+          ]
+        ]
+      },
+      "ce_calibrated": {
+        "thresh": 0.35,
+        "matrix_NO_UNC_YES": [
+          [
+            227,
+            0,
+            70
+          ],
+          [
+            43,
+            0,
+            17
+          ],
+          [
+            42,
+            0,
+            156
+          ]
+        ]
+      }
+    },
+    "TO": {
+      "zero_shot": {
+        "thresh": 0.3,
+        "matrix_NO_UNC_YES": [
+          [
+            262,
+            0,
+            86
+          ],
+          [
+            55,
+            0,
+            63
+          ],
+          [
+            7,
+            0,
+            82
+          ]
+        ]
+      },
+      "ce_calibrated": {
+        "thresh": 0.3,
+        "matrix_NO_UNC_YES": [
+          [
+            262,
+            0,
+            86
+          ],
+          [
+            55,
+            0,
+            63
+          ],
+          [
+            7,
+            0,
+            82
+          ]
+        ]
+      }
+    }
+  },
+  "top30_2025": {
+    "MA": {
+      "n_mun": 30,
+      "n_test": 1110,
+      "yes_prev": 0.4,
+      "zero_P": 0.6003062787136294,
+      "cal_P": 0.731829573934837,
+      "cal_R": 0.6576576576576577,
+      "top15_cal_P": 0.7216494845360825,
+      "delta_cal_P_top30_minus_top15": 0.010180089398754588
+    },
+    "PI": {
+      "n_mun": 30,
+      "n_test": 1110,
+      "yes_prev": 0.31891891891891894,
+      "zero_P": 0.5327731092436975,
+      "cal_P": 0.5327731092436975,
+      "cal_R": 0.8954802259887006,
+      "top15_cal_P": 0.6419753086419753,
+      "delta_cal_P_top30_minus_top15": -0.1092021993982778
+    },
+    "TO": {
+      "n_mun": 30,
+      "n_test": 1110,
+      "yes_prev": 0.12162162162162163,
+      "zero_P": 0.29484029484029484,
+      "cal_P": 0.29484029484029484,
+      "cal_R": 0.8888888888888888,
+      "top15_cal_P": 0.354978354978355,
+      "delta_cal_P_top30_minus_top15": -0.06013806013806017
+    }
+  },
+  "figures": [
+    "/Volumes/NAUBER/HomeOffload/projects/QueimandasGemeosDigitais/ceara-queimadas/figures/transfer-eo-three-season-confusion.png"
+  ]
+}

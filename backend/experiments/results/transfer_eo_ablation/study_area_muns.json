@@ -1,0 +1,482 @@
+[
+  {
+    "state": "CE",
+    "municipality": "CRATEUS",
+    "lat": -5.230078805116123,
+    "lon": -40.761397251767086,
+    "cerrado_share": 0.0,
+    "n_focos": 2971
+  },
+  {
+    "state": "CE",
+    "municipality": "SOBRAL",
+    "lat": -3.775082223234624,
+    "lon": -40.35827596856492,
+    "cerrado_share": 0.0,
+    "n_focos": 2195
+  },
+  {
+    "state": "CE",
+    "municipality": "ICO",
+    "lat": -6.439632280423281,
+    "lon": -38.80318882275133,
+    "cerrado_share": 0.0,
+    "n_focos": 1890
+  },
+  {
+    "state": "CE",
+    "municipality": "SANTA QUITERIA",
+    "lat": -4.331443253275109,
+    "lon": -40.10236324126638,
+    "cerrado_share": 0.0,
+    "n_focos": 1832
+  },
+  {
+    "state": "CE",
+    "municipality": "QUITERIANOPOLIS",
+    "lat": -5.803301458569806,
+    "lon": -40.80016007888763,
+    "cerrado_share": 0.0,
+    "n_focos": 1762
+  },
+  {
+    "state": "CE",
+    "municipality": "ARACATI",
+    "lat": -4.669115545670225,
+    "lon": -37.68549978173191,
+    "cerrado_share": 0.0,
+    "n_focos": 1686
+  },
+  {
+    "state": "CE",
+    "municipality": "CARIRE",
+    "lat": -3.9254280208333334,
+    "lon": -40.518332057598045,
+    "cerrado_share": 0.0,
+    "n_focos": 1632
+  },
+  {
+    "state": "CE",
+    "municipality": "GRANJA",
+    "lat": -3.219801443683883,
+    "lon": -40.97161539514624,
+    "cerrado_share": 0.0,
+    "n_focos": 1607
+  },
+  {
+    "state": "CE",
+    "municipality": "ACOPIARA",
+    "lat": -6.146100344387754,
+    "lon": -39.53458450637755,
+    "cerrado_share": 0.0,
+    "n_focos": 1568
+  },
+  {
+    "state": "CE",
+    "municipality": "QUIXERAMOBIM",
+    "lat": -5.265382085843374,
+    "lon": -39.32286719126506,
+    "cerrado_share": 0.0,
+    "n_focos": 1328
+  },
+  {
+    "state": "CE",
+    "municipality": "CANINDE",
+    "lat": -4.447163093964859,
+    "lon": -39.37274395721925,
+    "cerrado_share": 0.0,
+    "n_focos": 1309
+  },
+  {
+    "state": "CE",
+    "municipality": "BOA VIAGEM",
+    "lat": -5.0653639005439,
+    "lon": -39.80504407925408,
+    "cerrado_share": 0.0,
+    "n_focos": 1287
+  },
+  {
+    "state": "CE",
+    "municipality": "VICOSA DO CEARA",
+    "lat": -3.557526392156863,
+    "lon": -41.13391918352941,
+    "cerrado_share": 0.0,
+    "n_focos": 1275
+  },
+  {
+    "state": "CE",
+    "municipality": "IPUEIRAS",
+    "lat": -4.5574513826940235,
+    "lon": -40.802037818911685,
+    "cerrado_share": 0.0,
+    "n_focos": 1121
+  },
+  {
+    "state": "CE",
+    "municipality": "TAUA",
+    "lat": -5.932834927927928,
+    "lon": -40.247874270270266,
+    "cerrado_share": 0.0,
+    "n_focos": 1110
+  },
+  {
+    "state": "MA",
+    "municipality": "MIRADOR",
+    "lat": -6.422724544255448,
+    "lon": -44.87070490846637,
+    "cerrado_share": 1.0,
+    "n_focos": 36391
+  },
+  {
+    "state": "MA",
+    "municipality": "BALSAS",
+    "lat": -8.297942181079167,
+    "lon": -46.36281427739866,
+    "cerrado_share": 1.0,
+    "n_focos": 26817
+  },
+  {
+    "state": "MA",
+    "municipality": "ALTO PARNAIBA",
+    "lat": -9.531801526825253,
+    "lon": -46.152867011600115,
+    "cerrado_share": 1.0,
+    "n_focos": 25517
+  },
+  {
+    "state": "MA",
+    "municipality": "BARRA DO CORDA",
+    "lat": -5.579277800353357,
+    "lon": -45.22431912279152,
+    "cerrado_share": 1.0,
+    "n_focos": 20376
+  },
+  {
+    "state": "MA",
+    "municipality": "GRAJAU",
+    "lat": -5.880220629124062,
+    "lon": -45.88470574603334,
+    "cerrado_share": 0.978995617790762,
+    "n_focos": 19853
+  },
+  {
+    "state": "MA",
+    "municipality": "CAXIAS",
+    "lat": -4.867494059817225,
+    "lon": -43.25434557227914,
+    "cerrado_share": 1.0,
+    "n_focos": 14444
+  },
+  {
+    "state": "MA",
+    "municipality": "FERNANDO FALCAO",
+    "lat": -6.192406366945477,
+    "lon": -45.28732278198575,
+    "cerrado_share": 1.0,
+    "n_focos": 12912
+  },
+  {
+    "state": "MA",
+    "municipality": "BENEDITO LEITE",
+    "lat": -7.108357087455829,
+    "lon": -44.53838408065371,
+    "cerrado_share": 1.0,
+    "n_focos": 11320
+  },
+  {
+    "state": "MA",
+    "municipality": "RIACHAO",
+    "lat": -7.663964805829991,
+    "lon": -46.6595640839284,
+    "cerrado_share": 1.0,
+    "n_focos": 10223
+  },
+  {
+    "state": "MA",
+    "municipality": "ALDEIAS ALTAS",
+    "lat": -4.487858172948547,
+    "lon": -43.345435979973296,
+    "cerrado_share": 1.0,
+    "n_focos": 9737
+  },
+  {
+    "state": "MA",
+    "municipality": "SAO FELIX DE BALSAS",
+    "lat": -7.080375235069886,
+    "lon": -44.88138133407455,
+    "cerrado_share": 1.0,
+    "n_focos": 9444
+  },
+  {
+    "state": "MA",
+    "municipality": "COLINAS",
+    "lat": -6.082461512641205,
+    "lon": -44.155676501667564,
+    "cerrado_share": 1.0,
+    "n_focos": 9295
+  },
+  {
+    "state": "MA",
+    "municipality": "BURITI BRAVO",
+    "lat": -5.780560092190889,
+    "lon": -43.83675851052061,
+    "cerrado_share": 1.0,
+    "n_focos": 9220
+  },
+  {
+    "state": "MA",
+    "municipality": "CAROLINA",
+    "lat": -7.492969401681407,
+    "lon": -47.13718785063872,
+    "cerrado_share": 1.0,
+    "n_focos": 9159
+  },
+  {
+    "state": "MA",
+    "municipality": "LAGOA DO MATO",
+    "lat": -6.106935634157009,
+    "lon": -43.43681456461841,
+    "cerrado_share": 0.9433632188935054,
+    "n_focos": 9146
+  },
+  {
+    "state": "PI",
+    "municipality": "URUCUI",
+    "lat": -7.654015342430149,
+    "lon": -44.59190056746805,
+    "cerrado_share": 1.0,
+    "n_focos": 23085
+  },
+  {
+    "state": "PI",
+    "municipality": "BAIXA GRANDE DO RIBEIRO",
+    "lat": -8.461559809839832,
+    "lon": -45.14565439301895,
+    "cerrado_share": 1.0,
+    "n_focos": 15671
+  },
+  {
+    "state": "PI",
+    "municipality": "CANTO DO BURITI",
+    "lat": -8.19155149049259,
+    "lon": -43.249203022683034,
+    "cerrado_share": 0.09597245096571343,
+    "n_focos": 13358
+  },
+  {
+    "state": "PI",
+    "municipality": "SANTA FILOMENA",
+    "lat": -8.964702737468528,
+    "lon": -45.679367313801784,
+    "cerrado_share": 1.0,
+    "n_focos": 13107
+  },
+  {
+    "state": "PI",
+    "municipality": "RIBEIRO GONCALVES",
+    "lat": -7.879816513901879,
+    "lon": -45.33159168361534,
+    "cerrado_share": 1.0,
+    "n_focos": 11761
+  },
+  {
+    "state": "PI",
+    "municipality": "FLORIANO",
+    "lat": -7.041629489038343,
+    "lon": -43.049242113285004,
+    "cerrado_share": 0.06638134334876408,
+    "n_focos": 11449
+  },
+  {
+    "state": "PI",
+    "municipality": "SEBASTIAO LEAL",
+    "lat": -7.817099627798508,
+    "lon": -44.107158398507465,
+    "cerrado_share": 0.9916977611940299,
+    "n_focos": 10720
+  },
+  {
+    "state": "PI",
+    "municipality": "SAO MIGUEL DO TAPUIO",
+    "lat": -5.628599917437723,
+    "lon": -41.227224243701066,
+    "cerrado_share": 0.0,
+    "n_focos": 7025
+  },
+  {
+    "state": "PI",
+    "municipality": "PIMENTEIRAS",
+    "lat": -6.216300850070061,
+    "lon": -41.26317212953448,
+    "cerrado_share": 0.0,
+    "n_focos": 6423
+  },
+  {
+    "state": "PI",
+    "municipality": "PALMEIRAIS",
+    "lat": -5.890606733333334,
+    "lon": -42.93224929916666,
+    "cerrado_share": 0.0095,
+    "n_focos": 6000
+  },
+  {
+    "state": "PI",
+    "municipality": "PARNAGUA",
+    "lat": -10.28177359103079,
+    "lon": -44.523359339524774,
+    "cerrado_share": 1.0,
+    "n_focos": 5976
+  },
+  {
+    "state": "PI",
+    "municipality": "BOM JESUS",
+    "lat": -9.14125851232546,
+    "lon": -44.82034164540596,
+    "cerrado_share": 0.9998276159282882,
+    "n_focos": 5801
+  },
+  {
+    "state": "PI",
+    "municipality": "GUADALUPE",
+    "lat": -6.871619766580214,
+    "lon": -43.69282339162653,
+    "cerrado_share": 1.0,
+    "n_focos": 5398
+  },
+  {
+    "state": "PI",
+    "municipality": "REGENERACAO",
+    "lat": -6.311753216266173,
+    "lon": -42.52450698890943,
+    "cerrado_share": 0.0,
+    "n_focos": 4869
+  },
+  {
+    "state": "PI",
+    "municipality": "BURITI DOS MONTES",
+    "lat": -5.221424804457068,
+    "lon": -41.12389138737164,
+    "cerrado_share": 0.0,
+    "n_focos": 4577
+  },
+  {
+    "state": "TO",
+    "municipality": "PARANA",
+    "lat": -12.789996810204396,
+    "lon": -47.914273773290304,
+    "cerrado_share": 1.0,
+    "n_focos": 32535
+  },
+  {
+    "state": "TO",
+    "municipality": "ARRAIAS",
+    "lat": -12.810870556038228,
+    "lon": -47.05224540911793,
+    "cerrado_share": 1.0,
+    "n_focos": 21869
+  },
+  {
+    "state": "TO",
+    "municipality": "LAGOA DA CONFUSAO",
+    "lat": -11.112455090029691,
+    "lon": -50.266645319461745,
+    "cerrado_share": 1.0,
+    "n_focos": 20882
+  },
+  {
+    "state": "TO",
+    "municipality": "FORMOSO DO ARAGUAIA",
+    "lat": -12.044542909624532,
+    "lon": -50.31643785482238,
+    "cerrado_share": 1.0,
+    "n_focos": 19762
+  },
+  {
+    "state": "TO",
+    "municipality": "MATEIROS",
+    "lat": -10.622007555874955,
+    "lon": -46.55833612504491,
+    "cerrado_share": 1.0,
+    "n_focos": 13915
+  },
+  {
+    "state": "TO",
+    "municipality": "LIZARDA",
+    "lat": -9.511618633921138,
+    "lon": -46.95121325073791,
+    "cerrado_share": 1.0,
+    "n_focos": 13213
+  },
+  {
+    "state": "TO",
+    "municipality": "PIUM",
+    "lat": -10.291249888316152,
+    "lon": -50.16223949664168,
+    "cerrado_share": 1.0,
+    "n_focos": 12804
+  },
+  {
+    "state": "TO",
+    "municipality": "PONTE ALTA DO TOCANTINS",
+    "lat": -10.774225323903583,
+    "lon": -47.280642300552394,
+    "cerrado_share": 1.0,
+    "n_focos": 11948
+  },
+  {
+    "state": "TO",
+    "municipality": "GOIATINS",
+    "lat": -8.15939880298171,
+    "lon": -47.40672342238017,
+    "cerrado_share": 1.0,
+    "n_focos": 11537
+  },
+  {
+    "state": "TO",
+    "municipality": "RIO SONO",
+    "lat": -9.66154363377126,
+    "lon": -47.595092425399734,
+    "cerrado_share": 1.0,
+    "n_focos": 9819
+  },
+  {
+    "state": "TO",
+    "municipality": "PONTE ALTA DO BOM JESUS",
+    "lat": -11.951914213068182,
+    "lon": -46.47450708778408,
+    "cerrado_share": 1.0,
+    "n_focos": 7040
+  },
+  {
+    "state": "TO",
+    "municipality": "NATIVIDADE",
+    "lat": -11.829508438095239,
+    "lon": -47.613331019780226,
+    "cerrado_share": 1.0,
+    "n_focos": 6825
+  },
+  {
+    "state": "TO",
+    "municipality": "TOCANTINIA",
+    "lat": -9.584476238424225,
+    "lon": -48.147555225929736,
+    "cerrado_share": 1.0,
+    "n_focos": 6803
+  },
+  {
+    "state": "TO",
+    "municipality": "NOVO JARDIM",
+    "lat": -11.781774287090562,
+    "lon": -46.581670802504824,
+    "cerrado_share": 1.0,
+    "n_focos": 6228
+  },
+  {
+    "state": "TO",
+    "municipality": "DIANOPOLIS",
+    "lat": -11.701108981557043,
+    "lon": -46.78389634323486,
+    "cerrado_share": 1.0,
+    "n_focos": 6127
+  }
+]

@@ -1,0 +1,15 @@
+\begin{resulttable}{Feature ablation on Cear\'{a} test split (model trained on Cear\'{a} only; YES alert @ $\tau=0.30$).}{tab:ablation-real}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Feature set} & \textbf{Precision} & \textbf{Recall} \\
+\midrule
+Fire-history only & 84.8\% & 96.7\% \\
+Drought-days only & 89.3\% & 81.8\% \\
+Fire-risk only & 88.7\% & 83.3\% \\
+Fire + drought & 84.2\% & 92.2\% \\
+Fire + risk & 84.8\% & 94.0\% \\
+Drought + risk & 88.3\% & 80.9\% \\
+Full (fire + drought + risk) & 84.8\% & 91.6\% \\
+\bottomrule
+\end{tabular}
+\end{resulttable}

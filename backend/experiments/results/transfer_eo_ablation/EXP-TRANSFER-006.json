@@ -1,0 +1,668 @@
+{
+  "experiment": "EXP-TRANSFER-006",
+  "purpose": "Multi-year dry-season replication (2024/2025) + CE LOMO",
+  "features": "INPE-native drought + Cerrado share + fire history (real CSV; no synthetic)",
+  "data_provenance": {
+    "2025_csv": "INPE BDQueimadas state dry-season extracts",
+    "2024_csv": "INPE annual focos_br_todos-sats_2024.csv filtered Jul\u2013Dec",
+    "fixed_municipalities": "2025 top-15 per state",
+    "synthetic": false
+  },
+  "transfer": [
+    {
+      "train_year": "2025",
+      "test_year": "2024",
+      "target": "CE",
+      "yes_prev_test": 0.8342342342342343,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.8671726755218216,
+        "recall": 0.9870410367170627,
+        "tp": 457,
+        "fp": 70,
+        "fn": 6
+      },
+      "ce_calibrated": {
+        "precision": 0.8969957081545065,
+        "recall": 0.9028077753779697,
+        "tp": 418,
+        "fp": 48,
+        "fn": 45
+      },
+      "tau_star": 0.475,
+      "fire_baseline": {
+        "precision": 0.8987341772151899,
+        "recall": 0.9200863930885529
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2024",
+      "target": "MA",
+      "yes_prev_test": 0.6918918918918919,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.7858672376873662,
+        "recall": 0.9557291666666666,
+        "tp": 367,
+        "fp": 100,
+        "fn": 17
+      },
+      "ce_calibrated": {
+        "precision": 0.8156028368794326,
+        "recall": 0.8984375,
+        "tp": 345,
+        "fp": 78,
+        "fn": 39
+      },
+      "tau_star": 0.39999999999999997,
+      "fire_baseline": {
+        "precision": 0.8383084577114428,
+        "recall": 0.8776041666666666
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2024",
+      "target": "PI",
+      "yes_prev_test": 0.47927927927927927,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.6035805626598465,
+        "recall": 0.8872180451127819,
+        "tp": 236,
+        "fp": 155,
+        "fn": 30
+      },
+      "ce_calibrated": {
+        "precision": 0.6736111111111112,
+        "recall": 0.7293233082706767,
+        "tp": 194,
+        "fp": 94,
+        "fn": 72
+      },
+      "tau_star": 0.42499999999999993,
+      "fire_baseline": {
+        "precision": 0.7072368421052632,
+        "recall": 0.8082706766917294
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2024",
+      "target": "TO",
+      "yes_prev_test": 0.3081081081081081,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.4548022598870056,
+        "recall": 0.9415204678362573,
+        "tp": 161,
+        "fp": 193,
+        "fn": 10
+      },
+      "ce_calibrated": {
+        "precision": 0.4562841530054645,
+        "recall": 0.9766081871345029,
+        "tp": 167,
+        "fp": 199,
+        "fn": 4
+      },
+      "tau_star": 0.22499999999999998,
+      "fire_baseline": {
+        "precision": 0.5488372093023256,
+        "recall": 0.6900584795321637
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2025",
+      "target": "CE",
+      "yes_prev_test": 0.8108108108108109,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.8369351669941061,
+        "recall": 0.9466666666666667,
+        "tp": 426,
+        "fp": 83,
+        "fn": 24
+      },
+      "ce_calibrated": {
+        "precision": 0.9105263157894737,
+        "recall": 0.7688888888888888,
+        "tp": 346,
+        "fp": 34,
+        "fn": 104
+      },
+      "tau_star": 0.675,
+      "fire_baseline": {
+        "precision": 0.8891257995735607,
+        "recall": 0.9266666666666666
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2025",
+      "target": "MA",
+      "yes_prev_test": 0.3837837837837838,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.5862068965517241,
+        "recall": 0.8779342723004695,
+        "tp": 187,
+        "fp": 132,
+        "fn": 26
+      },
+      "ce_calibrated": {
+        "precision": 0.7216494845360825,
+        "recall": 0.6572769953051644,
+        "tp": 140,
+        "fp": 54,
+        "fn": 73
+      },
+      "tau_star": 0.475,
+      "fire_baseline": {
+        "precision": 0.7113821138211383,
+        "recall": 0.8215962441314554
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2025",
+      "target": "PI",
+      "yes_prev_test": 0.3567567567567568,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.580327868852459,
+        "recall": 0.8939393939393939,
+        "tp": 177,
+        "fp": 128,
+        "fn": 21
+      },
+      "ce_calibrated": {
+        "precision": 0.6419753086419753,
+        "recall": 0.7878787878787878,
+        "tp": 156,
+        "fp": 87,
+        "fn": 42
+      },
+      "tau_star": 0.35,
+      "fire_baseline": {
+        "precision": 0.7191489361702128,
+        "recall": 0.8535353535353535
+      }
+    },
+    {
+      "train_year": "2025",
+      "test_year": "2025",
+      "target": "TO",
+      "yes_prev_test": 0.16036036036036036,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.354978354978355,
+        "recall": 0.9213483146067416,
+        "tp": 82,
+        "fp": 149,
+        "fn": 7
+      },
+      "ce_calibrated": {
+        "precision": 0.354978354978355,
+        "recall": 0.9213483146067416,
+        "tp": 82,
+        "fp": 149,
+        "fn": 7
+      },
+      "tau_star": 0.3,
+      "fire_baseline": {
+        "precision": 0.45864661654135336,
+        "recall": 0.6853932584269663
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2024",
+      "target": "CE",
+      "yes_prev_test": 0.8342342342342343,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.874,
+        "recall": 0.9438444924406048,
+        "tp": 437,
+        "fp": 63,
+        "fn": 26
+      },
+      "ce_calibrated": {
+        "precision": 0.9056179775280899,
+        "recall": 0.8704103671706264,
+        "tp": 403,
+        "fp": 42,
+        "fn": 60
+      },
+      "tau_star": 0.44999999999999996,
+      "fire_baseline": {
+        "precision": 0.8987341772151899,
+        "recall": 0.9200863930885529
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2024",
+      "target": "MA",
+      "yes_prev_test": 0.6918918918918919,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.8008948545861297,
+        "recall": 0.9322916666666666,
+        "tp": 358,
+        "fp": 89,
+        "fn": 26
+      },
+      "ce_calibrated": {
+        "precision": 0.813953488372093,
+        "recall": 0.9114583333333334,
+        "tp": 350,
+        "fp": 80,
+        "fn": 34
+      },
+      "tau_star": 0.32499999999999996,
+      "fire_baseline": {
+        "precision": 0.8383084577114428,
+        "recall": 0.8776041666666666
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2024",
+      "target": "PI",
+      "yes_prev_test": 0.47927927927927927,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.6336088154269972,
+        "recall": 0.8646616541353384,
+        "tp": 230,
+        "fp": 133,
+        "fn": 36
+      },
+      "ce_calibrated": {
+        "precision": 0.6613924050632911,
+        "recall": 0.7857142857142857,
+        "tp": 209,
+        "fp": 107,
+        "fn": 57
+      },
+      "tau_star": 0.35,
+      "fire_baseline": {
+        "precision": 0.7072368421052632,
+        "recall": 0.8082706766917294
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2024",
+      "target": "TO",
+      "yes_prev_test": 0.3081081081081081,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.5,
+        "recall": 0.8128654970760234,
+        "tp": 139,
+        "fp": 139,
+        "fn": 32
+      },
+      "ce_calibrated": {
+        "precision": 0.488135593220339,
+        "recall": 0.8421052631578947,
+        "tp": 144,
+        "fp": 151,
+        "fn": 27
+      },
+      "tau_star": 0.27499999999999997,
+      "fire_baseline": {
+        "precision": 0.5488372093023256,
+        "recall": 0.6900584795321637
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2025",
+      "target": "CE",
+      "yes_prev_test": 0.8108108108108109,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.8588709677419355,
+        "recall": 0.9466666666666667,
+        "tp": 426,
+        "fp": 70,
+        "fn": 24
+      },
+      "ce_calibrated": {
+        "precision": 0.9018087855297158,
+        "recall": 0.7755555555555556,
+        "tp": 349,
+        "fp": 38,
+        "fn": 101
+      },
+      "tau_star": 0.625,
+      "fire_baseline": {
+        "precision": 0.8891257995735607,
+        "recall": 0.9266666666666666
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2025",
+      "target": "MA",
+      "yes_prev_test": 0.3837837837837838,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.6555183946488294,
+        "recall": 0.92018779342723,
+        "tp": 196,
+        "fp": 103,
+        "fn": 17
+      },
+      "ce_calibrated": {
+        "precision": 0.7475247524752475,
+        "recall": 0.7089201877934272,
+        "tp": 151,
+        "fp": 51,
+        "fn": 62
+      },
+      "tau_star": 0.49999999999999994,
+      "fire_baseline": {
+        "precision": 0.7113821138211383,
+        "recall": 0.8215962441314554
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2025",
+      "target": "PI",
+      "yes_prev_test": 0.3567567567567568,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.6340579710144928,
+        "recall": 0.8838383838383839,
+        "tp": 175,
+        "fp": 101,
+        "fn": 23
+      },
+      "ce_calibrated": {
+        "precision": 0.6896551724137931,
+        "recall": 0.8080808080808081,
+        "tp": 160,
+        "fp": 72,
+        "fn": 38
+      },
+      "tau_star": 0.37499999999999994,
+      "fire_baseline": {
+        "precision": 0.7191489361702128,
+        "recall": 0.8535353535353535
+      }
+    },
+    {
+      "train_year": "2024",
+      "test_year": "2025",
+      "target": "TO",
+      "yes_prev_test": 0.16036036036036036,
+      "n_test": 555,
+      "zero_shot": {
+        "precision": 0.38764044943820225,
+        "recall": 0.7752808988764045,
+        "tp": 69,
+        "fp": 109,
+        "fn": 20
+      },
+      "ce_calibrated": {
+        "precision": 0.43884892086330934,
+        "recall": 0.6853932584269663,
+        "tp": 61,
+        "fp": 78,
+        "fn": 28
+      },
+      "tau_star": 0.32499999999999996,
+      "fire_baseline": {
+        "precision": 0.45864661654135336,
+        "recall": 0.6853932584269663
+      }
+    }
+  ],
+  "lomo_ce_2025": {
+    "n_folds": 15,
+    "precision_mean": 0.8832488621544435,
+    "precision_std": 0.08059456652089206,
+    "precision_min": 0.6666666666666666,
+    "precision_max": 0.967741935483871,
+    "folds": [
+      {
+        "held_out_mun": "CRATEUS",
+        "n_test": 37,
+        "yes_support": 35,
+        "precision": 0.967741935483871,
+        "recall": 0.8571428571428571,
+        "tp": 30,
+        "fp": 1,
+        "fn": 5,
+        "tau": 0.625
+      },
+      {
+        "held_out_mun": "SOBRAL",
+        "n_test": 37,
+        "yes_support": 30,
+        "precision": 0.8928571428571429,
+        "recall": 0.8333333333333334,
+        "tp": 25,
+        "fp": 3,
+        "fn": 5,
+        "tau": 0.625
+      },
+      {
+        "held_out_mun": "ICO",
+        "n_test": 37,
+        "yes_support": 29,
+        "precision": 0.88,
+        "recall": 0.7586206896551724,
+        "tp": 22,
+        "fp": 3,
+        "fn": 7,
+        "tau": 0.575
+      },
+      {
+        "held_out_mun": "SANTA QUITERIA",
+        "n_test": 37,
+        "yes_support": 31,
+        "precision": 0.8666666666666667,
+        "recall": 0.8387096774193549,
+        "tp": 26,
+        "fp": 4,
+        "fn": 5,
+        "tau": 0.5499999999999999
+      },
+      {
+        "held_out_mun": "QUITERIANOPOLIS",
+        "n_test": 37,
+        "yes_support": 22,
+        "precision": 0.7142857142857143,
+        "recall": 0.45454545454545453,
+        "tp": 10,
+        "fp": 4,
+        "fn": 12,
+        "tau": 0.6
+      },
+      {
+        "held_out_mun": "ARACATI",
+        "n_test": 37,
+        "yes_support": 20,
+        "precision": 0.6666666666666666,
+        "recall": 0.1,
+        "tp": 2,
+        "fp": 1,
+        "fn": 18,
+        "tau": 0.75
+      },
+      {
+        "held_out_mun": "CARIRE",
+        "n_test": 37,
+        "yes_support": 31,
+        "precision": 0.9310344827586207,
+        "recall": 0.8709677419354839,
+        "tp": 27,
+        "fp": 2,
+        "fn": 4,
+        "tau": 0.65
+      },
+      {
+        "held_out_mun": "GRANJA",
+        "n_test": 37,
+        "yes_support": 32,
+        "precision": 0.9117647058823529,
+        "recall": 0.96875,
+        "tp": 31,
+        "fp": 3,
+        "fn": 1,
+        "tau": 0.65
+      },
+      {
+        "held_out_mun": "ACOPIARA",
+        "n_test": 37,
+        "yes_support": 35,
+        "precision": 0.9230769230769231,
+        "recall": 0.6857142857142857,
+        "tp": 24,
+        "fp": 2,
+        "fn": 11,
+        "tau": 0.6
+      },
+      {
+        "held_out_mun": "QUIXERAMOBIM",
+        "n_test": 37,
+        "yes_support": 30,
+        "precision": 0.8666666666666667,
+        "recall": 0.8666666666666667,
+        "tp": 26,
+        "fp": 4,
+        "fn": 4,
+        "tau": 0.675
+      },
+      {
+        "held_out_mun": "CANINDE",
+        "n_test": 37,
+        "yes_support": 32,
+        "precision": 0.9090909090909091,
+        "recall": 0.9375,
+        "tp": 30,
+        "fp": 3,
+        "fn": 2,
+        "tau": 0.6
+      },
+      {
+        "held_out_mun": "BOA VIAGEM",
+        "n_test": 37,
+        "yes_support": 33,
+        "precision": 0.9393939393939394,
+        "recall": 0.9393939393939394,
+        "tp": 31,
+        "fp": 2,
+        "fn": 2,
+        "tau": 0.625
+      },
+      {
+        "held_out_mun": "VICOSA DO CEARA",
+        "n_test": 37,
+        "yes_support": 28,
+        "precision": 0.9230769230769231,
+        "recall": 0.8571428571428571,
+        "tp": 24,
+        "fp": 2,
+        "fn": 4,
+        "tau": 0.575
+      },
+      {
+        "held_out_mun": "IPUEIRAS",
+        "n_test": 37,
+        "yes_support": 30,
+        "precision": 0.9230769230769231,
+        "recall": 0.8,
+        "tp": 24,
+        "fp": 2,
+        "fn": 6,
+        "tau": 0.525
+      },
+      {
+        "held_out_mun": "TAUA",
+        "n_test": 37,
+        "yes_support": 32,
+        "precision": 0.9333333333333333,
+        "recall": 0.875,
+        "tp": 28,
+        "fp": 2,
+        "fn": 4,
+        "tau": 0.6
+      }
+    ]
+  },
+  "figures": [
+    "/Volumes/NAUBER/HomeOffload/projects/QueimandasGemeosDigitais/ceara-queimadas/figures/transfer-eo-multiyear-lomo.png"
+  ],
+  "packs_meta": {
+    "2024": {
+      "CE": {
+        "total_focos": 18404,
+        "drought_coverage": 0.5493624772313297,
+        "mean_cerrado_share": 0.0,
+        "n_test": 555,
+        "yes_prev_test": 0.8342342342342343
+      },
+      "MA": {
+        "total_focos": 172956,
+        "drought_coverage": 0.853551912568306,
+        "mean_cerrado_share": 0.990798510529782,
+        "n_test": 555,
+        "yes_prev_test": 0.6918918918918919
+      },
+      "PI": {
+        "total_focos": 95426,
+        "drought_coverage": 0.6797814207650273,
+        "mean_cerrado_share": 0.5520354641741247,
+        "n_test": 555,
+        "yes_prev_test": 0.47927927927927927
+      },
+      "TO": {
+        "total_focos": 256393,
+        "drought_coverage": 0.6263736263736264,
+        "mean_cerrado_share": 0.9999971842685081,
+        "n_test": 555,
+        "yes_prev_test": 0.3081081081081081
+      }
+    },
+    "2025": {
+      "CE": {
+        "total_focos": 24573,
+        "drought_coverage": 0.5818840579710145,
+        "mean_cerrado_share": 0.0,
+        "n_test": 555,
+        "yes_prev_test": 0.8108108108108109
+      },
+      "MA": {
+        "total_focos": 233854,
+        "drought_coverage": 0.7876811594202898,
+        "mean_cerrado_share": 0.9948239224456178,
+        "n_test": 555,
+        "yes_prev_test": 0.3837837837837838
+      },
+      "PI": {
+        "total_focos": 145220,
+        "drought_coverage": 0.6847826086956522,
+        "mean_cerrado_share": 0.5442252780957865,
+        "n_test": 555,
+        "yes_prev_test": 0.3567567567567568
+      },
+      "TO": {
+        "total_focos": 201307,
+        "drought_coverage": 0.6681159420289855,
+        "mean_cerrado_share": 1.0,
+        "n_test": 555,
+        "yes_prev_test": 0.16036036036036036
+      }
+    }
+  }
+}

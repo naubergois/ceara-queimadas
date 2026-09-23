@@ -1,0 +1,437 @@
+{
+  "experiment": "EXP-TRANSFER-008",
+  "purpose": "MapBiomas Fire Collection 5 annual burned area vs INPE hotspots and CE+\u03c4* municipal YES alert rates (2024--2025)",
+  "synthetic": false,
+  "mapbiomas": {
+    "product": "MapBiomas Fire Collection 5 annual burned vectors v1",
+    "years": [
+      "2024",
+      "2025"
+    ],
+    "source": "https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/annual_burned_vectors_v1/",
+    "grain": "municipality \u00d7 year (clipped polygon area, EPSG:5880)",
+    "not_daily_ba_labels": true
+  },
+  "n_municipality_years": 120,
+  "correlations": {
+    "overall": {
+      "burned_ha_vs_n_focos": {
+        "rho": 0.9275815250473488,
+        "pvalue": 2.7797599916049273e-52,
+        "n": 120
+      },
+      "burned_ha_vs_alert_rate_cal": {
+        "rho": -0.4512907454672092,
+        "pvalue": 2.3023051748762862e-07,
+        "n": 120
+      },
+      "burned_ha_vs_mean_yes_proba": {
+        "rho": -0.5907354677408152,
+        "pvalue": 1.2294092389895904e-12,
+        "n": 120
+      },
+      "burned_frac_vs_alert_rate_cal": {
+        "rho": -0.5587210656880409,
+        "pvalue": 3.323953124175502e-11,
+        "n": 120
+      },
+      "burned_ha_vs_baseline_fire_rate": {
+        "rho": -0.6142920962898405,
+        "pvalue": 8.533366975229599e-14,
+        "n": 120
+      }
+    },
+    "by_state": {
+      "CE": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.624318615499701,
+          "pvalue": 0.0002267498908924366,
+          "n": 30
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": -0.3680064788483235,
+          "pvalue": 0.045408957339556556,
+          "n": 30
+        },
+        "burned_ha_vs_mean_yes_proba": {
+          "rho": -0.19688542825361513,
+          "pvalue": 0.2970341522802546,
+          "n": 30
+        }
+      },
+      "MA": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.8522803114571746,
+          "pvalue": 2.283654405380583e-09,
+          "n": 30
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": -0.2897551907947385,
+          "pvalue": 0.12038692517336647,
+          "n": 30
+        },
+        "burned_ha_vs_mean_yes_proba": {
+          "rho": -0.36151279199110126,
+          "pvalue": 0.049656329651384404,
+          "n": 30
+        }
+      },
+      "PI": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.8295884315906562,
+          "pvalue": 1.456174241721689e-08,
+          "n": 30
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": -0.5835294101291134,
+          "pvalue": 0.0007122977413305873,
+          "n": 30
+        },
+        "burned_ha_vs_mean_yes_proba": {
+          "rho": -0.5853170189098998,
+          "pvalue": 0.0006795837838299537,
+          "n": 30
+        }
+      },
+      "TO": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.9123470522803115,
+          "pvalue": 2.249666925647855e-12,
+          "n": 30
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": 0.24331580397999455,
+          "pvalue": 0.19509901237762467,
+          "n": 30
+        },
+        "burned_ha_vs_mean_yes_proba": {
+          "rho": 0.1959955506117909,
+          "pvalue": 0.2992666522826898,
+          "n": 30
+        }
+      }
+    },
+    "by_year": {
+      "2024": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.9314661221532724,
+          "pvalue": 3.8024991800847075e-27,
+          "n": 60
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": -0.3173267103130851,
+          "pvalue": 0.013491984736517889,
+          "n": 60
+        }
+      },
+      "2025": {
+        "burned_ha_vs_n_focos": {
+          "rho": 0.9000833564879135,
+          "pvalue": 1.3686585739447856e-22,
+          "n": 60
+        },
+        "burned_ha_vs_alert_rate_cal": {
+          "rho": -0.5103059941284073,
+          "pvalue": 3.108943068743702e-05,
+          "n": 60
+        }
+      }
+    },
+    "state_demeaned": {
+      "burned_ha_vs_n_focos": {
+        "rho": 0.8837191536216417,
+        "pvalue": 1.0202140435423497e-40,
+        "n": 120
+      },
+      "burned_ha_vs_alert_rate_cal": {
+        "rho": -0.10418978634432881,
+        "pvalue": 0.2574323216918281,
+        "n": 120
+      }
+    }
+  },
+  "terciles": [
+    {
+      "year": "2024",
+      "state": "CE",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 186.6216053122086,
+      "mean_alert_rate_cal": 0.6972972972972973,
+      "mean_n_focos": 864.0
+    },
+    {
+      "year": "2024",
+      "state": "CE",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 597.4671011159087,
+      "mean_alert_rate_cal": 0.8486486486486486,
+      "mean_n_focos": 1402.8
+    },
+    {
+      "year": "2024",
+      "state": "CE",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 1522.5211706160262,
+      "mean_alert_rate_cal": 0.8594594594594595,
+      "mean_n_focos": 1414.0
+    },
+    {
+      "year": "2024",
+      "state": "MA",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 11985.489313736816,
+      "mean_alert_rate_cal": 0.9351351351351351,
+      "mean_n_focos": 6658.8
+    },
+    {
+      "year": "2024",
+      "state": "MA",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 39369.178576029924,
+      "mean_alert_rate_cal": 0.5783783783783785,
+      "mean_n_focos": 9296.0
+    },
+    {
+      "year": "2024",
+      "state": "MA",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 141843.7585229153,
+      "mean_alert_rate_cal": 0.8108108108108107,
+      "mean_n_focos": 18636.4
+    },
+    {
+      "year": "2024",
+      "state": "PI",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 8330.584112515431,
+      "mean_alert_rate_cal": 0.7351351351351352,
+      "mean_n_focos": 2175.4
+    },
+    {
+      "year": "2024",
+      "state": "PI",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 24233.69151315734,
+      "mean_alert_rate_cal": 0.5135135135135135,
+      "mean_n_focos": 4571.6
+    },
+    {
+      "year": "2024",
+      "state": "PI",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 87877.8429024429,
+      "mean_alert_rate_cal": 0.4594594594594595,
+      "mean_n_focos": 12338.2
+    },
+    {
+      "year": "2024",
+      "state": "TO",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 10471.675943418795,
+      "mean_alert_rate_cal": 0.5135135135135135,
+      "mean_n_focos": 3672.6
+    },
+    {
+      "year": "2024",
+      "state": "TO",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 90692.63817727363,
+      "mean_alert_rate_cal": 0.518918918918919,
+      "mean_n_focos": 9857.8
+    },
+    {
+      "year": "2024",
+      "state": "TO",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 308919.4024960117,
+      "mean_alert_rate_cal": 0.5621621621621622,
+      "mean_n_focos": 37748.2
+    },
+    {
+      "year": "2025",
+      "state": "CE",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 699.9083343270123,
+      "mean_alert_rate_cal": 0.8216216216216216,
+      "mean_n_focos": 1328.2
+    },
+    {
+      "year": "2025",
+      "state": "CE",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 2010.0596467721243,
+      "mean_alert_rate_cal": 0.6918918918918919,
+      "mean_n_focos": 1485.6
+    },
+    {
+      "year": "2025",
+      "state": "CE",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 3617.7536982217143,
+      "mean_alert_rate_cal": 0.5405405405405406,
+      "mean_n_focos": 2100.8
+    },
+    {
+      "year": "2025",
+      "state": "MA",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 30358.636049607518,
+      "mean_alert_rate_cal": 0.4864864864864865,
+      "mean_n_focos": 10368.4
+    },
+    {
+      "year": "2025",
+      "state": "MA",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 56794.55391785813,
+      "mean_alert_rate_cal": 0.254054054054054,
+      "mean_n_focos": 11999.8
+    },
+    {
+      "year": "2025",
+      "state": "MA",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 173970.83483839978,
+      "mean_alert_rate_cal": 0.30810810810810807,
+      "mean_n_focos": 24402.6
+    },
+    {
+      "year": "2025",
+      "state": "PI",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 19753.89440976963,
+      "mean_alert_rate_cal": 0.5243243243243243,
+      "mean_n_focos": 7061.8
+    },
+    {
+      "year": "2025",
+      "state": "PI",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 39422.025817168644,
+      "mean_alert_rate_cal": 0.6000000000000001,
+      "mean_n_focos": 7113.4
+    },
+    {
+      "year": "2025",
+      "state": "PI",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 122631.66971202835,
+      "mean_alert_rate_cal": 0.1891891891891892,
+      "mean_n_focos": 14868.8
+    },
+    {
+      "year": "2025",
+      "state": "TO",
+      "ba_tercile": "low",
+      "n": 5,
+      "mean_burned_ha": 41344.38540233344,
+      "mean_alert_rate_cal": 0.3405405405405405,
+      "mean_n_focos": 7207.8
+    },
+    {
+      "year": "2025",
+      "state": "TO",
+      "ba_tercile": "mid",
+      "n": 5,
+      "mean_burned_ha": 102154.68883839747,
+      "mean_alert_rate_cal": 0.427027027027027,
+      "mean_n_focos": 13327.4
+    },
+    {
+      "year": "2025",
+      "state": "TO",
+      "ba_tercile": "high",
+      "n": 5,
+      "mean_burned_ha": 186976.0692462914,
+      "mean_alert_rate_cal": 0.48108108108108105,
+      "mean_n_focos": 19726.2
+    }
+  ],
+  "state_year_means": [
+    {
+      "year": "2024",
+      "state": "CE",
+      "burned_ha": 768.8699590147146,
+      "burned_frac": 0.0037914824764183758,
+      "n_focos": 1226.9333333333334,
+      "alert_rate_cal": 0.8018018018018018
+    },
+    {
+      "year": "2024",
+      "state": "MA",
+      "burned_ha": 64399.475470894016,
+      "burned_frac": 0.11532174475813299,
+      "n_focos": 11530.4,
+      "alert_rate_cal": 0.7747747747747747
+    },
+    {
+      "year": "2024",
+      "state": "PI",
+      "burned_ha": 40147.37284270523,
+      "burned_frac": 0.09602520039879513,
+      "n_focos": 6361.733333333334,
+      "alert_rate_cal": 0.5693693693693693
+    },
+    {
+      "year": "2024",
+      "state": "TO",
+      "burned_ha": 136694.57220556805,
+      "burned_frac": 0.17652949809328503,
+      "n_focos": 17092.866666666665,
+      "alert_rate_cal": 0.5315315315315315
+    },
+    {
+      "year": "2025",
+      "state": "CE",
+      "burned_ha": 2109.2405597736165,
+      "burned_frac": 0.011879652567159974,
+      "n_focos": 1638.2,
+      "alert_rate_cal": 0.6846846846846847
+    },
+    {
+      "year": "2025",
+      "state": "MA",
+      "burned_ha": 87041.34160195515,
+      "burned_frac": 0.1779203075501839,
+      "n_focos": 15590.266666666666,
+      "alert_rate_cal": 0.3495495495495496
+    },
+    {
+      "year": "2025",
+      "state": "PI",
+      "burned_ha": 60602.52997965554,
+      "burned_frac": 0.14891227291800305,
+      "n_focos": 9681.333333333334,
+      "alert_rate_cal": 0.43783783783783786
+    },
+    {
+      "year": "2025",
+      "state": "TO",
+      "burned_ha": 110158.38116234077,
+      "burned_frac": 0.17932381238169956,
+      "n_focos": 13420.466666666667,
+      "alert_rate_cal": 0.41621621621621624
+    }
+  ]
+}
