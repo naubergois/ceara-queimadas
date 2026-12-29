@@ -1,0 +1,452 @@
+% CANDIDATA FACTUAL LIMPA (card #1053, 29/12/2026) --- gerada por gerar_candidata.py.
+% Cronologia do artigo irmao corrigida; aprovacao de coautores marcada em colchetes;
+% resultados multi-ano contra modelo local e justificativa de cotas como orcamento incluidos;
+% subtitulos inline removidos em prosa continua. NAO SUBMETIDO.
+\documentclass[preprint,review,12pt,authoryear]{elsarticle}
+
+\makeatletter
+\gdef\ttdefault{cmtt}
+\makeatother
+
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{lineno}
+\linenumbers
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\do\-\do\.\do\_}
+\makeatother
+\Urlmuskip=0mu plus 2mu\relax
+\setlength{\emergencystretch}{3em}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\definecolor{orcidgreen}{HTML}{A6CE39}
+\newcommand{\orcidlink}[1]{\href{https://orcid.org/#1}{\raisebox{0.05em}{\setlength{\fboxsep}{0.9pt}\fcolorbox{orcidgreen}{orcidgreen}{\textcolor{white}{\bfseries\tiny iD}}}}}
+\usepackage{xspace}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage[margin=1in]{geometry}
+
+\setcounter{topnumber}{2}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.70}
+\renewcommand{\textfraction}{0.20}
+\renewcommand{\floatpagefraction}{0.70}
+\setkeys{Gin}{width=\linewidth,keepaspectratio}
+
+\input{figures/table-macros.tex}
+
+\journal{Remote Sensing Applications: Society and Environment}
+\title{Next-Day Municipal Hotspot Alerts: Inspection Quotas versus Yesterday's Count under Cross-State Transfer}
+
+%% Authors
+\author[unifor,cor1]{Nauber Gois\corref{cor1}\,\orcidlink{0000-0001-9361-8659}}
+\ead{naubergois@gmail.com}
+\author[usj]{Alexandre Lobo\,\orcidlink{0000-0002-6472-8784}}
+\ead{alexandre.lobo@usj.edu.mo}
+\author[unifor]{Vladia Celia Monteiro Pinheiro\,\orcidlink{0000-0002-9851-8304}}
+\ead{vladiacelia@unifor.br}
+\author[saxion]{Daniel Valente de Macedo\,\orcidlink{0000-0003-4720-6850}}
+\ead{d.valentedemacedo@saxion.nl}
+\author[unifor]{Adriano Bessa Albuquerque\,\orcidlink{0000-0002-1491-655X}}
+\ead{adrianoba@unifor.br}
+
+\address[unifor]{Universidade de Fortaleza (UNIFOR), Programa de P\'{o}s-Gradua\c{c}\~{a}o em Inform\'{a}tica Aplicada, Fortaleza, CE, Brazil}
+\address[usj]{University of Saint Joseph (USJ), Macau, China}
+\address[saxion]{Saxion University of Applied Sciences, Deventer, Netherlands}
+\cortext[cor1]{Corresponding author. E-mail: \texttt{naubergois@gmail.com}.}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\begin{abstract}
+A municipal desk that can visit only a few places each morning needs a rule for whom to inspect. The target is next-day INPE BDQueimadas hotspot \emph{points} at municipality scale (NO/UNCERTAIN/YES), not burned hectares, burned-area maps, or confirmed incidents. No civil-defense incident register and no daily burned-area layer were available, so those days were not relabeled. We train in Cear\'{a} and transfer to Maranh\~{a}o, Piau\'{i}, and Tocantins. Without today's fire, the paired test is significant when the desk inspects 8 of 15 municipalities on Piau\'{i} ($p{=}0.008$; 54.1\% vs 48.6\%). At 5 of 15 the point estimate is $+5.3$ points (65.4\% vs 60.0\%; day-blocked 95\% CI $[+0.5,+9.7]$), but McNemar does not reject equality ($p{=}0.18$). Maranh\~{a}o loses at 5 of 15 (62.7\% vs 63.8\%); Tocantins ties (29.7\%). A calibrated threshold $\tau^*$ is a queue-size trade-off, not a better ranker: it cuts Maranh\~{a}o false YES from 142 to 38 by issuing fewer alerts, and at the same alert count it ties the fire-count rule (71.5\% vs 71.1\%). That smaller queue is cheaper on Maranh\~{a}o only if a missed YES costs less than 0.63 false YES. The lesson that travels is the quota test against a local count rule, not the Cear\'{a} coefficients. MapBiomas ($\rho{=}0.93$ annual; $0.84$ monthly) checks hotspot totals, not YES days. A related Cear\'{a} municipal-alert manuscript by the same authors (originally JAG-D-26-04609, resubmitted to RSASE as RSASE-D-26-03848 [confirm current status before submission]) shares no figures or tables with this one.
+\end{abstract}
+
+\begin{keyword}
+wildfire \sep remote sensing \sep geographic transfer \sep decision support \sep natural hazards \sep operational monitoring
+\end{keyword}
+
+\end{frontmatter}
+
+%% ===================================================================
+\section{Introduction}
+\label{sec:intro}
+%% ===================================================================
+
+Wildfire monitoring in Brazil's Northeast must serve civil-defense decisions at municipality scale under prolonged drought and fragmented fuel landscapes~\cite{article:pivello2021,article:alencar2022}. From an applied remote-sensing and society perspective, the bottleneck is rarely satellite detection alone: it is how open Earth-observation streams become trustworthy municipal alerts when the same decision rule crosses state and biome boundaries. Polar-orbiting active-fire products---notably NASA FIRMS (MODIS/VIIRS) and INPE BDQueimadas---provide essential detections, yet operators still face latency between overpass and dissemination~\cite{manual:firms2024}, limited fusion with local drought and land-cover history, and---our focus---alert thresholds that are rarely recalibrated when the same pipeline crosses state boundaries. That last gap has a direct societal cost: copied thresholds inflate false municipal YES alerts and overload inspection queues just where dry-season fire is densest.
+
+The societal decision is which municipalities a desk inspects tomorrow morning. We train only in Cear\'{a}, freeze the score, and ask whether a fixed daily quota beats a local count rule after the score crosses a state boundary. $\tau^*$ is reported as a queue-size trade-off, not as a general improvement in detection.
+
+\begin{enumerate}
+    \item \textbf{Daily quota.} Without today's fire, at 5 of 15 and at 8 of 15, does the lag ranking beat yesterday's hotspot count in Maranh\~{a}o, Piau\'{i}, and Tocantins?
+    \item \textbf{Queue size.} When a calibrated threshold $\tau^*$ cuts false YES, is that a better ranker or only a shorter list?
+    \item \textbf{What does not transfer.} Which checks (years, extent, MapBiomas product correlation) stay separate from the YES label?
+\end{enumerate}
+
+This study makes four contributions: (1)~a morning inspection quota framed explicitly as an operational inspection budget (5~of~15 as a restricted queue and 8~of~15 as an intermediate queue, rather than universally optimal quotas), tested against yesterday's count and against a target-state local model trained on the same training years and lag features: on the 37-day 2025 window the Cear\'a score beats yesterday's count at 8~of~15 in Piau\'{i}, but across full reserved-year forward and leave-one-state-out tests the advantage over yesterday's count is not universal and the transferred model rarely beats the local model; (2)~$\tau^*$ as a queue-size lever that ties the fire-count rule at equal alert count;
+(3)~an explicit statement that YES is next-day INPE hotspot points, because no incident register and no daily burned-area layer were available, with transfer losses reported per state, year, and quota; (4)~MapBiomas annual and monthly correlations as a product check only ($\rho{=}0.93$ / $0.84$), not as validation of YES days.
+
+% TODO(NAUBER): confirmar no Editorial Manager da RSASE o status atual de RSASE-D-26-03848 antes de submeter (ultimo status de portal registrado em disco: "Submitted to Journal" em 10/11/2026). Se ja tiver decisao (rejeitado/aceito/retirado), atualizar o texto abaixo.
+A related manuscript by the same authors was originally submitted to the \textit{International Journal of Applied Earth Observation and Geoinformation} as JAG-D-26-04609, rejected on 9 November 2026, and resubmitted through journal transfer to \textit{Remote Sensing Applications: Society and Environment} on 10 November 2026 as RSASE-D-26-03848 (\emph{Open municipal wildfire monitoring in Cear\'{a}: a retrospective INPE benchmark with persistence baselines}). That manuscript evaluates a retrospective Cear\'{a} INPE classifier against persistence baselines and describes workflow integration separately from the classifier inputs. This paper does not reuse that manuscript's figures, tables, or Cear\'{a} operating point. What is shared is the author list and the public data products (INPE BDQueimadas, Open-Meteo, MapBiomas). The claims here are the daily inspection quota and the queue-size trade-off (EXP-TRANSFER-001--012). The coefficients do not transfer; the test against a local count rule does.
+
+We do \emph{not} claim biome-wide plug-and-play transferability or pixel-day burned-area skill. Sections~\ref{sec:related}--\ref{sec:conclusion} review related work, methods, results, discussion, and conclusions.
+
+%% ===================================================================
+\section{Related Work}
+\label{sec:related}
+%% ===================================================================
+
+Active-fire remote sensing based on MODIS and VIIRS underpins FIRMS and INPE products~\cite{article:giglio2016,article:schroeder2014,article:wooster2021,manual:firms2024,article:inpe2023,article:setzer2019}; GOES ABI adds sub-hourly refresh at coarser resolution~\cite{techreport:goes2022}. MapBiomas Fire supplies annual and monthly burned-area context at 30~m~\cite{website:mapbiomas,article:alencar2022}. Machine-learning surveys emphasize that operational value depends as much on thresholds and evaluation design as on classifier choice~\cite{article:jain2020,article:andrianarivony2024}. Caatinga and Cerrado fire regimes differ sharply~\cite{article:barlow2019,article:pivello2021}, so a score tuned in one state need not keep the same precision--workload trade-off after transfer---especially for municipal desks that absorb false alerts as staff time.
+
+Brazilian operational systems already move INPE/FIRMS detections toward operators, but they answer a different question. INPE BDQueimadas is a data portal with municipality and biome filters, not a ranked inspection list~\cite{article:setzer2019,article:inpe2023}. DescrEVE Fogo groups multi-sensor hotspots into fire events with duration and radiative-power descriptors~\cite{article:descreve2026}. PROTEGE intersects FIRMS detections with brigade jurisdictions in Rond\^{o}nia and pushes maps to responders; it does not freeze a Cear\'{a}-trained score or test a daily municipal quota against yesterday's count~\cite{article:protege2026}. Single-state warning models exist---for example Acre~\cite{article:silva2020acre}---and a Cerrado ConvLSTM ranks grid cells so that a top-$k$ slice can be inspected~\cite{article:vieira2026cerrado}. Those rankers stay inside one biome or one state. They do not ask whether a learned list still beats a local count rule after the score crosses a state boundary.
+
+Operational fusion systems combine sensors, meteorology, and vulnerability~\cite{article:morsali2026,article:esparza2025,article:michail2025}, yet many pipelines report a single jurisdiction. Domain adaptation formalizes spatial shift~\cite{article:tuia2016,article:lu2015,article:benjdira2019}; a cheaper lever is to keep the score frozen and adapt the decision rule when class priors change~\cite{article:platt1999,article:guo2017calibration}. We isolate that municipal question: a fixed morning quota, decided before today's detections, tested against yesterday's count after transfer. $\tau^*$ is reported only as a queue-size lever. MapBiomas Fire checks hotspot totals, not YES days. The contribution is that protocol, not a new detector.
+
+%% ===================================================================
+\section{Methods}
+\label{sec:methods}
+%% ===================================================================
+
+\subsection{Study areas and reference data}
+\label{sec:study-area}
+
+We evaluate four Brazilian states spanning Caatinga-to-Cerrado fire regimes: Cear\'{a} (CE; primarily Caatinga), Maranh\~{a}o (MA), Piau\'{i} (PI), and Tocantins (TO; Cerrado pilot). Primary multi-source results use dry season 2025; EXP-TRANSFER-006/007 replicate the INPE-native CE$+\tau^*$ protocol on dry seasons 2023 and 2024 with the same municipality lists. For each state the \emph{main} panel retains the 15 municipalities with the highest 2025 dry-season hotspot totals (CE: 24{,}573; MA: 233{,}854; PI: 145{,}220; TO: 201{,}307). EXP-TRANSFER-007/010 then expand targets to top-30/50, near-statewide panels ($\geq$50 or $\geq$100 focos), and a seeded random-40 draw outside the top-15. The analysis unit is the municipality-day. The top-15 filter matches where agencies already concentrate monitoring; statewide panels test whether the transfer pattern is an artifact of that eligibility rule. Figure~\ref{fig:study-area} locates the selected municipalities and summarizes the YES-prevalence collapse from the CE source domain to the TO Cerrado margin.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/transfer-eo-study-area.png}
+\caption{Left: top-15 municipalities per state (marker size $\propto$ dry-season hotspot totals; color $=$ INPE \texttt{bioma} Cerrado share). Right: test-split YES prevalence and false-YES counts under zero-shot versus CE$+\tau^*$ (EXP-TRANSFER-004).}
+\label{fig:study-area}
+\end{figure}
+
+
+For municipality $m$ on day $t$, let $f_{t,m}$ be the daily INPE hotspot count and $p_{t,m}$ a short-window persistence score over $\{f_{t-2,m},f_{t-1,m},f_{t,m}\}$. The three-class label is a short-horizon \emph{next-day hotspot activity} target (not burned area, not agency-confirmed fire):
+\begin{itemize}
+    \item \textbf{YES} if $f_{t+1,m}>0$ and $p_{t,m}>0.25$;
+    \item \textbf{UNCERTAIN} if $f_{t+1,m}>0$ or (elevated fire-risk proxy and $f_{t,m}>0$) without meeting the YES rule;
+    \item \textbf{NO} otherwise.
+\end{itemize}
+Features available at decision time $t$ include same-day and lagged hotspot counts, so the task is next-day municipal prioritization / nowcasting of hotspot activity rather than multi-day early warning of burned area. Hotspot products are evaluation references, not absolute ground truth~\cite{article:inpe2023}. Because YES depends on next-day fire, same-day $f_{t,m}$ is informative but not a tautological copy of the label; we therefore report a fire-count baseline ($f_{t,m}>0$) alongside learned models and treat label construction as a disclosed limitation. The classifier is three-class, but the operating map $g$ is a YES threshold on $P(\mathrm{YES})$. Residual probability is sent to NO, so predicted UNCERTAIN is empty at every reported $\tau$. UNCERTAIN remains a label class used in confusion counts, not a dispatched alert.
+
+\subsection{Feature groups and evidence state}
+\label{sec:state}
+
+At cycle $t$ the platform maintains
+\begin{equation}
+\mathbf{s}_t = \bigl[\mathbf{H}_t,\; \mathbf{C}_t,\; \mathbf{L}_t,\; \mathbf{R}_t\bigr],
+\label{eq:state}
+\end{equation}
+where $\mathbf{H}_t$ are fire-history fields (3-day hotspot counts and persistence from INPE/FIRMS-class detections), $\mathbf{C}_t$ drought / climate indicators, $\mathbf{L}_t$ land/biome context, and $\mathbf{R}_t$ the fused municipal risk scores. We report two aligned feature instantiations under the same slots:
+\begin{itemize}
+    \item \textbf{EXP-TRANSFER-001 (INPE-native).} $\mathbf{C}_t$=\texttt{numero\_dias\_sem\_chuva}, $\mathbf{L}_t$=\texttt{risco\_fogo} from the INPE CSV (identical columns for CE/MA/PI).
+    \item \textbf{EXP-TRANSFER-002 (multi-source).} $\mathbf{C}_t$=Open-Meteo archive rolling days-without-rain at municipal centroids; $\mathbf{L}_t$=INPE \texttt{bioma} Cerrado-share per municipality (MapBiomas-role land context), evaluated on CE/MA/PI plus Tocantins.
+\end{itemize}
+An update operator $\mathbf{s}_{t+1}=\mathcal{U}(\mathbf{s}_t,\mathbf{o}_t)$ ingests new observations. Alerts are produced by a decision map $g(\mathbf{R}_t)\in\{\mathrm{NO},\mathrm{UNCERTAIN},\mathrm{YES}\}$ with operating threshold $\tau$ on the YES class (default $\tau{=}0.30$).
+
+\subsection{Classifier, splits, and ablations}
+\label{sec:ablation}
+
+We train a single XGBoost three-class classifier on Cear\'{a} training rows only. Samples are split chronologically by unique dates (70\% train / 10\% calibration / 20\% test) to reduce temporal leakage. The frozen model is then evaluated on CE, MA, PI, and (in EXP-TRANSFER-002) TO test splits.
+
+Feature ablations retrain the same architecture on Cear\'{a} using restricted index sets (fire / climate / land and all pairwise combinations plus full). As a transparent comparator we also evaluate a \textbf{fire-count baseline}: issue YES when today's hotspot count $f_{t,m}>0$. Primary metrics are YES-class precision and recall, bootstrap 95\% confidence intervals on precision (400 resamples), and false-YES load per 100 municipality-days.
+
+\subsection{Geographic transfer and calibration}
+\label{sec:transfer}
+
+
+Train on Cear\'{a} only; apply $\tau{=}0.30$ unchanged to MA, PI, and TO test splits.
+
+
+The dry-season window is 1~July--31~December. Unique dates are sorted and cut chronologically into 70\% train / 10\% calibration / 20\% test. For the 2025 top-15 panels this yields 1{,}875 training, 270 calibration, and 555 test municipality-days per state (15 municipalities). The calibration slice is the middle decile of dates in that window; the test slice is the later dates. The two slices do not share dates. $\tau_k^*$ is never fit on the test slice or on the Cear\'{a} calibration slice, and a 2023 or 2024 replication uses that year's own calibration dates, not the 2025 holdout.
+
+For each target state $k$, we sweep $\tau$ on the calibration slice only and select $\tau_k^*$ to maximize precision subject to recall $\ge 0.90$ when feasible (otherwise the best constrained $F_1$). Holdout metrics are reported on the later test slice. This is \textbf{local threshold calibration} with limited target labels---not zero-shot deployment and not test-set tuning. Target-state municipality-days never enter CE model training; only the frozen CE score is applied. Precision--recall curves for those sweeps are in the Supplementary Information.
+
+
+The local fire-count rule (YES if $f_{t,m}>0$) sets a fixed alert count on the test split. That count uses today's hotspot field only, not the next-day label. We then take the CE score and flag exactly the top-$k$ municipality-days, with $k$ equal to that count (ties at the cutoff may add one alert). This matched-budget point is separate from $\tau^*$, which is free to issue fewer alerts.
+
+
+We distinguish (i)~a \textbf{high-recall watchlist} (default $\tau{=}0.30$; few missed YES; high false-alert load) from (ii)~a \textbf{low-false-alarm queue} (CE$+\tau^*$; fewer false YES; higher miss rate). Which mode is cheaper depends on $\lambda$, the cost of one missed YES in units of one false YES: $C=\mathrm{FP}+\lambda\,\mathrm{FN}$. $\tau^*$ beats the fire-count rule when $\lambda$ is below the break-even implied by those two counts. We do not assume a civil-defense value for $\lambda$; we report the break-even.
+
+
+On the multi-source feature stack we additionally compare: (i)~CE-trained zero-shot; (ii)~CE-trained with target $\tau^*$; (iii)~a model trained only on the target train split with target $\tau^*$ chosen on the same cal slice; (iv)~a pooled model trained on CE$\cup$target train with target $\tau^*$; (v)~the fire-count baseline. All protocols share the same chronological splits. This places threshold calibration against stronger local-supervision alternatives without claiming a new domain-adaptation algorithm~\cite{article:tuia2016}.
+
+
+We report YES prevalence, mean fire$_t$, Cerrado share, and standardized mean differences (SMD) of key features between the CE training distribution and each target train split, plus absolute false-YES / missed-YES counts under zero-shot, CE$+\tau^*$, and the fire-count baseline.
+
+
+Annual MapBiomas Fire Collection~5 burned polygons (2024--2025) are clipped to IBGE municipal boundaries for the same top-15 municipalities (EXP-TRANSFER-008). EXP-TRANSFER-009 additionally windows the Collection~5 monthly burned GeoTIFF (pixel value $=$ month $1$--$12$) to each municipality and aggregates burned hectares by municipality$\times$year$\times$month for Jul--Dec. We report Spearman correlations against dry-season INPE hotspot totals and CE$+\tau^*$ test-day YES alert rates, plus the fraction of months with positive MapBiomas burned hectares that also record INPE focos. These checks use an independent burned-area product at annual and monthly grains---\emph{not} daily burned-area labels for YES/NO, and not to be confused with the Bahia state code~\cite{website:mapbiomas,article:alencar2022}.
+
+
+Holding the CE top-15 training set fixed, we re-evaluate MA/PI/TO under top-15/30/50 panels, all municipalities with $\geq$100 or $\geq$50 dry-season focos (near-statewide), and a seeded random-40 sample drawn from municipalities outside the top-15 with $\geq$20 focos.
+
+
+Table~\ref{tab:protocol} states training, calibration, and test roles for EXP-TRANSFER-001--012.
+
+\begin{resulttable}{Leakage-aware protocol summary for EXP-TRANSFER-001--012.}{tab:protocol}
+\begin{tabular}{@{}lp{2.4cm}p{3.2cm}p{2.6cm}@{}}
+\toprule
+\textbf{Exp.} & \textbf{Train} & \textbf{Calibrate $\tau^*$} & \textbf{Test} \\
+\midrule
+001 & CE only (INPE climate/risk) & target cal dates (CE/MA/PI) & target test dates \\
+002 & CE only (Open-Meteo + biome) & target cal dates (+TO) & target test dates \\
+003 & CE / target / CE$\cup$target & same target cal dates & same target test dates \\
+004 & CE only (shift vs CE train) & same target cal dates & FP/FN workload counts \\
+005 & CE only (drop fire$_t$) & same target cal dates & leakage ablation \\
+006 & CE 2024/2025 (INPE-native) & target cal by year & multi-year + LOMO \\
+007 & CE 2025 (INPE-native) & target cal 2023--25 & 3 seasons + $\Delta$P CI + top-30 \\
+008 & CE (INPE-native) & target cal 2024--25 & annual MapBiomas burned ha \\
+009 & CE (INPE-native) & target cal 2024--25 & monthly MapBiomas burned ha \\
+010 & CE top-15 & target cal by panel & top-15$\rightarrow$near-statewide \\
+011 & CE lags only (no fire$_t$) & daily top-$m$ quota & target test dates vs yesterday \\
+012 & (009 slice) & --- & 2025 test mun$\times$month ha vs alert \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+\noindent\textbf{Target-state local reference model and multi-year protocols.} To separate transferable geographic structure from simple rule reuse, we additionally train a local XGBoost reference model directly on each target state (Maranh\~{a}o, Piau\'{i}, or Tocantins) using the same training years or target-year training slice and the same lag feature sets (with drought indicators and without drought indicators; features $LAG\_KEEP$ without $f_t$) as the frozen Cear\'a model. The local model is then evaluated on the exact same held-out municipality-days at the same fixed daily quota $m/15$. For full-season tests, we evaluate two forward chains (train 2023, test 2024; train 2023+2024, test 2025) and leave-one-state-year-out (LOSO) folds holding out test years 2023, 2024, and 2025 (training scopes 2024+2025, 2023+2025, and 2023+2024\_held2025, respectively), comparing Cear\'a minus yesterday and Cear\'a minus local with 10{,}000 day-block bootstrap replications. Confidence intervals use paired day blocks so temporal autocorrelation within a test year is respected.
+
+\noindent\textbf{Why quotas of 5/15 and 8/15.} The quotas $5/15$ and $8/15$ are operational budget parameters of municipal inspection, not thresholds claimed to be universally optimal. They correspond to two realistic morning field-team constraints: a restricted inspection queue of 5 municipalities out of the 15 highest-risk municipalities (5/15, high coverage of effort per inspected site, conservative deployment) and an intermediate queue of 8 municipalities (8/15, wider territorial coverage at higher inspection load). We also report a shorter 3/15 queue as sensitivity. Framing quotas as budgets avoids selecting the quota at which the Cear\'a model looks best and makes precision differences comparable across methods at equal inspection capacity.
+
+\subsection{Implementation notes and data provenance}
+\label{sec:impl}
+
+Experiments EXP-TRANSFER-001--012 are reproducible from
+\texttt{transfer\_eo\_benchmark}, \texttt{transfer\_eo\_multisource},
+\texttt{transfer\_eo\_adaptation}, \texttt{transfer\_eo\_diagnostics},
+\texttt{transfer\_eo\_leakage}, \texttt{transfer\_eo\_multiyear},
+\texttt{transfer\_eo\_quality}, \texttt{transfer\_eo\_mapbiomas},
+\texttt{transfer\_eo\_mapbiomas\_monthly},
+\texttt{transfer\_eo\_statewide},
+\texttt{transfer\_eo\_early\_quota}, and
+\texttt{transfer\_eo\_quota\_month}.
+All numerical claims in Section~\ref{sec:results} are taken from the archived JSON/tables of those runs. Supporting tables and figures for EXP-TRANSFER-001--010 and the 2025 municipality-month check (EXP-TRANSFER-012) are in the Supplementary Information.
+
+
+No synthetic municipality-days were generated. Fire counts, drought days, fire risk, and biome tags come from INPE BDQueimadas extracts (CE local archive; MA/PI/TO dry-season 2025 extracts; dry seasons 2023--2024 filtered from official annual \texttt{focos\_br\_todos-sats\_YEAR.csv}). Open-Meteo archive JSON caches support EXP-TRANSFER-002--005. MapBiomas Fire Collection~5 annual vectors and monthly burned GeoTIFFs (2024--2025) support EXP-TRANSFER-008/009. Cross-checks: EXP-002$\leftrightarrow$004 share YES prevalence and MA FP counts; EXP-005 full-feature CE$+\tau^*$ matches EXP-002; EXP-006/007 fix municipality lists across years.
+
+%% ===================================================================
+\section{Results}
+\label{sec:results}
+%% ===================================================================
+
+The primary result is the daily quota (Section~\ref{sec:results-early}). The test that survives pairing is 8 of 15 on Piau\'{i} ($p{=}0.008$). At 5 of 15 the point estimate is $+5.3$ points ($p{=}0.18$). Maranh\~{a}o loses; Tocantins ties. Later sections place $\tau^*$ as a shorter queue that ties the fire-count rule at equal alert count. The Cear\'{a} holdout (84.8\% precision) is source-domain context, not the claim. YES is a next-day INPE hotspot point throughout.
+
+\subsection{Next-day warning without today's fire}
+\label{sec:results-early}
+
+The tie at matched budget can be an artifact of giving the model today's hotspot count, which the fire-count rule also uses. EXP-TRANSFER-011 retrains on lags only (fire at $t-2$ and $t-1$, Open-Meteo drought, Cerrado share). Persistence is dropped because it includes today's count. The baseline is yesterday's count: YES if $f_{t-1,m}>0$. A daily quota then keeps the top $m$ of 15 municipalities each test date (Table~\ref{tab:quota}).
+
+At a matched alert count the lag model does not beat yesterday's count on Maranh\~{a}o (65.5\%/76.5\% versus 65.7\%/76.5\%). On Piau\'{i} the 5-of-15 point estimate is 65.4\% versus 60.0\% ($\Delta$P $+5.3$ points; 400-day blocked bootstrap 95\% CI $[+0.5,+9.7]$). McNemar on YES hits is 28 model-only versus 18 lag-only ($p{=}0.18$), so that quota does not reject equality of hits. At 8 of 15 the same test is 24 versus 8 ($p{=}0.008$; $\Delta$P CI $[+3.0,+7.8]$). Tocantins ties at 5 of 15. The learned score is an early-warning ranker only where yesterday's count is a weak queue, and the paired evidence is the 8-of-15 Piau\'{i} cut, not a confirmed 5-of-15 win.
+
+The label was not replaced. The archive has no civil-defense incident register, and MapBiomas Fire is an annual and monthly burned-area product, not a municipality-day truth. YES remains next-day INPE hotspot activity. Predicted UNCERTAIN is empty: the YES threshold sends residual mass to NO.
+
+\begin{resulttable}{EXP-TRANSFER-011: fixed daily inspection quota without today's fire. Each test date keeps the top $m$ of 15 municipalities. Lag baseline ranks by yesterday's hotspot count. $\Delta$P is model minus lag precision (400-day blocked bootstrap 95\% CI). McNemar $p$ tests paired YES hits.}{tab:quota}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+\textbf{Target} & \textbf{$m$} & \textbf{Model P/R} & \textbf{Yest.\ P/R} & \textbf{$\Delta$P [CI]} & \textbf{$p$} \\
+\midrule
+Maranh\~{a}o & 3 & 63.1/32.9 & 64.0/33.3 & $-0.9$ $[-7.2,+4.5]$ & 1.00 \\
+Maranh\~{a}o & 5 & 62.7/54.5 & 63.8/55.4 & $-1.0$ $[-4.9,+2.7]$ & 0.88 \\
+Maranh\~{a}o & 8 & 53.0/73.7 & 53.7/74.6 & $-0.6$ $[-3.7,+2.4]$ & 0.87 \\
+Piau\'{i} & 3 & 71.2/39.9 & 65.8/36.9 & $+5.4$ $[-0.0,+11.7]$ & 0.42 \\
+Piau\'{i} & 5 & 65.4/61.1 & 60.0/56.1 & $+5.3$ $[+0.5,+9.7]$ & 0.18 \\
+Piau\'{i} & 8 & 54.1/80.8 & 48.6/72.7 & $+5.4$ $[+3.0,+7.8]$ & 0.008 \\
+Tocantins & 3 & 36.9/46.1 & 33.3/41.6 & $+3.7$ $[-3.6,+10.8]$ & 0.48 \\
+Tocantins & 5 & 29.7/61.8 & 29.7/61.8 & $0.0$ $[-3.8,+3.8]$ & 0.79 \\
+Tocantins & 8 & 24.7/82.0 & 24.0/79.8 & $+0.7$ $[-1.0,+2.7]$ & 0.80 \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+\subsection{Operational workload: false alerts and misses}
+\label{sec:results-workload}
+
+Counts make the agency trade-off concrete (Table~\ref{tab:workload}; Figure~\ref{fig:workload}). On Maranh\~{a}o's test split ($n{=}555$), zero-shot CE issues 142 false YES alerts and misses only 4 YES days; CE$+\tau^*$ cuts FP to 38 while missing 90 YES days. That is a smaller queue (161 alerts versus 246 for the fire-count rule), not a better ranker. At the matched budget of 246 alerts, the CE score reaches 71.5\% precision and 82.6\% recall (70 FP, 37 FN), against 71.1\%/82.2\% (71 FP, 38 FN) for fire-count. The precision gain disappears once the queues are the same size.
+
+Piau\'{i} moves from 136 to 64 FP under $\tau^*$ (FN 4$\rightarrow$58) on a smaller queue (204 vs 235 alerts). Matched to 235--236 alerts, the CE score falls to 68.2\%/81.3\% (75 FP, 37 FN) and the fire-count rule stays ahead at 71.9\%/85.4\%. Tocantins zero-shot produces 155 FP; $\tau^*$ cuts that to 79 (142 alerts; 44.4\%/70.8\%). Matched to the fire-count count (133--134 alerts), the CE score is 46.3\%/69.7\% (72 FP, 27 FN) against 45.9\%/68.5\% (72 FP, 28 FN). At equal budget the two rules tie, so 44.4\% precision is not a reason to replace the local gate.
+
+The choice is then a cost ratio, not a horse race (Table~\ref{tab:cost}). Let one false YES cost 1 and one missed YES cost $\lambda$. On Maranh\~{a}o, $\tau^*$ (38 FP, 90 FN) is cheaper than fire-count (71 FP, 38 FN) only when $\lambda<33/52\approx0.63$: a miss must be cheaper than about two-thirds of a false alarm, which is a queue-limited desk. On Piau\'{i} the break-even falls to $\lambda<2/29\approx0.07$, so the local count rule wins unless misses are almost free. On Tocantins, $\tau^*$ has more false YES and slightly fewer misses, and it is cheaper only when $\lambda>3.5$, which is not a plausible civil-defense weight. If missing YES days is unacceptable ($\lambda\gtrsim1$), keep the fire-count baseline in every state. A morning desk with five inspection slots treats one false YES as one spent slot; $\lambda<0.63$ then means a missed YES is cheaper than about two-thirds of a slot. That is a queue-limited reading, not a civil-defense valuation of lives or hectares.
+
+\begin{resulttable}{Operational workload on test splits ($n{=}555$): false YES (FP) and missed YES (FN) by protocol.}{tab:workload}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+\textbf{Target} & \textbf{Protocol} & \textbf{FP} & \textbf{FN} & \textbf{Alerts/100} & \textbf{P/R} \\
+\midrule
+Maranh\~{a}o & Zero-shot & 142 & 4 & 63.2 & 59.5\%/98.1\% \\
+Maranh\~{a}o & CE+$\tau^*$ & 38 & 90 & 29.0 & 76.4\%/57.7\% \\
+Maranh\~{a}o & Fire baseline & 71 & 38 & 44.3 & 71.1\%/82.2\% \\
+Piau\'{i} & Zero-shot & 136 & 4 & 59.5 & 58.8\%/98.0\% \\
+Piau\'{i} & CE+$\tau^*$ & 64 & 58 & 36.8 & 68.6\%/70.7\% \\
+Piau\'{i} & Fire baseline & 66 & 29 & 42.3 & 71.9\%/85.4\% \\
+Tocantins & Zero-shot & 155 & 3 & 43.4 & 35.7\%/96.6\% \\
+Tocantins & CE+$\tau^*$ & 79 & 26 & 25.6 & 44.4\%/70.8\% \\
+Tocantins & Fire baseline & 72 & 28 & 24.0 & 45.9\%/68.5\% \\
+Maranh\~{a}o & Matched budget & 70 & 37 & 44.3 & 71.5\%/82.6\% \\
+Piau\'{i} & Matched budget & 75 & 37 & 42.5 & 68.2\%/81.3\% \\
+Tocantins & Matched budget & 72 & 27 & 24.1 & 46.3\%/69.7\% \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/transfer-eo-workload-fp.png}
+\caption{False YES counts on target-state test splits under zero-shot, CE$+\tau^*$, and the fire-count baseline.}
+\label{fig:workload}
+\end{figure}
+
+\begin{resulttable}{Break-even $\lambda$ (missed-YES cost in false-YES units) where CE$+\tau^*$ ties the fire-count rule. Below the break-even, $\tau^*$ has lower $C=\mathrm{FP}+\lambda\,\mathrm{FN}$ on MA and PI; on TO the inequality flips.}{tab:cost}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+\textbf{Target} & \textbf{$\tau^*$ FP/FN} & \textbf{Fire FP/FN} & \textbf{$\lambda^*$} & \textbf{$\tau^*$ cheaper when} \\
+\midrule
+Maranh\~{a}o & 38/90 & 71/38 & 0.63 & $\lambda<0.63$ \\
+Piau\'{i} & 64/58 & 66/29 & 0.07 & $\lambda<0.07$ \\
+Tocantins & 79/26 & 72/28 & 3.5 & $\lambda>3.5$ \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+
+\subsection{Supporting checks}
+\label{sec:results-checks}
+
+Source-domain Cear\'{a} holdout precision is 84.8\% (95\%~CI $[81.6,87.7]$) at $\tau{=}0.30$ (Supplementary Table~S1). Zero-shot transfer drops Maranh\~{a}o and Piau\'{i} to 61.4\% and 61.6\% and loses to the local fire-count rule (71.1\% / 72.4\%; Supplementary Tables~S2--S3). Open-Meteo plus Cerrado-share repeats the pattern on Tocantins (zero-shot 35.7\%, calibrated 44.4\%, fire-count 45.9\%; Supplementary Table~S4). Retuning $\tau$ on the frozen Cear\'{a} score often beats a target-trained model on precision (Maranh\~{a}o 76.4\% vs 63.8\%) but not the fire-count rule on Piau\'{i} or Tocantins (Supplementary Table~S5). YES prevalence falls from 81.1\% (Cear\'{a}) to 16.0\% (Tocantins); drought and fire$_t$ SMDs are large (Supplementary Table~S6). Dropping same-day fire$_t$ leaves Maranh\~{a}o calibrated precision at 73.4\% (Supplementary Table~S7). Across 2023--2025, Maranh\~{a}o and Piau\'{i} $\Delta$P intervals stay above zero; Tocantins tracks prevalence (Supplementary Table~S8). MapBiomas burned hectares track municipal focos at $\rho{=}0.93$ annual and $0.84$ monthly; they do not relabel YES days (Supplementary Tables~S9--S10). On 2025 test municipality-months ($n{=}30$ per state), burned hectares also track the CE$+\tau^*$ alert rate in Maranh\~{a}o ($\rho{=}0.52$, $p{=}0.003$) and Piau\'{i} ($\rho{=}0.45$, $p{=}0.013$), not in Tocantins ($\rho{=}0.08$; EXP-TRANSFER-012; Supplementary Table~S12). We searched Cear\'{a} CBMCE/SUPESP fire-occurrence releases: published tables are state-month totals, not municipality-days, and the municipal PDF was not available for join~\cite{website:supesp2025incendio}. YES was not relabeled. Maranh\~{a}o CE$+\tau^*$ stays at 72.2\% on 212 municipalities; Piau\'{i} and Tocantins degrade statewide (Supplementary Table~S11). Figures for these checks are in the Supplementary Information.
+
+%% ===================================================================
+\subsection{Multi-year comparison against yesterday's count and a target-state local model}
+\label{sec:multiyear-local}
+
+Table~\ref{tab:repro-local-2025} reports the replication of the 37-day 2025 test window with an explicit local-model baseline. Labels and lags were reproduced exactly (error 0.0); recomputed probabilities differed from the archived JSON by at most 0.027 in absolute terms, consistent with tie-breaking changes between XGBoost versions (recomputed with XGBoost 3.5.0). In Piau\'{i} at 8/15, the Cear\'{a} score reached 53.72\% against 48.65\% for yesterday's count and 46.62\% for the local model (McNemar $p=0.0148$ in this re-execution, versus $p=0.008$ in the archived run).
+
+\begin{resulttable}{Replicated 37-day 2025 test window against yesterday's count (lag) and a target-state local model. The last two columns give Cear\'a minus baseline in percentage points with 95\% day-block bootstrap intervals in brackets.}{tab:repro-local-2025}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{State} & \textbf{Quota} & \textbf{CE} & \textbf{Yesterday} & \textbf{Local} & \textbf{CE $-$ Yesterday} & \textbf{CE $-$ Local} \\
+\midrule
+MA & 5/15 & 63.78\% & 63.78\% & 50.81\% & $-0.01\,[-4.32,+4.32]$ & $+12.98\,[+6.49,+20.00]$ \\
+MA & 8/15 & 53.04\% & 53.72\% & 42.57\% & $-0.69\,[-3.72,+2.36]$ & $+10.47\,[+6.42,+14.86]$ \\
+PI & 5/15 & 65.41\% & 60.00\% & 51.89\% & $+5.39\,[+0.54,+10.27]$ & $+13.49\,[+7.57,+19.46]$ \\
+PI & 8/15 & 53.72\% & 48.65\% & 46.62\% & $+5.08\,[+2.36,+7.77]$ & $+7.08\,[+4.39,+9.80]$ \\
+TO & 5/15 & 29.73\% & 29.73\% & 27.57\% & $+0.01\,[-3.78,+3.78]$ & $+2.14\,[-2.70,+7.03]$ \\
+TO & 8/15 & 24.66\% & 23.99\% & 20.95\% & $+0.68\,[-1.01,+2.36]$ & $+3.69\,[+0.68,+7.43]$ \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+When training years are expanded to full seasons and evaluated on whole reserved test years, the picture changes materially (Table~\ref{tab:multiyear-local}). For Piau\'{i} at 8/15 with drought features, Cear\'{a} minus yesterday's count is positive in forward 2025 ($+1.87$~pp~$[+0.63; +3.19]$) and in LOSO folds, but crosses zero in forward 2024 ($+0.98$~pp~$[-0.21; +2.16]$); with the feature set without drought indicators, neither forward 2024 nor forward 2025 excludes zero against yesterday's count. More importantly, against the target-state local model, Cear\'{a} minus local crosses zero on all main full-season Piau\'{i} rows with drought ($-0.55$~pp~$[-1.25; +0.14]$ in forward 2025) and loses significantly when drought features are removed in 2025 ($-1.04$~pp~$[-1.88; -0.21]$). Across all 60 multi-year contrasts at quotas $5/15$ and $8/15$ (5 protocols $\times$ 3 states $\times$ 2 quotas $\times$ 2 feature sets), the 95\% interval of CE $-$ local lies strictly above zero in only 2 contrasts (LOSO 2023 Piau\'{i} at 5/15 with drought and LOSO 2024 Tocantins at 8/15 without drought), with 2 further intervals whose lower bound touches exactly 0.00. In most settings, a local model trained on the target state's own data at the same training budget matches or exceeds the transferred Cear\'{a} model.
+
+\begin{resulttable}{Multi-year forward and leave-one-state-out (LOSO) contrasts of the frozen Cear\'a model against yesterday's count and a target-state local model at equal daily quotas. Last two columns give Cear\'a minus baseline in percentage points with 95\% intervals in brackets.}{tab:multiyear-local}
+\begin{tabular}{@{}llllcc@{}}
+\toprule
+\textbf{Protocol} & \textbf{State} & \textbf{Quota} & \textbf{Features} & \textbf{CE $-$ yesterday [IC95]} & \textbf{CE $-$ local [IC95]} \\
+\midrule
+Forward 2023$\to$24 & PI & 8/15 & drought & $+0.98\,[-0.21,+2.16]$ & $+0.69\,[-0.42,+1.82]$ \\
+Forward 23+24$\to$25 & PI & 8/15 & drought & $+1.87\,[+0.63,+3.19]$ & $-0.55\,[-1.25,+0.14]$ \\
+LOSO held 2023 & PI & 8/15 & drought & $+1.68\,[+0.56,+2.86]$ & $+0.98\,[+0.00,+2.03]$ \\
+LOSO held 2024 & PI & 8/15 & drought & $+1.26\,[+0.14,+2.37]$ & $-0.07\,[-1.12,+0.98]$ \\
+Forward 23+24$\to$25 & PI & 8/15 & no drought & $+0.42\,[-0.56,+1.39]$ & $-1.04\,[-1.88,-0.21]$ \\
+Forward 2023$\to$24 & MA & 5/15 & drought & $-0.89\,[-2.12,+0.34]$ & $-1.00\,[-2.23,+0.22]$ \\
+Forward 23+24$\to$25 & MA & 5/15 & drought & $-0.90\,[-2.22,+0.44]$ & $-0.33\,[-1.44,+0.78]$ \\
+Forward 23+24$\to$25 & TO & 8/15 & no drought & $-0.70\,[-1.67,+0.28]$ & $-0.69\,[-1.32,-0.07]$ \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+Transfer losses are also explicit. In Maranh\~{a}o at 5/15 with drought features, the transferred score falls below yesterday's count on full reserved years (point estimates with 95\% intervals: $-0.89$~pp~$[-2.12; +0.34]$ in forward 2024 and $-0.90$~pp~$[-2.22; +0.44]$ in forward 2025, crossing zero) and below the local model point estimate. In Tocantins at 8/15 without drought in forward 2025, the transferred score falls below the local model by $-0.69$~pp~$[-1.32; -0.07]$. Thus, the quotable result is not general superiority of cross-state transfer: it is a bounded demonstration of when a frozen source model beats a naive yesterday's-count rule at fixed inspection capacity, and where local training or persistence is the better desk policy.
+
+\section{Discussion}
+\label{sec:discussion}
+%% ===================================================================
+
+
+The single-window significance result reported above ($p{=}0.008$ at 8 of 15 in Piau\'{i} on the original 37-day split) must be read together with the multi-year local-model evaluation of Section~\ref{sec:multiyear-local}: on whole reserved years, yesterday's count is a weaker baseline than a target-state local model, and the Cear\'a score beats that local model in only a small minority of contrasts. Quotas $5/15$ and $8/15$ are therefore justified as inspection-capacity budgets, not as universal points of transfer superiority.
+
+\subsection{What is novel for applied Earth observation}
+
+The novelty is a municipal inspection rule, not a fire detector. PROTEGE routes detections to brigade jurisdictions and DescrEVE describes events; neither freezes a Cear\'{a} score and asks whether a morning list still beats yesterday's count after the score crosses a state line~\cite{article:protege2026,article:descreve2026}. A Cerrado ConvLSTM ranks cells inside one biome~\cite{article:vieira2026cerrado}. Here the paired win is 8 of 15 on Piau\'{i}; at 5 of 15 the point estimate is not a McNemar win. Maranh\~{a}o should keep yesterday's count; Tocantins ties. $\tau^*$ shortens the queue and does not beat the fire-count rule when the alert count is matched. MapBiomas ($\rho{=}0.93$ annual; $0.84$ monthly) checks hotspot totals only. The related Cear\'{a} manuscript (JAG-D-26-04609 / RSASE-D-26-03848) does not share these tests. Supporting checks still show that (i)~YES prevalence shifts across states and years, (ii)~copying a Cear\'{a} threshold over-triggers, (iii)~precision gains from $\tau^*$ vanish at equal alert count, and (iv)~Tocantins tracks prevalence. Leakage, LOMO, MapBiomas, and extent checks (EXP-TRANSFER-005--010) argue against same-day label artifacts, single-city accidents, top-15-only effects on Maranh\~{a}o, or hotspot noise divorced from burned extent~\cite{article:tuia2016,article:jain2020}.
+
+\subsection{Implications for civil defense and municipal operations}
+
+Zero-shot precision near 61\% (MA/PI) or 36\% (TO) means costly over-triggering if CE thresholds are copied blindly. Per-state calibration is then a lever for queue-limited desks, not a free lunch: agencies must weigh FP reduction against higher FN. The practical pattern is shared code with state-specific operating points, a retained local baseline where prevalence collapses, and honest disclosure that the product prioritizes municipal hotspot activity for inspection queues---not burned-area mapping or verified incidents. MapBiomas Fire (annual and monthly) supports that the underlying hotspot signal tracks burned extent and dry-season timing.
+
+\subsection{Operational decision rule}
+
+Table~\ref{tab:decision} summarizes a practical cutover rule that separates the high-recall and low-false-alarm modes.
+
+\begin{resulttable}{Suggested decision rule for deploying a CE-trained municipal hotspot-alert score.}{tab:decision}
+\begin{tabular}{@{}lp{9.2cm}@{}}
+\toprule
+\textbf{Situation} & \textbf{Recommended action} \\
+\midrule
+No target labels / max recall & Zero-shot CE as a high-recall watchlist; expect low precision (esp.\ Cerrado). \\
+Queue-limited MA ($\lambda<0.63$) & Use CE$+\tau^*$ to shrink the queue. Do not claim a better ranker. \\
+PI, decide before today's detections & Rank the lag model at 8/15 ($p{=}0.008$). At 5/15 treat $+5.3$~pp as a point estimate ($p{=}0.18$). \\
+TO / strong prevalence shift & Keep the fire-count baseline. Matched-budget scores tie (46.3\% vs 45.9\%). \\
+Full local training budget & Train target model; still publish $\tau^*$, FP/FN, and baseline side-by-side. \\
+\bottomrule
+\end{tabular}
+\end{resulttable}
+
+Findings cover three dry seasons for transfer metrics and two years of MapBiomas Fire corroboration; wet-season contrasts remain before routine adoption. The system supports hotspot-based municipal alert prioritization, not daily burned-area estimation or validated civil-defense outcomes.
+
+\subsection{Limitations and next experiments}
+
+\begin{itemize}
+    \item \textbf{Three dry seasons, not a long climate record.} EXP-TRANSFER-006/007 cover 2023--2025; wet-season contrasts and longer climate baselines remain future work.
+    \item \textbf{Hotspot labels.} YES/UNCERTAIN/NO are next-day INPE hotspot activity rules, not daily burned-area, perimeter, or agency-confirmed events. The archive contains no civil-defense incident register. MapBiomas Fire is monthly and annual, so it was not used to relabel municipality-days. Absolute performance must be read as prioritization skill. EXP-TRANSFER-008/009 show MapBiomas Fire burned hectares track municipal hotspot totals annually ($\rho{=}0.93$) and by month ($\rho{=}0.84$; 99.7\% of burned-positive months have focos) but do not convert YES days into burned-area truth. EXP-TRANSFER-005 shows the transfer pattern persists after dropping same-day fire$_t$, but lagged fire history remains informative.
+    \item \textbf{Municipality extent.} The main tables use top-15 municipalities; EXP-TRANSFER-010 shows Maranh\~{a}o CE$+\tau^*$ precision holds near-statewide (212 mun; 72.2\%), while PI/TO degrade, so statewide claims are made only where supported.
+    \item \textbf{Land / burned layers.} Cerrado-share from INPE \texttt{bioma} tags remains a coarse land slot; EXP-TRANSFER-008/009 use MapBiomas Fire annual vectors and monthly burned GeoTIFFs, not full LULC Collection classes or Sentinel Monitor-do-Fogo near-real-time stacks.
+    \item \textbf{Adaptation depth.} We compare threshold calibration, target-trained, and pooled models; adversarial or representation-level domain adaptation~\cite{article:tuia2016} is left for future work.
+    \item \textbf{Emerging sensors.} GOES ABI and Sentinel-3 SLSTR nodes need event-window matching before claiming fusion gains.
+    \item \textbf{No operator log.} The archive has no civil-defense interview, inspection diary, or municipality-day incident register. Cear\'{a} CBMCE/SUPESP statistics are state-month counts~\cite{website:supesp2025incendio}. The five-slot staffing reading of $\lambda$ is an accounting identity, not a field valuation.
+\end{itemize}
+
+%% ===================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+%% ===================================================================
+
+A desk that inspects a fixed quota of municipalities each morning can use a frozen Cear\'{a} lag ranking in some settings, notably beating yesterday's hotspot count in Piau\'{i} at 8 of 15 on the 2025 window (replicated McNemar $p{=}0.0148$; original $p{=}0.008$). That gain is not universal across full reserved years and does not generally survive comparison with a local target-state model trained on the same data budget: only 2 of 60 multi-year contrasts at quotas 5/15 and 8/15 have a 95\% interval strictly above zero against the local model, and transfer losses occur in Maranh\~{a}o at 5/15 and in Tocantins (and in Piau\'{i} without drought features) against the local model. We therefore frame quotas 5/15 and 8/15 as operational inspection budgets---a restricted queue and an intermediate queue---rather than optimal quotas. $\tau^*$ shortens the queue but ties the fire-count rule at equal alert count. The target remains next-day INPE hotspot points, not confirmed fire on the ground; MapBiomas correlations check hotspot totals and do not validate YES days.
+
+\section*{Originality and submission status}
+This manuscript is original and has not been published previously. \textbf{[PENDING AUTHOR CONFIRMATION --- DO NOT SUBMIT WITHOUT REPLACING THIS BRACKETED NOTE: check in the Editorial Manager portal whether RSASE-D-26-03848 is still under consideration at RSASE (last documented portal status: ``Submitted to Journal'' on 10 November 2026). If it is still under consideration here, disclose it explicitly to the editor as a related manuscript under consideration in this same journal and remove the exclusivity claim below; if its review has ended, state the correct status and choose an appropriate target journal for this paper.]} The related manuscript originally numbered JAG-D-26-04609 was rejected by JAG on 9 November 2026 and submitted by transfer to \textit{Remote Sensing Applications: Society and Environment} on 10 November 2026 as RSASE-D-26-03848. That manuscript reports a retrospective Cear\'{a} INPE benchmark against persistence baselines. This paper reports morning inspection quotas versus yesterday's count, and a queue-size trade-off, for cross-state transfer to Maranh\~{a}o, Piau\'{i} and Tocantins (EXP-TRANSFER-001--012). The two manuscripts do not share figures or tables. They share part of the author list, the study-region context and public INPE, Open-Meteo, and MapBiomas products. \textbf{[Co-author approval statement to be reinstated only after all five authors approve this exact version in writing: ``All authors approved this version and agree to submission to \textit{Remote Sensing Applications: Society and Environment}.'']}
+
+
+
+\noindent\textbf{[NON-OVERLAP DECLARATION TEMPLATE --- use only after confirming portal status of RSASE-D-26-03848 and after written approval of all five authors; replace brackets and adapt journal name]} 
+``The authors disclose one related manuscript by overlapping authorship: \emph{Open municipal wildfire monitoring in Cear\'{a}: a retrospective INPE benchmark with persistence baselines} (originally JAG-D-26-04609, rejected by the \emph{International Journal of Applied Earth Observation and Geoinformation} on 9 November 2026 and submitted to \emph{Remote Sensing Applications: Society and Environment} on 10 November 2026 as RSASE-D-26-03848 [insert current status as of submission date]). The companion reports a retrospective benchmark of an INPE classifier against persistence baselines in Cear\'{a}. The present manuscript addresses a distinct research question: morning inspection quotas (5/15 and 8/15 as operational budgets) of cross-state hotspot-alert scores versus yesterday's count and versus target-state local reference models across Maranh\~{a}o, Piau\'{i}, and Tocantins. The two manuscripts share no figures and no tables, use different primary outcome evaluations, and are not redundant submissions.''
+
+
+\section*{CRediT authorship contribution statement}
+
+\textbf{[Co-author CRediT confirmation note --- remove before submission]: this block reproduces the manuscript's own CRediT statement (lines of artigo-transferencia-eo-semi-arido-en.tex). The legacy file author\_statement.tex listed a different role set for all five authors (e.g., Adriano without Supervision there vs Supervision here). The clean author\_statement candidate now mirrors the manuscript block, but all five authors must confirm which role set they approve.]}
+
+\textbf{Nauber Gois:} Conceptualization, Methodology, Software, Validation, Writing -- original draft.
+\textbf{Alexandre Lobo:} Methodology, Writing -- review \& editing.
+\textbf{Vladia Celia Monteiro Pinheiro:} Supervision, Writing -- review \& editing.
+\textbf{Daniel Valente de Macedo:} Validation, Writing -- review \& editing.
+\textbf{Adriano Bessa Albuquerque:} Supervision, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Data availability}
+Code, EXP-TRANSFER-001--012 JSON tables, figures, and the Supplementary Information are available at \url{https://github.com/naubergois/ceara-queimadas} under an MIT license. INPE BDQueimadas, Open-Meteo, and MapBiomas Fire products are open data sources cited in the text. Cear\'{a} CBMCE/SUPESP fire counts were consulted at state-month grain only.
+
+\section*{Acknowledgments}
+The authors thank collaborators in the FUNCEME/UNIFOR wildfire monitoring line of research. No specific grant number is declared for this manuscript draft.
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs-ems}
+
+\end{document}
