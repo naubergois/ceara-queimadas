@@ -1,0 +1,38 @@
+\documentclass[a4paper,12pt]{letter}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\signature{Nauber Gois\\On behalf of the co-authors [pending written co-author confirmation]}
+\address{Universidade de Fortaleza (UNIFOR)\\Fortaleza, Cear\'{a}, Brazil\\\texttt{naubergois@gmail.com}}
+
+\begin{document}
+\begin{letter}{Editor-in-Chief\\\textit{Remote Sensing Applications: Society and Environment [target journal pending co-author decision]}\\Elsevier}
+\opening{Dear Editor-in-Chief,}
+
+We submit for consideration a Research Article provisionally entitled:
+\begin{quote}
+\textbf{Next-Day Municipal Hotspot Alerts: Inspection Quotas versus Yesterday's Count under Cross-State Transfer}
+\end{quote}
+[target journal to be confirmed by co-authors: see non-overlap note below before sending to RSASE].
+
+\medskip
+\textbf{Inspection budget and scope.}\
+Municipal civil-defense desks inspect a limited number of municipalities each morning. Quotas of 5 of 15 and 8 of 15 are \emph{operational inspection budgets}---a restricted queue and an intermediate queue of municipalities to visit---not universally optimal cutoffs. The target is next-day INPE hotspot points, not confirmed fire on the ground. $\tau^*$ is treated as a queue-size lever, not as a better detector.
+
+\medskip
+\textbf{Contribution and honest bounds.}\
+On the 37-day 2025 test window, the frozen Cear\'{a} score at 8 of 15 in Piau\'{i} beat yesterday's count (53.72\% vs 48.65\%; replicated paired McNemar $p=0.0148$, original archived $p=0.008$). However, our multi-year forward and leave-one-state-out evaluation, which adds a \emph{target-state local model} trained on the same training years/slices and lag features, shows that this advantage is neither universal nor exclusive to cross-state transfer. At quotas 5/15 and 8/15, only 2 of 60 multi-year contrasts against the local model have a 95\% day-block bootstrap interval strictly above zero (two more touch 0.00). In Piau\'{i} at 8/15, Cear\'{a} minus yesterday's count is +1.87 points [0.63; 3.19] in forward 2025 with drought but +0.98 points [$-$0.21; 2.16] in forward 2024 (crossing zero). Against the local model, Cear\'{a} loses significantly in Piau\'{i} at 8/15 without drought ($-$1.04 points [$-$1.88; $-$0.21]) and in Tocantins at 8/15 without drought in 2025 ($-$0.69 points [$-$1.32; $-$0.07]), while Maranh\~{a}o at 5/15 falls slightly below yesterday's count on full reserved years ($-$0.89 and $-$0.90 point point estimates). We report these gains and losses together: transfer works in limited regimes against a weak lag rule, and does not generally replace local models. $\tau^*$ shortens the queue and ties the fire-count rule at equal alert count. MapBiomas correlations check hotspot totals and do not validate YES days.
+
+\medskip
+\textbf{Declarations and related manuscript (non-overlap).}\
+\textbf{[CANDIDATE DRAFT --- DO NOT SEND BEFORE REPLACING BRACKETED ITEMS.]} This manuscript is original and has not been published previously. A related manuscript by overlapping authors is \emph{Open municipal wildfire monitoring in Cear\'{a}: a retrospective INPE benchmark with persistence baselines}, originally JAG-D-26-04609 (rejected by JAG on 9 November 2026) and submitted by transfer to \textit{Remote Sensing Applications: Society and Environment} on 10 November 2026 as RSASE-D-26-03848. [Confirm current portal status of RSASE-D-26-03848 in Editorial Manager before submission: last documented status in our files is ``Submitted to Journal'' on 10 November 2026.] The companion evaluates a retrospective INPE benchmark against persistence baselines in Cear\'{a}; the present manuscript evaluates cross-state morning inspection quotas against yesterday's count and target-state local models in Maranh\~{a}o, Piau\'{i}, and Tocantins. The two manuscripts share no figures and no tables. [If both remain aimed at RSASE while RSASE-D-26-03848 is active, keep this explicit disclosure to the editor and do not assert single-journal exclusivity; otherwise adjust the target journal name above.]
+
+[Insert the sentence ``All five authors approved this version and agree with submission'' ONLY after written confirmation from all five co-authors for this exact PDF version.] We declare no competing interests. The study uses publicly available satellite and meteorological products; no human subjects were involved.
+
+\closing{Sincerely,}
+\end{letter}
+\end{document}

@@ -1,0 +1,33 @@
+{
+  "artigo-transferencia-eo-candidata-limpa": {
+    "pdf_existe": true,
+    "paginas": 25,
+    "refs_ou_citacoes_indefinidas_log": 0,
+    "marcadores_??_no_texto_pdf": 0,
+    "sha256": "43bdd08585934fbed626cfa2f1be6bc42c31a004137fe82a83effc211a185d19"
+  },
+  "cover_letter_transfer_eo_candidata_limpa": {
+    "pdf_existe": true,
+    "paginas": 2,
+    "refs_ou_citacoes_indefinidas_log": 0,
+    "marcadores_??_no_texto_pdf": 0,
+    "sha256": "63ea8d0292c38ca86092734c274576d6927d5cea0b1f858131685b451bba8a17"
+  },
+  "author_statement_transfer_eo_candidata_limpa": {
+    "pdf_existe": true,
+    "paginas": 1,
+    "refs_ou_citacoes_indefinidas_log": 0,
+    "marcadores_??_no_texto_pdf": 0,
+    "sha256": "15f5fe0552553cecc99a4a876b1440f5757d6050218f15fb362512d30410c81f"
+  },
+  "checagens_estrutura": {
+    "paragrafo_commands_no_manuscrito": 0,
+    "paragrafos_removidos_nesta_rodada": 11,
+    "contratos_m58_total": 60,
+    "contratos_ce_menos_local_ic_estrito_positivo": 2,
+    "contratos_ic_encostando_zero": 2,
+    "target_journal_decidido": false,
+    "submetido_externamente": false,
+    "aprovacao_coautores_comprovada": false
+  }
+}
