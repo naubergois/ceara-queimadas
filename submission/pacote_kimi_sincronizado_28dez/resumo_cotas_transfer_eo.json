@@ -1,0 +1,4739 @@
+{
+  "reproduction_exp011_lag_exact": true,
+  "reproduction_exp011_model_max_abs_diff": 0.027,
+  "xgboost_version_used": "3.5.0",
+  "quotas_2025_with_local": [
+    {
+      "target": "MA",
+      "m": 3,
+      "P_model": 0.6486,
+      "P_lag": 0.6396,
+      "P_local": 0.5315,
+      "model_ci95": [
+        0.5225,
+        0.7658
+      ],
+      "local_ci95": [
+        0.4054,
+        0.6577
+      ],
+      "model_minus_lag_ci95": [
+        -0.0541,
+        0.0631
+      ],
+      "model_minus_local_ci95": [
+        0.027,
+        0.2072
+      ],
+      "mcnemar_p_model_vs_lag": 1.0
+    },
+    {
+      "target": "MA",
+      "m": 5,
+      "P_model": 0.6378,
+      "P_lag": 0.6378,
+      "P_local": 0.5081,
+      "model_ci95": [
+        0.5189,
+        0.7459
+      ],
+      "local_ci95": [
+        0.3946,
+        0.6164
+      ],
+      "model_minus_lag_ci95": [
+        -0.0432,
+        0.0432
+      ],
+      "model_minus_local_ci95": [
+        0.0649,
+        0.2
+      ],
+      "mcnemar_p_model_vs_lag": 0.8802
+    },
+    {
+      "target": "MA",
+      "m": 8,
+      "P_model": 0.5304,
+      "P_lag": 0.5372,
+      "P_local": 0.4257,
+      "model_ci95": [
+        0.4257,
+        0.6318
+      ],
+      "local_ci95": [
+        0.3345,
+        0.5135
+      ],
+      "model_minus_lag_ci95": [
+        -0.0372,
+        0.0236
+      ],
+      "model_minus_local_ci95": [
+        0.0642,
+        0.1486
+      ],
+      "mcnemar_p_model_vs_lag": 0.8744
+    },
+    {
+      "target": "PI",
+      "m": 3,
+      "P_model": 0.6847,
+      "P_lag": 0.6577,
+      "P_local": 0.5856,
+      "model_ci95": [
+        0.5766,
+        0.7928
+      ],
+      "local_ci95": [
+        0.4685,
+        0.7027
+      ],
+      "model_minus_lag_ci95": [
+        -0.027,
+        0.0901
+      ],
+      "model_minus_local_ci95": [
+        0.027,
+        0.1712
+      ],
+      "mcnemar_p_model_vs_lag": 0.7423
+    },
+    {
+      "target": "PI",
+      "m": 5,
+      "P_model": 0.6541,
+      "P_lag": 0.6,
+      "P_local": 0.5189,
+      "model_ci95": [
+        0.5459,
+        0.7622
+      ],
+      "local_ci95": [
+        0.4108,
+        0.627
+      ],
+      "model_minus_lag_ci95": [
+        0.0054,
+        0.1027
+      ],
+      "model_minus_local_ci95": [
+        0.0757,
+        0.1946
+      ],
+      "mcnemar_p_model_vs_lag": 0.1748
+    },
+    {
+      "target": "PI",
+      "m": 8,
+      "P_model": 0.5372,
+      "P_lag": 0.4865,
+      "P_local": 0.4662,
+      "model_ci95": [
+        0.4459,
+        0.6284
+      ],
+      "local_ci95": [
+        0.375,
+        0.5574
+      ],
+      "model_minus_lag_ci95": [
+        0.0236,
+        0.0777
+      ],
+      "model_minus_local_ci95": [
+        0.0439,
+        0.098
+      ],
+      "mcnemar_p_model_vs_lag": 0.0148
+    },
+    {
+      "target": "TO",
+      "m": 3,
+      "P_model": 0.3694,
+      "P_lag": 0.3333,
+      "P_local": 0.2703,
+      "model_ci95": [
+        0.2703,
+        0.4775
+      ],
+      "local_ci95": [
+        0.1892,
+        0.3604
+      ],
+      "model_minus_lag_ci95": [
+        -0.027,
+        0.0991
+      ],
+      "model_minus_local_ci95": [
+        0.018,
+        0.1802
+      ],
+      "mcnemar_p_model_vs_lag": 0.4795
+    },
+    {
+      "target": "TO",
+      "m": 5,
+      "P_model": 0.2973,
+      "P_lag": 0.2973,
+      "P_local": 0.2757,
+      "model_ci95": [
+        0.2216,
+        0.373
+      ],
+      "local_ci95": [
+        0.1946,
+        0.3622
+      ],
+      "model_minus_lag_ci95": [
+        -0.0378,
+        0.0378
+      ],
+      "model_minus_local_ci95": [
+        -0.027,
+        0.0703
+      ],
+      "mcnemar_p_model_vs_lag": 0.7893
+    },
+    {
+      "target": "TO",
+      "m": 8,
+      "P_model": 0.2466,
+      "P_lag": 0.2399,
+      "P_local": 0.2095,
+      "model_ci95": [
+        0.1791,
+        0.3176
+      ],
+      "local_ci95": [
+        0.152,
+        0.2669
+      ],
+      "model_minus_lag_ci95": [
+        -0.0101,
+        0.0236
+      ],
+      "model_minus_local_ci95": [
+        0.0068,
+        0.0743
+      ],
+      "mcnemar_p_model_vs_lag": 0.8026
+    }
+  ],
+  "multiyear_rows": [
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9609,
+      "P_lag": 0.9758,
+      "P_local": 0.9665,
+      "TP_model": 516,
+      "TP_lag": 524,
+      "TP_local": 519,
+      "alerts_each": 537,
+      "recall_model": 0.2148,
+      "recall_lag": 0.2182,
+      "recall_local": 0.2161,
+      "mcnemar_p_model_vs_lag": 0.7751,
+      "only_model_hit": 296,
+      "only_lag_hit": 304,
+      "model_ci95": [
+        0.9404,
+        0.9795
+      ],
+      "lag_ci95": [
+        0.959,
+        0.9888
+      ],
+      "local_ci95": [
+        0.9497,
+        0.9814
+      ],
+      "model_minus_lag": -0.0149,
+      "model_minus_lag_ci95": [
+        -0.0298,
+        0.0
+      ],
+      "prob_model_beats_lag": 0.0129,
+      "model_minus_local": -0.0055,
+      "model_minus_local_ci95": [
+        -0.0223,
+        0.0093
+      ],
+      "prob_model_beats_local": 0.213,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9553,
+      "P_lag": 0.9642,
+      "P_local": 0.9654,
+      "TP_model": 855,
+      "TP_lag": 863,
+      "TP_local": 864,
+      "alerts_each": 895,
+      "recall_model": 0.356,
+      "recall_lag": 0.3593,
+      "recall_local": 0.3597,
+      "mcnemar_p_model_vs_lag": 0.7908,
+      "only_model_hit": 344,
+      "only_lag_hit": 352,
+      "model_ci95": [
+        0.9363,
+        0.9721
+      ],
+      "lag_ci95": [
+        0.9464,
+        0.9799
+      ],
+      "local_ci95": [
+        0.9486,
+        0.9799
+      ],
+      "model_minus_lag": -0.0089,
+      "model_minus_lag_ci95": [
+        -0.0212,
+        0.0034
+      ],
+      "prob_model_beats_lag": 0.0655,
+      "model_minus_local": -0.01,
+      "model_minus_local_ci95": [
+        -0.0223,
+        0.0022
+      ],
+      "prob_model_beats_local": 0.0458,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9525,
+      "P_lag": 0.9504,
+      "P_local": 0.9553,
+      "TP_model": 1364,
+      "TP_lag": 1361,
+      "TP_local": 1368,
+      "alerts_each": 1432,
+      "recall_model": 0.5679,
+      "recall_lag": 0.5666,
+      "recall_local": 0.5695,
+      "mcnemar_p_model_vs_lag": 0.938,
+      "only_model_hit": 332,
+      "only_lag_hit": 329,
+      "model_ci95": [
+        0.9351,
+        0.9679
+      ],
+      "lag_ci95": [
+        0.9316,
+        0.9672
+      ],
+      "local_ci95": [
+        0.9385,
+        0.97
+      ],
+      "model_minus_lag": 0.002,
+      "model_minus_lag_ci95": [
+        -0.007,
+        0.0112
+      ],
+      "prob_model_beats_lag": 0.6395,
+      "model_minus_local": -0.0028,
+      "model_minus_local_ci95": [
+        -0.0098,
+        0.0042
+      ],
+      "prob_model_beats_local": 0.189,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.9143,
+      "P_lag": 0.9069,
+      "P_local": 0.9069,
+      "TP_model": 491,
+      "TP_lag": 487,
+      "TP_local": 487,
+      "alerts_each": 537,
+      "recall_model": 0.2677,
+      "recall_lag": 0.2655,
+      "recall_local": 0.2655,
+      "mcnemar_p_model_vs_lag": 0.8883,
+      "only_model_hit": 230,
+      "only_lag_hit": 226,
+      "model_ci95": [
+        0.8864,
+        0.9404
+      ],
+      "lag_ci95": [
+        0.8771,
+        0.9348
+      ],
+      "local_ci95": [
+        0.8771,
+        0.9348
+      ],
+      "model_minus_lag": 0.0075,
+      "model_minus_lag_ci95": [
+        -0.0168,
+        0.0317
+      ],
+      "prob_model_beats_lag": 0.7045,
+      "model_minus_local": 0.0074,
+      "model_minus_local_ci95": [
+        -0.0112,
+        0.0261
+      ],
+      "prob_model_beats_local": 0.7446,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8905,
+      "P_lag": 0.895,
+      "P_local": 0.886,
+      "TP_model": 797,
+      "TP_lag": 801,
+      "TP_local": 793,
+      "alerts_each": 895,
+      "recall_model": 0.4346,
+      "recall_lag": 0.4368,
+      "recall_local": 0.4324,
+      "mcnemar_p_model_vs_lag": 0.889,
+      "only_model_hit": 229,
+      "only_lag_hit": 233,
+      "model_ci95": [
+        0.8615,
+        0.9184
+      ],
+      "lag_ci95": [
+        0.867,
+        0.9218
+      ],
+      "local_ci95": [
+        0.8559,
+        0.914
+      ],
+      "model_minus_lag": -0.0044,
+      "model_minus_lag_ci95": [
+        -0.0212,
+        0.0123
+      ],
+      "prob_model_beats_lag": 0.2705,
+      "model_minus_local": 0.0045,
+      "model_minus_local_ci95": [
+        -0.0112,
+        0.019
+      ],
+      "prob_model_beats_local": 0.699,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8561,
+      "P_lag": 0.8464,
+      "P_local": 0.8492,
+      "TP_model": 1226,
+      "TP_lag": 1212,
+      "TP_local": 1216,
+      "alerts_each": 1432,
+      "recall_model": 0.6685,
+      "recall_lag": 0.6609,
+      "recall_local": 0.663,
+      "mcnemar_p_model_vs_lag": 0.4859,
+      "only_model_hit": 181,
+      "only_lag_hit": 167,
+      "model_ci95": [
+        0.8254,
+        0.8855
+      ],
+      "lag_ci95": [
+        0.8156,
+        0.8764
+      ],
+      "local_ci95": [
+        0.8191,
+        0.8785
+      ],
+      "model_minus_lag": 0.0098,
+      "model_minus_lag_ci95": [
+        -0.0021,
+        0.0216
+      ],
+      "prob_model_beats_lag": 0.9386,
+      "model_minus_local": 0.0069,
+      "model_minus_local_ci95": [
+        -0.0042,
+        0.0182
+      ],
+      "prob_model_beats_local": 0.8792,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.794,
+      "P_lag": 0.8127,
+      "P_local": 0.794,
+      "TP_model": 424,
+      "TP_lag": 434,
+      "TP_local": 424,
+      "alerts_each": 534,
+      "recall_model": 0.2317,
+      "recall_lag": 0.2372,
+      "recall_local": 0.2317,
+      "mcnemar_p_model_vs_lag": 0.6613,
+      "only_model_hit": 206,
+      "only_lag_hit": 216,
+      "model_ci95": [
+        0.7434,
+        0.8427
+      ],
+      "lag_ci95": [
+        0.7622,
+        0.8614
+      ],
+      "local_ci95": [
+        0.7416,
+        0.8464
+      ],
+      "model_minus_lag": -0.0185,
+      "model_minus_lag_ci95": [
+        -0.0468,
+        0.0094
+      ],
+      "prob_model_beats_lag": 0.088,
+      "model_minus_local": 0.0,
+      "model_minus_local_ci95": [
+        -0.0262,
+        0.0262
+      ],
+      "prob_model_beats_local": 0.4721,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7944,
+      "P_lag": 0.7933,
+      "P_local": 0.7933,
+      "TP_model": 707,
+      "TP_lag": 706,
+      "TP_local": 706,
+      "alerts_each": 890,
+      "recall_model": 0.3863,
+      "recall_lag": 0.3858,
+      "recall_local": 0.3858,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 243,
+      "only_lag_hit": 242,
+      "model_ci95": [
+        0.7472,
+        0.8404
+      ],
+      "lag_ci95": [
+        0.7449,
+        0.8393
+      ],
+      "local_ci95": [
+        0.7449,
+        0.8404
+      ],
+      "model_minus_lag": 0.0012,
+      "model_minus_lag_ci95": [
+        -0.0146,
+        0.0169
+      ],
+      "prob_model_beats_lag": 0.5323,
+      "model_minus_local": 0.0011,
+      "model_minus_local_ci95": [
+        -0.0135,
+        0.0157
+      ],
+      "prob_model_beats_local": 0.5291,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7795,
+      "P_lag": 0.7788,
+      "P_local": 0.7795,
+      "TP_model": 1110,
+      "TP_lag": 1109,
+      "TP_local": 1110,
+      "alerts_each": 1424,
+      "recall_model": 0.6066,
+      "recall_lag": 0.606,
+      "recall_local": 0.6066,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 243,
+      "only_lag_hit": 242,
+      "model_ci95": [
+        0.7317,
+        0.8258
+      ],
+      "lag_ci95": [
+        0.7324,
+        0.8237
+      ],
+      "local_ci95": [
+        0.7324,
+        0.8258
+      ],
+      "model_minus_lag": 0.0007,
+      "model_minus_lag_ci95": [
+        -0.0105,
+        0.0119
+      ],
+      "prob_model_beats_lag": 0.5236,
+      "model_minus_local": 0.0,
+      "model_minus_local_ci95": [
+        -0.0112,
+        0.0112
+      ],
+      "prob_model_beats_local": 0.4837,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9111,
+      "P_lag": 0.9111,
+      "P_local": 0.9241,
+      "TP_model": 492,
+      "TP_lag": 492,
+      "TP_local": 499,
+      "alerts_each": 540,
+      "recall_model": 0.2194,
+      "recall_lag": 0.2194,
+      "recall_local": 0.2226,
+      "mcnemar_p_model_vs_lag": 0.9665,
+      "only_model_hit": 284,
+      "only_lag_hit": 284,
+      "model_ci95": [
+        0.8741,
+        0.9444
+      ],
+      "lag_ci95": [
+        0.8741,
+        0.9444
+      ],
+      "local_ci95": [
+        0.8907,
+        0.9537
+      ],
+      "model_minus_lag": -0.0001,
+      "model_minus_lag_ci95": [
+        -0.0148,
+        0.0148
+      ],
+      "prob_model_beats_lag": 0.4494,
+      "model_minus_local": -0.013,
+      "model_minus_local_ci95": [
+        -0.0315,
+        0.0037
+      ],
+      "prob_model_beats_local": 0.0608,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9011,
+      "P_lag": 0.91,
+      "P_local": 0.9044,
+      "TP_model": 811,
+      "TP_lag": 819,
+      "TP_local": 814,
+      "alerts_each": 900,
+      "recall_model": 0.3617,
+      "recall_lag": 0.3653,
+      "recall_local": 0.3631,
+      "mcnemar_p_model_vs_lag": 0.7862,
+      "only_model_hit": 329,
+      "only_lag_hit": 337,
+      "model_ci95": [
+        0.8656,
+        0.9333
+      ],
+      "lag_ci95": [
+        0.8756,
+        0.9411
+      ],
+      "local_ci95": [
+        0.8689,
+        0.9367
+      ],
+      "model_minus_lag": -0.009,
+      "model_minus_lag_ci95": [
+        -0.0222,
+        0.0044
+      ],
+      "prob_model_beats_lag": 0.0812,
+      "model_minus_local": -0.0033,
+      "model_minus_local_ci95": [
+        -0.0144,
+        0.0078
+      ],
+      "prob_model_beats_local": 0.2513,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.8847,
+      "P_lag": 0.8764,
+      "P_local": 0.8812,
+      "TP_model": 1274,
+      "TP_lag": 1262,
+      "TP_local": 1269,
+      "alerts_each": 1440,
+      "recall_model": 0.5682,
+      "recall_lag": 0.5629,
+      "recall_local": 0.566,
+      "mcnemar_p_model_vs_lag": 0.6652,
+      "only_model_hit": 329,
+      "only_lag_hit": 317,
+      "model_ci95": [
+        0.8486,
+        0.9181
+      ],
+      "lag_ci95": [
+        0.8396,
+        0.9097
+      ],
+      "local_ci95": [
+        0.8451,
+        0.9139
+      ],
+      "model_minus_lag": 0.0083,
+      "model_minus_lag_ci95": [
+        0.0007,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.9796,
+      "model_minus_local": 0.0035,
+      "model_minus_local_ci95": [
+        -0.0049,
+        0.0132
+      ],
+      "prob_model_beats_local": 0.7545,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8889,
+      "P_lag": 0.8907,
+      "P_local": 0.8963,
+      "TP_model": 480,
+      "TP_lag": 481,
+      "TP_local": 484,
+      "alerts_each": 540,
+      "recall_model": 0.2503,
+      "recall_lag": 0.2508,
+      "recall_local": 0.2523,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 226,
+      "only_lag_hit": 227,
+      "model_ci95": [
+        0.8519,
+        0.9241
+      ],
+      "lag_ci95": [
+        0.8537,
+        0.9241
+      ],
+      "local_ci95": [
+        0.863,
+        0.9278
+      ],
+      "model_minus_lag": -0.0018,
+      "model_minus_lag_ci95": [
+        -0.0204,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.3858,
+      "model_minus_local": -0.0075,
+      "model_minus_local_ci95": [
+        -0.0222,
+        0.0074
+      ],
+      "prob_model_beats_local": 0.128,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8833,
+      "P_lag": 0.87,
+      "P_local": 0.8844,
+      "TP_model": 795,
+      "TP_lag": 783,
+      "TP_local": 796,
+      "alerts_each": 900,
+      "recall_model": 0.4145,
+      "recall_lag": 0.4082,
+      "recall_local": 0.415,
+      "mcnemar_p_model_vs_lag": 0.6119,
+      "only_model_hit": 241,
+      "only_lag_hit": 229,
+      "model_ci95": [
+        0.8478,
+        0.9167
+      ],
+      "lag_ci95": [
+        0.8333,
+        0.9044
+      ],
+      "local_ci95": [
+        0.85,
+        0.9167
+      ],
+      "model_minus_lag": 0.0132,
+      "model_minus_lag_ci95": [
+        -0.0022,
+        0.03
+      ],
+      "prob_model_beats_lag": 0.9393,
+      "model_minus_local": -0.0011,
+      "model_minus_local_ci95": [
+        -0.0133,
+        0.01
+      ],
+      "prob_model_beats_local": 0.3851,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8514,
+      "P_lag": 0.8326,
+      "P_local": 0.8569,
+      "TP_model": 1226,
+      "TP_lag": 1199,
+      "TP_local": 1234,
+      "alerts_each": 1440,
+      "recall_model": 0.6392,
+      "recall_lag": 0.6251,
+      "recall_local": 0.6434,
+      "mcnemar_p_model_vs_lag": 0.1874,
+      "only_model_hit": 208,
+      "only_lag_hit": 181,
+      "model_ci95": [
+        0.8146,
+        0.8854
+      ],
+      "lag_ci95": [
+        0.7931,
+        0.8694
+      ],
+      "local_ci95": [
+        0.8208,
+        0.8903
+      ],
+      "model_minus_lag": 0.0187,
+      "model_minus_lag_ci95": [
+        0.0063,
+        0.0319
+      ],
+      "prob_model_beats_lag": 0.9984,
+      "model_minus_local": -0.0055,
+      "model_minus_local_ci95": [
+        -0.0125,
+        0.0014
+      ],
+      "prob_model_beats_local": 0.0528,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8204,
+      "P_lag": 0.8185,
+      "P_local": 0.837,
+      "TP_model": 443,
+      "TP_lag": 442,
+      "TP_local": 452,
+      "alerts_each": 540,
+      "recall_model": 0.2285,
+      "recall_lag": 0.228,
+      "recall_local": 0.2331,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 225,
+      "only_lag_hit": 224,
+      "model_ci95": [
+        0.7722,
+        0.8648
+      ],
+      "lag_ci95": [
+        0.7704,
+        0.8648
+      ],
+      "local_ci95": [
+        0.7889,
+        0.8815
+      ],
+      "model_minus_lag": 0.0017,
+      "model_minus_lag_ci95": [
+        -0.0167,
+        0.0185
+      ],
+      "prob_model_beats_lag": 0.5396,
+      "model_minus_local": -0.0168,
+      "model_minus_local_ci95": [
+        -0.037,
+        0.0037
+      ],
+      "prob_model_beats_local": 0.0431,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8122,
+      "P_lag": 0.8056,
+      "P_local": 0.8133,
+      "TP_model": 731,
+      "TP_lag": 725,
+      "TP_local": 732,
+      "alerts_each": 900,
+      "recall_model": 0.377,
+      "recall_lag": 0.3739,
+      "recall_local": 0.3775,
+      "mcnemar_p_model_vs_lag": 0.8287,
+      "only_model_hit": 270,
+      "only_lag_hit": 264,
+      "model_ci95": [
+        0.7666,
+        0.8567
+      ],
+      "lag_ci95": [
+        0.7578,
+        0.8511
+      ],
+      "local_ci95": [
+        0.7667,
+        0.8578
+      ],
+      "model_minus_lag": 0.0066,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.02
+      ],
+      "prob_model_beats_lag": 0.82,
+      "model_minus_local": -0.0011,
+      "model_minus_local_ci95": [
+        -0.0144,
+        0.0111
+      ],
+      "prob_model_beats_local": 0.3999,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.7861,
+      "P_lag": 0.7882,
+      "P_local": 0.7882,
+      "TP_model": 1132,
+      "TP_lag": 1135,
+      "TP_local": 1135,
+      "alerts_each": 1440,
+      "recall_model": 0.5838,
+      "recall_lag": 0.5854,
+      "recall_local": 0.5854,
+      "mcnemar_p_model_vs_lag": 0.9288,
+      "only_model_hit": 249,
+      "only_lag_hit": 252,
+      "model_ci95": [
+        0.7382,
+        0.8326
+      ],
+      "lag_ci95": [
+        0.7389,
+        0.8354
+      ],
+      "local_ci95": [
+        0.741,
+        0.834
+      ],
+      "model_minus_lag": -0.0021,
+      "model_minus_lag_ci95": [
+        -0.0111,
+        0.0069
+      ],
+      "prob_model_beats_lag": 0.3001,
+      "model_minus_local": -0.0021,
+      "model_minus_local_ci95": [
+        -0.0097,
+        0.0056
+      ],
+      "prob_model_beats_local": 0.2566,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2404,
+      "prev_yes": 0.8953,
+      "P_model": 0.9534,
+      "P_lag": 0.9534,
+      "P_local": 0.9534,
+      "TP_model": 512,
+      "TP_lag": 512,
+      "TP_local": 512,
+      "alerts_each": 537,
+      "recall_model": 0.213,
+      "recall_lag": 0.213,
+      "recall_local": 0.213,
+      "mcnemar_p_model_vs_lag": 0.969,
+      "only_model_hit": 332,
+      "only_lag_hit": 332,
+      "model_ci95": [
+        0.9311,
+        0.9739
+      ],
+      "lag_ci95": [
+        0.9292,
+        0.9739
+      ],
+      "local_ci95": [
+        0.9311,
+        0.9721
+      ],
+      "model_minus_lag": -0.0001,
+      "model_minus_lag_ci95": [
+        -0.0168,
+        0.0168
+      ],
+      "prob_model_beats_lag": 0.4496,
+      "model_minus_local": -0.0002,
+      "model_minus_local_ci95": [
+        -0.0168,
+        0.0168
+      ],
+      "prob_model_beats_local": 0.451,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2404,
+      "prev_yes": 0.8953,
+      "P_model": 0.9453,
+      "P_lag": 0.9441,
+      "P_local": 0.9464,
+      "TP_model": 846,
+      "TP_lag": 845,
+      "TP_local": 847,
+      "alerts_each": 895,
+      "recall_model": 0.3519,
+      "recall_lag": 0.3515,
+      "recall_local": 0.3523,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 379,
+      "only_lag_hit": 378,
+      "model_ci95": [
+        0.9229,
+        0.9642
+      ],
+      "lag_ci95": [
+        0.9196,
+        0.9654
+      ],
+      "local_ci95": [
+        0.9229,
+        0.9665
+      ],
+      "model_minus_lag": 0.0011,
+      "model_minus_lag_ci95": [
+        -0.0112,
+        0.0156
+      ],
+      "prob_model_beats_lag": 0.5051,
+      "model_minus_local": -0.0011,
+      "model_minus_local_ci95": [
+        -0.0101,
+        0.0078
+      ],
+      "prob_model_beats_local": 0.354,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2404,
+      "prev_yes": 0.8953,
+      "P_model": 0.9302,
+      "P_lag": 0.9316,
+      "P_local": 0.9344,
+      "TP_model": 1332,
+      "TP_lag": 1334,
+      "TP_local": 1338,
+      "alerts_each": 1432,
+      "recall_model": 0.5541,
+      "recall_lag": 0.5549,
+      "recall_local": 0.5566,
+      "mcnemar_p_model_vs_lag": 0.9701,
+      "only_model_hit": 356,
+      "only_lag_hit": 358,
+      "model_ci95": [
+        0.9043,
+        0.9525
+      ],
+      "lag_ci95": [
+        0.905,
+        0.9546
+      ],
+      "local_ci95": [
+        0.9099,
+        0.956
+      ],
+      "model_minus_lag": -0.0014,
+      "model_minus_lag_ci95": [
+        -0.0098,
+        0.0077
+      ],
+      "prob_model_beats_lag": 0.3457,
+      "model_minus_local": -0.0042,
+      "model_minus_local_ci95": [
+        -0.0119,
+        0.0028
+      ],
+      "prob_model_beats_local": 0.1158,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 1920,
+      "prev_yes": 0.7151,
+      "P_model": 0.9106,
+      "P_lag": 0.892,
+      "P_local": 0.892,
+      "TP_model": 489,
+      "TP_lag": 479,
+      "TP_local": 479,
+      "alerts_each": 537,
+      "recall_model": 0.2547,
+      "recall_lag": 0.2495,
+      "recall_local": 0.2495,
+      "mcnemar_p_model_vs_lag": 0.6734,
+      "only_model_hit": 233,
+      "only_lag_hit": 223,
+      "model_ci95": [
+        0.879,
+        0.9404
+      ],
+      "lag_ci95": [
+        0.8547,
+        0.9255
+      ],
+      "local_ci95": [
+        0.8566,
+        0.9255
+      ],
+      "model_minus_lag": 0.0187,
+      "model_minus_lag_ci95": [
+        -0.0037,
+        0.041
+      ],
+      "prob_model_beats_lag": 0.9424,
+      "model_minus_local": 0.0188,
+      "model_minus_local_ci95": [
+        -0.0019,
+        0.0391
+      ],
+      "prob_model_beats_local": 0.9547,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 1920,
+      "prev_yes": 0.7151,
+      "P_model": 0.8927,
+      "P_lag": 0.8793,
+      "P_local": 0.8726,
+      "TP_model": 799,
+      "TP_lag": 787,
+      "TP_local": 781,
+      "alerts_each": 895,
+      "recall_model": 0.4161,
+      "recall_lag": 0.4099,
+      "recall_local": 0.4068,
+      "mcnemar_p_model_vs_lag": 0.6241,
+      "only_model_hit": 258,
+      "only_lag_hit": 246,
+      "model_ci95": [
+        0.8603,
+        0.9229
+      ],
+      "lag_ci95": [
+        0.8413,
+        0.914
+      ],
+      "local_ci95": [
+        0.838,
+        0.905
+      ],
+      "model_minus_lag": 0.0135,
+      "model_minus_lag_ci95": [
+        -0.0022,
+        0.0302
+      ],
+      "prob_model_beats_lag": 0.9403,
+      "model_minus_local": 0.0201,
+      "model_minus_local_ci95": [
+        0.0056,
+        0.0346
+      ],
+      "prob_model_beats_local": 0.994,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 1920,
+      "prev_yes": 0.7151,
+      "P_model": 0.8568,
+      "P_lag": 0.8401,
+      "P_local": 0.8471,
+      "TP_model": 1227,
+      "TP_lag": 1203,
+      "TP_local": 1213,
+      "alerts_each": 1432,
+      "recall_model": 0.6391,
+      "recall_lag": 0.6266,
+      "recall_local": 0.6318,
+      "mcnemar_p_model_vs_lag": 0.2405,
+      "only_model_hit": 204,
+      "only_lag_hit": 180,
+      "model_ci95": [
+        0.8212,
+        0.8897
+      ],
+      "lag_ci95": [
+        0.801,
+        0.8757
+      ],
+      "local_ci95": [
+        0.8115,
+        0.8799
+      ],
+      "model_minus_lag": 0.0168,
+      "model_minus_lag_ci95": [
+        0.0056,
+        0.0286
+      ],
+      "prob_model_beats_lag": 0.9974,
+      "model_minus_local": 0.0098,
+      "model_minus_local_ci95": [
+        0.0,
+        0.0203
+      ],
+      "prob_model_beats_local": 0.966,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2048,
+      "prev_yes": 0.7628,
+      "P_model": 0.8752,
+      "P_lag": 0.8827,
+      "P_local": 0.8939,
+      "TP_model": 470,
+      "TP_lag": 474,
+      "TP_local": 480,
+      "alerts_each": 537,
+      "recall_model": 0.2295,
+      "recall_lag": 0.2314,
+      "recall_local": 0.2344,
+      "mcnemar_p_model_vs_lag": 0.8926,
+      "only_model_hit": 245,
+      "only_lag_hit": 249,
+      "model_ci95": [
+        0.838,
+        0.9088
+      ],
+      "lag_ci95": [
+        0.8454,
+        0.9162
+      ],
+      "local_ci95": [
+        0.8603,
+        0.9236
+      ],
+      "model_minus_lag": -0.0075,
+      "model_minus_lag_ci95": [
+        -0.0279,
+        0.013
+      ],
+      "prob_model_beats_lag": 0.2071,
+      "model_minus_local": -0.0186,
+      "model_minus_local_ci95": [
+        -0.041,
+        0.0037
+      ],
+      "prob_model_beats_local": 0.0474,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2048,
+      "prev_yes": 0.7628,
+      "P_model": 0.876,
+      "P_lag": 0.8693,
+      "P_local": 0.8849,
+      "TP_model": 784,
+      "TP_lag": 778,
+      "TP_local": 792,
+      "alerts_each": 895,
+      "recall_model": 0.3828,
+      "recall_lag": 0.3799,
+      "recall_local": 0.3867,
+      "mcnemar_p_model_vs_lag": 0.8341,
+      "only_model_hit": 288,
+      "only_lag_hit": 282,
+      "model_ci95": [
+        0.8436,
+        0.9061
+      ],
+      "lag_ci95": [
+        0.8346,
+        0.9006
+      ],
+      "local_ci95": [
+        0.8525,
+        0.9151
+      ],
+      "model_minus_lag": 0.0067,
+      "model_minus_lag_ci95": [
+        -0.0089,
+        0.0223
+      ],
+      "prob_model_beats_lag": 0.7769,
+      "model_minus_local": -0.0088,
+      "model_minus_local_ci95": [
+        -0.0246,
+        0.0067
+      ],
+      "prob_model_beats_local": 0.1299,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2048,
+      "prev_yes": 0.7628,
+      "P_model": 0.8673,
+      "P_lag": 0.8464,
+      "P_local": 0.8624,
+      "TP_model": 1242,
+      "TP_lag": 1212,
+      "TP_local": 1235,
+      "alerts_each": 1432,
+      "recall_model": 0.6064,
+      "recall_lag": 0.5918,
+      "recall_local": 0.603,
+      "mcnemar_p_model_vs_lag": 0.1782,
+      "only_model_hit": 247,
+      "only_lag_hit": 217,
+      "model_ci95": [
+        0.8366,
+        0.8959
+      ],
+      "lag_ci95": [
+        0.8135,
+        0.8778
+      ],
+      "local_ci95": [
+        0.8317,
+        0.8911
+      ],
+      "model_minus_lag": 0.021,
+      "model_minus_lag_ci95": [
+        0.0098,
+        0.0321
+      ],
+      "prob_model_beats_lag": 1.0,
+      "model_minus_local": 0.0049,
+      "model_minus_local_ci95": [
+        -0.0056,
+        0.0154
+      ],
+      "prob_model_beats_local": 0.8069,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9609,
+      "P_lag": 0.9758,
+      "P_local": 0.9702,
+      "TP_model": 516,
+      "TP_lag": 524,
+      "TP_local": 521,
+      "alerts_each": 537,
+      "recall_model": 0.2148,
+      "recall_lag": 0.2182,
+      "recall_local": 0.2169,
+      "mcnemar_p_model_vs_lag": 0.7779,
+      "only_model_hit": 304,
+      "only_lag_hit": 312,
+      "model_ci95": [
+        0.9423,
+        0.9777
+      ],
+      "lag_ci95": [
+        0.959,
+        0.9888
+      ],
+      "local_ci95": [
+        0.9516,
+        0.987
+      ],
+      "model_minus_lag": -0.0148,
+      "model_minus_lag_ci95": [
+        -0.0279,
+        -0.0019
+      ],
+      "prob_model_beats_lag": 0.0048,
+      "model_minus_local": -0.0091,
+      "model_minus_local_ci95": [
+        -0.0261,
+        0.0093
+      ],
+      "prob_model_beats_local": 0.1306,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9598,
+      "P_lag": 0.9642,
+      "P_local": 0.9676,
+      "TP_model": 859,
+      "TP_lag": 863,
+      "TP_local": 866,
+      "alerts_each": 895,
+      "recall_model": 0.3576,
+      "recall_lag": 0.3593,
+      "recall_local": 0.3605,
+      "mcnemar_p_model_vs_lag": 0.9073,
+      "only_model_hit": 330,
+      "only_lag_hit": 334,
+      "model_ci95": [
+        0.943,
+        0.9754
+      ],
+      "lag_ci95": [
+        0.9464,
+        0.9799
+      ],
+      "local_ci95": [
+        0.952,
+        0.981
+      ],
+      "model_minus_lag": -0.0044,
+      "model_minus_lag_ci95": [
+        -0.0145,
+        0.0056
+      ],
+      "prob_model_beats_lag": 0.1727,
+      "model_minus_local": -0.0077,
+      "model_minus_local_ci95": [
+        -0.019,
+        0.0034
+      ],
+      "prob_model_beats_local": 0.0661,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9518,
+      "P_lag": 0.9504,
+      "P_local": 0.9553,
+      "TP_model": 1363,
+      "TP_lag": 1361,
+      "TP_local": 1368,
+      "alerts_each": 1432,
+      "recall_model": 0.5674,
+      "recall_lag": 0.5666,
+      "recall_local": 0.5695,
+      "mcnemar_p_model_vs_lag": 0.9668,
+      "only_model_hit": 289,
+      "only_lag_hit": 287,
+      "model_ci95": [
+        0.9344,
+        0.9679
+      ],
+      "lag_ci95": [
+        0.9316,
+        0.9672
+      ],
+      "local_ci95": [
+        0.9392,
+        0.97
+      ],
+      "model_minus_lag": 0.0014,
+      "model_minus_lag_ci95": [
+        -0.0077,
+        0.0105
+      ],
+      "prob_model_beats_lag": 0.5804,
+      "model_minus_local": -0.0034,
+      "model_minus_local_ci95": [
+        -0.0119,
+        0.0042
+      ],
+      "prob_model_beats_local": 0.1796,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.9199,
+      "P_lag": 0.9069,
+      "P_local": 0.9088,
+      "TP_model": 494,
+      "TP_lag": 487,
+      "TP_local": 488,
+      "alerts_each": 537,
+      "recall_model": 0.2694,
+      "recall_lag": 0.2655,
+      "recall_local": 0.2661,
+      "mcnemar_p_model_vs_lag": 0.771,
+      "only_model_hit": 216,
+      "only_lag_hit": 209,
+      "model_ci95": [
+        0.892,
+        0.9441
+      ],
+      "lag_ci95": [
+        0.8771,
+        0.9348
+      ],
+      "local_ci95": [
+        0.8771,
+        0.9367
+      ],
+      "model_minus_lag": 0.0131,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.0335
+      ],
+      "prob_model_beats_lag": 0.8879,
+      "model_minus_local": 0.0111,
+      "model_minus_local_ci95": [
+        -0.0074,
+        0.0298
+      ],
+      "prob_model_beats_local": 0.8717,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8972,
+      "P_lag": 0.895,
+      "P_local": 0.8972,
+      "TP_model": 803,
+      "TP_lag": 801,
+      "TP_local": 803,
+      "alerts_each": 895,
+      "recall_model": 0.4378,
+      "recall_lag": 0.4368,
+      "recall_local": 0.4378,
+      "mcnemar_p_model_vs_lag": 0.9607,
+      "only_model_hit": 207,
+      "only_lag_hit": 205,
+      "model_ci95": [
+        0.8693,
+        0.9229
+      ],
+      "lag_ci95": [
+        0.867,
+        0.9218
+      ],
+      "local_ci95": [
+        0.8693,
+        0.9251
+      ],
+      "model_minus_lag": 0.0023,
+      "model_minus_lag_ci95": [
+        -0.0123,
+        0.0168
+      ],
+      "prob_model_beats_lag": 0.5901,
+      "model_minus_local": 0.0,
+      "model_minus_local_ci95": [
+        -0.0145,
+        0.0145
+      ],
+      "prob_model_beats_local": 0.4633,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8589,
+      "P_lag": 0.8464,
+      "P_local": 0.8596,
+      "TP_model": 1230,
+      "TP_lag": 1212,
+      "TP_local": 1231,
+      "alerts_each": 1432,
+      "recall_model": 0.6707,
+      "recall_lag": 0.6609,
+      "recall_local": 0.6712,
+      "mcnemar_p_model_vs_lag": 0.3464,
+      "only_model_hit": 172,
+      "only_lag_hit": 154,
+      "model_ci95": [
+        0.8289,
+        0.8876
+      ],
+      "lag_ci95": [
+        0.8156,
+        0.8764
+      ],
+      "local_ci95": [
+        0.831,
+        0.8869
+      ],
+      "model_minus_lag": 0.0126,
+      "model_minus_lag_ci95": [
+        0.0014,
+        0.0237
+      ],
+      "prob_model_beats_lag": 0.9838,
+      "model_minus_local": -0.0007,
+      "model_minus_local_ci95": [
+        -0.0112,
+        0.0098
+      ],
+      "prob_model_beats_local": 0.4215,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.8052,
+      "P_lag": 0.8127,
+      "P_local": 0.7996,
+      "TP_model": 430,
+      "TP_lag": 434,
+      "TP_local": 427,
+      "alerts_each": 534,
+      "recall_model": 0.235,
+      "recall_lag": 0.2372,
+      "recall_local": 0.2333,
+      "mcnemar_p_model_vs_lag": 0.8984,
+      "only_model_hit": 274,
+      "only_lag_hit": 278,
+      "model_ci95": [
+        0.7566,
+        0.8521
+      ],
+      "lag_ci95": [
+        0.7622,
+        0.8614
+      ],
+      "local_ci95": [
+        0.7491,
+        0.8483
+      ],
+      "model_minus_lag": -0.0073,
+      "model_minus_lag_ci95": [
+        -0.0318,
+        0.0169
+      ],
+      "prob_model_beats_lag": 0.2449,
+      "model_minus_local": 0.0057,
+      "model_minus_local_ci95": [
+        -0.015,
+        0.0262
+      ],
+      "prob_model_beats_local": 0.6757,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7966,
+      "P_lag": 0.7933,
+      "P_local": 0.7933,
+      "TP_model": 709,
+      "TP_lag": 706,
+      "TP_local": 706,
+      "alerts_each": 890,
+      "recall_model": 0.3874,
+      "recall_lag": 0.3858,
+      "recall_local": 0.3858,
+      "mcnemar_p_model_vs_lag": 0.9325,
+      "only_model_hit": 280,
+      "only_lag_hit": 277,
+      "model_ci95": [
+        0.7494,
+        0.8416
+      ],
+      "lag_ci95": [
+        0.7449,
+        0.8393
+      ],
+      "local_ci95": [
+        0.7461,
+        0.8404
+      ],
+      "model_minus_lag": 0.0034,
+      "model_minus_lag_ci95": [
+        -0.0135,
+        0.0202
+      ],
+      "prob_model_beats_lag": 0.6253,
+      "model_minus_local": 0.0033,
+      "model_minus_local_ci95": [
+        -0.009,
+        0.0157
+      ],
+      "prob_model_beats_local": 0.6648,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7837,
+      "P_lag": 0.7788,
+      "P_local": 0.7837,
+      "TP_model": 1116,
+      "TP_lag": 1109,
+      "TP_local": 1116,
+      "alerts_each": 1424,
+      "recall_model": 0.6098,
+      "recall_lag": 0.606,
+      "recall_local": 0.6098,
+      "mcnemar_p_model_vs_lag": 0.7813,
+      "only_model_hit": 237,
+      "only_lag_hit": 230,
+      "model_ci95": [
+        0.7374,
+        0.8294
+      ],
+      "lag_ci95": [
+        0.7324,
+        0.8237
+      ],
+      "local_ci95": [
+        0.7367,
+        0.8294
+      ],
+      "model_minus_lag": 0.0048,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.0154
+      ],
+      "prob_model_beats_lag": 0.8049,
+      "model_minus_local": -0.0,
+      "model_minus_local_ci95": [
+        -0.0091,
+        0.0091
+      ],
+      "prob_model_beats_local": 0.4699,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9111,
+      "P_lag": 0.9111,
+      "P_local": 0.9241,
+      "TP_model": 492,
+      "TP_lag": 492,
+      "TP_local": 499,
+      "alerts_each": 540,
+      "recall_model": 0.2194,
+      "recall_lag": 0.2194,
+      "recall_local": 0.2226,
+      "mcnemar_p_model_vs_lag": 0.9665,
+      "only_model_hit": 284,
+      "only_lag_hit": 284,
+      "model_ci95": [
+        0.8741,
+        0.9444
+      ],
+      "lag_ci95": [
+        0.8741,
+        0.9444
+      ],
+      "local_ci95": [
+        0.8907,
+        0.9537
+      ],
+      "model_minus_lag": -0.0001,
+      "model_minus_lag_ci95": [
+        -0.0148,
+        0.0148
+      ],
+      "prob_model_beats_lag": 0.4494,
+      "model_minus_local": -0.013,
+      "model_minus_local_ci95": [
+        -0.0315,
+        0.0037
+      ],
+      "prob_model_beats_local": 0.0608,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9011,
+      "P_lag": 0.91,
+      "P_local": 0.9044,
+      "TP_model": 811,
+      "TP_lag": 819,
+      "TP_local": 814,
+      "alerts_each": 900,
+      "recall_model": 0.3617,
+      "recall_lag": 0.3653,
+      "recall_local": 0.3631,
+      "mcnemar_p_model_vs_lag": 0.7862,
+      "only_model_hit": 329,
+      "only_lag_hit": 337,
+      "model_ci95": [
+        0.8656,
+        0.9333
+      ],
+      "lag_ci95": [
+        0.8756,
+        0.9411
+      ],
+      "local_ci95": [
+        0.8689,
+        0.9367
+      ],
+      "model_minus_lag": -0.009,
+      "model_minus_lag_ci95": [
+        -0.0222,
+        0.0044
+      ],
+      "prob_model_beats_lag": 0.0812,
+      "model_minus_local": -0.0033,
+      "model_minus_local_ci95": [
+        -0.0144,
+        0.0078
+      ],
+      "prob_model_beats_local": 0.2513,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.8847,
+      "P_lag": 0.8764,
+      "P_local": 0.8812,
+      "TP_model": 1274,
+      "TP_lag": 1262,
+      "TP_local": 1269,
+      "alerts_each": 1440,
+      "recall_model": 0.5682,
+      "recall_lag": 0.5629,
+      "recall_local": 0.566,
+      "mcnemar_p_model_vs_lag": 0.6652,
+      "only_model_hit": 329,
+      "only_lag_hit": 317,
+      "model_ci95": [
+        0.8486,
+        0.9181
+      ],
+      "lag_ci95": [
+        0.8396,
+        0.9097
+      ],
+      "local_ci95": [
+        0.8451,
+        0.9139
+      ],
+      "model_minus_lag": 0.0083,
+      "model_minus_lag_ci95": [
+        0.0007,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.9796,
+      "model_minus_local": 0.0035,
+      "model_minus_local_ci95": [
+        -0.0049,
+        0.0132
+      ],
+      "prob_model_beats_local": 0.7545,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8889,
+      "P_lag": 0.8907,
+      "P_local": 0.8963,
+      "TP_model": 480,
+      "TP_lag": 481,
+      "TP_local": 484,
+      "alerts_each": 540,
+      "recall_model": 0.2503,
+      "recall_lag": 0.2508,
+      "recall_local": 0.2523,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 226,
+      "only_lag_hit": 227,
+      "model_ci95": [
+        0.8519,
+        0.9241
+      ],
+      "lag_ci95": [
+        0.8537,
+        0.9241
+      ],
+      "local_ci95": [
+        0.863,
+        0.9278
+      ],
+      "model_minus_lag": -0.0018,
+      "model_minus_lag_ci95": [
+        -0.0204,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.3858,
+      "model_minus_local": -0.0075,
+      "model_minus_local_ci95": [
+        -0.0222,
+        0.0074
+      ],
+      "prob_model_beats_local": 0.128,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8833,
+      "P_lag": 0.87,
+      "P_local": 0.8844,
+      "TP_model": 795,
+      "TP_lag": 783,
+      "TP_local": 796,
+      "alerts_each": 900,
+      "recall_model": 0.4145,
+      "recall_lag": 0.4082,
+      "recall_local": 0.415,
+      "mcnemar_p_model_vs_lag": 0.6119,
+      "only_model_hit": 241,
+      "only_lag_hit": 229,
+      "model_ci95": [
+        0.8478,
+        0.9167
+      ],
+      "lag_ci95": [
+        0.8333,
+        0.9044
+      ],
+      "local_ci95": [
+        0.85,
+        0.9167
+      ],
+      "model_minus_lag": 0.0132,
+      "model_minus_lag_ci95": [
+        -0.0022,
+        0.03
+      ],
+      "prob_model_beats_lag": 0.9393,
+      "model_minus_local": -0.0011,
+      "model_minus_local_ci95": [
+        -0.0133,
+        0.01
+      ],
+      "prob_model_beats_local": 0.3851,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8514,
+      "P_lag": 0.8326,
+      "P_local": 0.8569,
+      "TP_model": 1226,
+      "TP_lag": 1199,
+      "TP_local": 1234,
+      "alerts_each": 1440,
+      "recall_model": 0.6392,
+      "recall_lag": 0.6251,
+      "recall_local": 0.6434,
+      "mcnemar_p_model_vs_lag": 0.1874,
+      "only_model_hit": 208,
+      "only_lag_hit": 181,
+      "model_ci95": [
+        0.8146,
+        0.8854
+      ],
+      "lag_ci95": [
+        0.7931,
+        0.8694
+      ],
+      "local_ci95": [
+        0.8208,
+        0.8903
+      ],
+      "model_minus_lag": 0.0187,
+      "model_minus_lag_ci95": [
+        0.0063,
+        0.0319
+      ],
+      "prob_model_beats_lag": 0.9984,
+      "model_minus_local": -0.0055,
+      "model_minus_local_ci95": [
+        -0.0125,
+        0.0014
+      ],
+      "prob_model_beats_local": 0.0528,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8204,
+      "P_lag": 0.8185,
+      "P_local": 0.837,
+      "TP_model": 443,
+      "TP_lag": 442,
+      "TP_local": 452,
+      "alerts_each": 540,
+      "recall_model": 0.2285,
+      "recall_lag": 0.228,
+      "recall_local": 0.2331,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 225,
+      "only_lag_hit": 224,
+      "model_ci95": [
+        0.7722,
+        0.8648
+      ],
+      "lag_ci95": [
+        0.7704,
+        0.8648
+      ],
+      "local_ci95": [
+        0.7889,
+        0.8815
+      ],
+      "model_minus_lag": 0.0017,
+      "model_minus_lag_ci95": [
+        -0.0167,
+        0.0185
+      ],
+      "prob_model_beats_lag": 0.5396,
+      "model_minus_local": -0.0168,
+      "model_minus_local_ci95": [
+        -0.037,
+        0.0037
+      ],
+      "prob_model_beats_local": 0.0431,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8122,
+      "P_lag": 0.8056,
+      "P_local": 0.8133,
+      "TP_model": 731,
+      "TP_lag": 725,
+      "TP_local": 732,
+      "alerts_each": 900,
+      "recall_model": 0.377,
+      "recall_lag": 0.3739,
+      "recall_local": 0.3775,
+      "mcnemar_p_model_vs_lag": 0.8287,
+      "only_model_hit": 270,
+      "only_lag_hit": 264,
+      "model_ci95": [
+        0.7666,
+        0.8567
+      ],
+      "lag_ci95": [
+        0.7578,
+        0.8511
+      ],
+      "local_ci95": [
+        0.7667,
+        0.8578
+      ],
+      "model_minus_lag": 0.0066,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.02
+      ],
+      "prob_model_beats_lag": 0.82,
+      "model_minus_local": -0.0011,
+      "model_minus_local_ci95": [
+        -0.0144,
+        0.0111
+      ],
+      "prob_model_beats_local": 0.3999,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.7861,
+      "P_lag": 0.7882,
+      "P_local": 0.7882,
+      "TP_model": 1132,
+      "TP_lag": 1135,
+      "TP_local": 1135,
+      "alerts_each": 1440,
+      "recall_model": 0.5838,
+      "recall_lag": 0.5854,
+      "recall_local": 0.5854,
+      "mcnemar_p_model_vs_lag": 0.9288,
+      "only_model_hit": 249,
+      "only_lag_hit": 252,
+      "model_ci95": [
+        0.7382,
+        0.8326
+      ],
+      "lag_ci95": [
+        0.7389,
+        0.8354
+      ],
+      "local_ci95": [
+        0.741,
+        0.834
+      ],
+      "model_minus_lag": -0.0021,
+      "model_minus_lag_ci95": [
+        -0.0111,
+        0.0069
+      ],
+      "prob_model_beats_lag": 0.3001,
+      "model_minus_local": -0.0021,
+      "model_minus_local_ci95": [
+        -0.0097,
+        0.0056
+      ],
+      "prob_model_beats_local": 0.2566,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "inpe_lags_drought_cerrado",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9721,
+      "P_lag": 0.9758,
+      "P_local": 0.9702,
+      "TP_model": 522,
+      "TP_lag": 524,
+      "TP_local": 521,
+      "alerts_each": 537,
+      "recall_model": 0.2173,
+      "recall_lag": 0.2182,
+      "recall_local": 0.2169,
+      "mcnemar_p_model_vs_lag": 0.9675,
+      "only_model_hit": 300,
+      "only_lag_hit": 302,
+      "model_ci95": [
+        0.9572,
+        0.9851
+      ],
+      "lag_ci95": [
+        0.959,
+        0.9888
+      ],
+      "local_ci95": [
+        0.9534,
+        0.9851
+      ],
+      "model_minus_lag": -0.0037,
+      "model_minus_lag_ci95": [
+        -0.013,
+        0.0056
+      ],
+      "prob_model_beats_lag": 0.1512,
+      "model_minus_local": 0.0019,
+      "model_minus_local_ci95": [
+        -0.0093,
+        0.0149
+      ],
+      "prob_model_beats_local": 0.5618,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9687,
+      "P_lag": 0.9642,
+      "P_local": 0.9665,
+      "TP_model": 867,
+      "TP_lag": 863,
+      "TP_local": 865,
+      "alerts_each": 895,
+      "recall_model": 0.3609,
+      "recall_lag": 0.3593,
+      "recall_local": 0.3601,
+      "mcnemar_p_model_vs_lag": 0.9052,
+      "only_model_hit": 319,
+      "only_lag_hit": 315,
+      "model_ci95": [
+        0.9531,
+        0.9821
+      ],
+      "lag_ci95": [
+        0.9464,
+        0.9799
+      ],
+      "local_ci95": [
+        0.9497,
+        0.981
+      ],
+      "model_minus_lag": 0.0045,
+      "model_minus_lag_ci95": [
+        -0.0034,
+        0.0123
+      ],
+      "prob_model_beats_lag": 0.8473,
+      "model_minus_local": 0.0023,
+      "model_minus_local_ci95": [
+        -0.0067,
+        0.0123
+      ],
+      "prob_model_beats_local": 0.6341,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9546,
+      "P_lag": 0.9504,
+      "P_local": 0.956,
+      "TP_model": 1367,
+      "TP_lag": 1361,
+      "TP_local": 1369,
+      "alerts_each": 1432,
+      "recall_model": 0.5691,
+      "recall_lag": 0.5666,
+      "recall_local": 0.5699,
+      "mcnemar_p_model_vs_lag": 0.8299,
+      "only_model_hit": 274,
+      "only_lag_hit": 268,
+      "model_ci95": [
+        0.9365,
+        0.9707
+      ],
+      "lag_ci95": [
+        0.9316,
+        0.9672
+      ],
+      "local_ci95": [
+        0.9392,
+        0.9721
+      ],
+      "model_minus_lag": 0.0042,
+      "model_minus_lag_ci95": [
+        -0.0028,
+        0.0112
+      ],
+      "prob_model_beats_lag": 0.8628,
+      "model_minus_local": -0.0013,
+      "model_minus_local_ci95": [
+        -0.0091,
+        0.0063
+      ],
+      "prob_model_beats_local": 0.3349,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8976,
+      "P_lag": 0.9069,
+      "P_local": 0.9069,
+      "TP_model": 482,
+      "TP_lag": 487,
+      "TP_local": 487,
+      "alerts_each": 537,
+      "recall_model": 0.2628,
+      "recall_lag": 0.2655,
+      "recall_local": 0.2655,
+      "mcnemar_p_model_vs_lag": 0.844,
+      "only_model_hit": 204,
+      "only_lag_hit": 209,
+      "model_ci95": [
+        0.8659,
+        0.9255
+      ],
+      "lag_ci95": [
+        0.8771,
+        0.9348
+      ],
+      "local_ci95": [
+        0.8771,
+        0.9348
+      ],
+      "model_minus_lag": -0.0093,
+      "model_minus_lag_ci95": [
+        -0.0317,
+        0.013
+      ],
+      "prob_model_beats_lag": 0.1872,
+      "model_minus_local": -0.0093,
+      "model_minus_local_ci95": [
+        -0.0317,
+        0.0112
+      ],
+      "prob_model_beats_local": 0.178,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8849,
+      "P_lag": 0.895,
+      "P_local": 0.8827,
+      "TP_model": 792,
+      "TP_lag": 801,
+      "TP_local": 790,
+      "alerts_each": 895,
+      "recall_model": 0.4318,
+      "recall_lag": 0.4368,
+      "recall_local": 0.4308,
+      "mcnemar_p_model_vs_lag": 0.6771,
+      "only_model_hit": 180,
+      "only_lag_hit": 189,
+      "model_ci95": [
+        0.8559,
+        0.9128
+      ],
+      "lag_ci95": [
+        0.867,
+        0.9218
+      ],
+      "local_ci95": [
+        0.8525,
+        0.9117
+      ],
+      "model_minus_lag": -0.01,
+      "model_minus_lag_ci95": [
+        -0.0235,
+        0.0034
+      ],
+      "prob_model_beats_lag": 0.0596,
+      "model_minus_local": 0.0022,
+      "model_minus_local_ci95": [
+        -0.0123,
+        0.0168
+      ],
+      "prob_model_beats_local": 0.5907,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8436,
+      "P_lag": 0.8464,
+      "P_local": 0.8415,
+      "TP_model": 1208,
+      "TP_lag": 1212,
+      "TP_local": 1205,
+      "alerts_each": 1432,
+      "recall_model": 0.6587,
+      "recall_lag": 0.6609,
+      "recall_local": 0.657,
+      "mcnemar_p_model_vs_lag": 0.8656,
+      "only_model_hit": 155,
+      "only_lag_hit": 159,
+      "model_ci95": [
+        0.8142,
+        0.8729
+      ],
+      "lag_ci95": [
+        0.8156,
+        0.8764
+      ],
+      "local_ci95": [
+        0.8101,
+        0.8715
+      ],
+      "model_minus_lag": -0.0028,
+      "model_minus_lag_ci95": [
+        -0.014,
+        0.0084
+      ],
+      "prob_model_beats_lag": 0.2813,
+      "model_minus_local": 0.002,
+      "model_minus_local_ci95": [
+        -0.0084,
+        0.0126
+      ],
+      "prob_model_beats_local": 0.6231,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.794,
+      "P_lag": 0.8127,
+      "P_local": 0.7978,
+      "TP_model": 424,
+      "TP_lag": 434,
+      "TP_local": 426,
+      "alerts_each": 534,
+      "recall_model": 0.2317,
+      "recall_lag": 0.2372,
+      "recall_local": 0.2328,
+      "mcnemar_p_model_vs_lag": 0.6686,
+      "only_model_hit": 216,
+      "only_lag_hit": 226,
+      "model_ci95": [
+        0.7434,
+        0.8427
+      ],
+      "lag_ci95": [
+        0.7622,
+        0.8614
+      ],
+      "local_ci95": [
+        0.7472,
+        0.8464
+      ],
+      "model_minus_lag": -0.0186,
+      "model_minus_lag_ci95": [
+        -0.0393,
+        0.0019
+      ],
+      "prob_model_beats_lag": 0.0343,
+      "model_minus_local": -0.0037,
+      "model_minus_local_ci95": [
+        -0.0262,
+        0.0187
+      ],
+      "prob_model_beats_local": 0.3477,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7966,
+      "P_lag": 0.7933,
+      "P_local": 0.7921,
+      "TP_model": 709,
+      "TP_lag": 706,
+      "TP_local": 705,
+      "alerts_each": 890,
+      "recall_model": 0.3874,
+      "recall_lag": 0.3858,
+      "recall_local": 0.3852,
+      "mcnemar_p_model_vs_lag": 0.9256,
+      "only_model_hit": 231,
+      "only_lag_hit": 228,
+      "model_ci95": [
+        0.7494,
+        0.8416
+      ],
+      "lag_ci95": [
+        0.7449,
+        0.8393
+      ],
+      "local_ci95": [
+        0.7449,
+        0.8382
+      ],
+      "model_minus_lag": 0.0034,
+      "model_minus_lag_ci95": [
+        -0.009,
+        0.0157
+      ],
+      "prob_model_beats_lag": 0.6656,
+      "model_minus_local": 0.0045,
+      "model_minus_local_ci95": [
+        -0.009,
+        0.018
+      ],
+      "prob_model_beats_local": 0.7172,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7802,
+      "P_lag": 0.7788,
+      "P_local": 0.7746,
+      "TP_model": 1111,
+      "TP_lag": 1109,
+      "TP_local": 1103,
+      "alerts_each": 1424,
+      "recall_model": 0.6071,
+      "recall_lag": 0.606,
+      "recall_local": 0.6027,
+      "mcnemar_p_model_vs_lag": 0.9582,
+      "only_model_hit": 183,
+      "only_lag_hit": 181,
+      "model_ci95": [
+        0.7338,
+        0.8251
+      ],
+      "lag_ci95": [
+        0.7324,
+        0.8237
+      ],
+      "local_ci95": [
+        0.7282,
+        0.8195
+      ],
+      "model_minus_lag": 0.0013,
+      "model_minus_lag_ci95": [
+        -0.0084,
+        0.0112
+      ],
+      "prob_model_beats_lag": 0.5849,
+      "model_minus_local": 0.0056,
+      "model_minus_local_ci95": [
+        -0.0028,
+        0.014
+      ],
+      "prob_model_beats_local": 0.9035,
+      "protocol": "forward",
+      "test_year": "2024",
+      "train_scope": "2023 (CE source)",
+      "train_years": "2023",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9148,
+      "P_lag": 0.9111,
+      "P_local": 0.9148,
+      "TP_model": 494,
+      "TP_lag": 492,
+      "TP_local": 494,
+      "alerts_each": 540,
+      "recall_model": 0.2203,
+      "recall_lag": 0.2194,
+      "recall_local": 0.2203,
+      "mcnemar_p_model_vs_lag": 0.9662,
+      "only_model_hit": 280,
+      "only_lag_hit": 278,
+      "model_ci95": [
+        0.8796,
+        0.9463
+      ],
+      "lag_ci95": [
+        0.8741,
+        0.9444
+      ],
+      "local_ci95": [
+        0.8778,
+        0.9481
+      ],
+      "model_minus_lag": 0.0036,
+      "model_minus_lag_ci95": [
+        -0.0093,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.6523,
+      "model_minus_local": -0.0,
+      "model_minus_local_ci95": [
+        -0.0111,
+        0.013
+      ],
+      "prob_model_beats_local": 0.4254,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9089,
+      "P_lag": 0.91,
+      "P_local": 0.9022,
+      "TP_model": 818,
+      "TP_lag": 819,
+      "TP_local": 812,
+      "alerts_each": 900,
+      "recall_model": 0.3649,
+      "recall_lag": 0.3653,
+      "recall_local": 0.3622,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 268,
+      "only_lag_hit": 269,
+      "model_ci95": [
+        0.8744,
+        0.94
+      ],
+      "lag_ci95": [
+        0.8756,
+        0.9411
+      ],
+      "local_ci95": [
+        0.8656,
+        0.9345
+      ],
+      "model_minus_lag": -0.0011,
+      "model_minus_lag_ci95": [
+        -0.0122,
+        0.01
+      ],
+      "prob_model_beats_lag": 0.3801,
+      "model_minus_local": 0.0066,
+      "model_minus_local_ci95": [
+        -0.0056,
+        0.02
+      ],
+      "prob_model_beats_local": 0.8267,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.8792,
+      "P_lag": 0.8764,
+      "P_local": 0.8819,
+      "TP_model": 1266,
+      "TP_lag": 1262,
+      "TP_local": 1270,
+      "alerts_each": 1440,
+      "recall_model": 0.5647,
+      "recall_lag": 0.5629,
+      "recall_local": 0.5665,
+      "mcnemar_p_model_vs_lag": 0.8906,
+      "only_model_hit": 240,
+      "only_lag_hit": 236,
+      "model_ci95": [
+        0.8431,
+        0.9125
+      ],
+      "lag_ci95": [
+        0.8396,
+        0.9097
+      ],
+      "local_ci95": [
+        0.8458,
+        0.9153
+      ],
+      "model_minus_lag": 0.0027,
+      "model_minus_lag_ci95": [
+        -0.0049,
+        0.0104
+      ],
+      "prob_model_beats_lag": 0.7381,
+      "model_minus_local": -0.0028,
+      "model_minus_local_ci95": [
+        -0.0097,
+        0.0042
+      ],
+      "prob_model_beats_local": 0.192,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8926,
+      "P_lag": 0.8907,
+      "P_local": 0.8981,
+      "TP_model": 482,
+      "TP_lag": 481,
+      "TP_local": 485,
+      "alerts_each": 540,
+      "recall_model": 0.2513,
+      "recall_lag": 0.2508,
+      "recall_local": 0.2529,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 209,
+      "only_lag_hit": 208,
+      "model_ci95": [
+        0.8574,
+        0.9259
+      ],
+      "lag_ci95": [
+        0.8537,
+        0.9241
+      ],
+      "local_ci95": [
+        0.8648,
+        0.9296
+      ],
+      "model_minus_lag": 0.0018,
+      "model_minus_lag_ci95": [
+        -0.0111,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.5476,
+      "model_minus_local": -0.0057,
+      "model_minus_local_ci95": [
+        -0.0241,
+        0.013
+      ],
+      "prob_model_beats_local": 0.2481,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8756,
+      "P_lag": 0.87,
+      "P_local": 0.8811,
+      "TP_model": 788,
+      "TP_lag": 783,
+      "TP_local": 793,
+      "alerts_each": 900,
+      "recall_model": 0.4108,
+      "recall_lag": 0.4082,
+      "recall_local": 0.4135,
+      "mcnemar_p_model_vs_lag": 0.838,
+      "only_model_hit": 194,
+      "only_lag_hit": 189,
+      "model_ci95": [
+        0.84,
+        0.9089
+      ],
+      "lag_ci95": [
+        0.8333,
+        0.9044
+      ],
+      "local_ci95": [
+        0.8467,
+        0.9133
+      ],
+      "model_minus_lag": 0.0055,
+      "model_minus_lag_ci95": [
+        -0.0078,
+        0.0189
+      ],
+      "prob_model_beats_lag": 0.7726,
+      "model_minus_local": -0.0056,
+      "model_minus_local_ci95": [
+        -0.0178,
+        0.0067
+      ],
+      "prob_model_beats_local": 0.1587,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8368,
+      "P_lag": 0.8326,
+      "P_local": 0.8472,
+      "TP_model": 1205,
+      "TP_lag": 1199,
+      "TP_local": 1220,
+      "alerts_each": 1440,
+      "recall_model": 0.6283,
+      "recall_lag": 0.6251,
+      "recall_local": 0.6361,
+      "mcnemar_p_model_vs_lag": 0.7792,
+      "only_model_hit": 162,
+      "only_lag_hit": 156,
+      "model_ci95": [
+        0.7993,
+        0.8729
+      ],
+      "lag_ci95": [
+        0.7931,
+        0.8694
+      ],
+      "local_ci95": [
+        0.8097,
+        0.8819
+      ],
+      "model_minus_lag": 0.0042,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.0139
+      ],
+      "prob_model_beats_lag": 0.7707,
+      "model_minus_local": -0.0104,
+      "model_minus_local_ci95": [
+        -0.0188,
+        -0.0021
+      ],
+      "prob_model_beats_local": 0.0071,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8148,
+      "P_lag": 0.8185,
+      "P_local": 0.8148,
+      "TP_model": 440,
+      "TP_lag": 442,
+      "TP_local": 440,
+      "alerts_each": 540,
+      "recall_model": 0.2269,
+      "recall_lag": 0.228,
+      "recall_local": 0.2269,
+      "mcnemar_p_model_vs_lag": 0.9616,
+      "only_model_hit": 215,
+      "only_lag_hit": 217,
+      "model_ci95": [
+        0.7685,
+        0.8593
+      ],
+      "lag_ci95": [
+        0.7704,
+        0.8648
+      ],
+      "local_ci95": [
+        0.7667,
+        0.8593
+      ],
+      "model_minus_lag": -0.0039,
+      "model_minus_lag_ci95": [
+        -0.0222,
+        0.013
+      ],
+      "prob_model_beats_lag": 0.2987,
+      "model_minus_local": -0.0001,
+      "model_minus_local_ci95": [
+        -0.0167,
+        0.0167
+      ],
+      "prob_model_beats_local": 0.446,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8011,
+      "P_lag": 0.8056,
+      "P_local": 0.8056,
+      "TP_model": 721,
+      "TP_lag": 725,
+      "TP_local": 725,
+      "alerts_each": 900,
+      "recall_model": 0.3718,
+      "recall_lag": 0.3739,
+      "recall_local": 0.3739,
+      "mcnemar_p_model_vs_lag": 0.8915,
+      "only_model_hit": 240,
+      "only_lag_hit": 244,
+      "model_ci95": [
+        0.7544,
+        0.8456
+      ],
+      "lag_ci95": [
+        0.7578,
+        0.8511
+      ],
+      "local_ci95": [
+        0.7578,
+        0.85
+      ],
+      "model_minus_lag": -0.0045,
+      "model_minus_lag_ci95": [
+        -0.0167,
+        0.0078
+      ],
+      "prob_model_beats_lag": 0.2128,
+      "model_minus_local": -0.0044,
+      "model_minus_local_ci95": [
+        -0.0156,
+        0.0078
+      ],
+      "prob_model_beats_local": 0.1934,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.7812,
+      "P_lag": 0.7882,
+      "P_local": 0.7882,
+      "TP_model": 1125,
+      "TP_lag": 1135,
+      "TP_local": 1135,
+      "alerts_each": 1440,
+      "recall_model": 0.5802,
+      "recall_lag": 0.5854,
+      "recall_local": 0.5854,
+      "mcnemar_p_model_vs_lag": 0.6535,
+      "only_model_hit": 196,
+      "only_lag_hit": 206,
+      "model_ci95": [
+        0.7333,
+        0.8278
+      ],
+      "lag_ci95": [
+        0.7389,
+        0.8354
+      ],
+      "local_ci95": [
+        0.7396,
+        0.8354
+      ],
+      "model_minus_lag": -0.007,
+      "model_minus_lag_ci95": [
+        -0.0167,
+        0.0028
+      ],
+      "prob_model_beats_lag": 0.0668,
+      "model_minus_local": -0.0069,
+      "model_minus_local_ci95": [
+        -0.0132,
+        -0.0007
+      ],
+      "prob_model_beats_local": 0.0148,
+      "protocol": "forward",
+      "test_year": "2025",
+      "train_scope": "2023+2024 (CE source)",
+      "train_years": "2023+2024",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2404,
+      "prev_yes": 0.8953,
+      "P_model": 0.9497,
+      "P_lag": 0.9534,
+      "P_local": 0.9553,
+      "TP_model": 510,
+      "TP_lag": 512,
+      "TP_local": 513,
+      "alerts_each": 537,
+      "recall_model": 0.2121,
+      "recall_lag": 0.213,
+      "recall_local": 0.2134,
+      "mcnemar_p_model_vs_lag": 0.9682,
+      "only_model_hit": 313,
+      "only_lag_hit": 315,
+      "model_ci95": [
+        0.9255,
+        0.9702
+      ],
+      "lag_ci95": [
+        0.9292,
+        0.9739
+      ],
+      "local_ci95": [
+        0.933,
+        0.9739
+      ],
+      "model_minus_lag": -0.0038,
+      "model_minus_lag_ci95": [
+        -0.0205,
+        0.013
+      ],
+      "prob_model_beats_lag": 0.2872,
+      "model_minus_local": -0.0058,
+      "model_minus_local_ci95": [
+        -0.0223,
+        0.0093
+      ],
+      "prob_model_beats_local": 0.2033,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2404,
+      "prev_yes": 0.8953,
+      "P_model": 0.9397,
+      "P_lag": 0.9441,
+      "P_local": 0.9419,
+      "TP_model": 841,
+      "TP_lag": 845,
+      "TP_local": 843,
+      "alerts_each": 895,
+      "recall_model": 0.3498,
+      "recall_lag": 0.3515,
+      "recall_local": 0.3507,
+      "mcnemar_p_model_vs_lag": 0.9138,
+      "only_model_hit": 382,
+      "only_lag_hit": 386,
+      "model_ci95": [
+        0.9151,
+        0.9609
+      ],
+      "lag_ci95": [
+        0.9196,
+        0.9654
+      ],
+      "local_ci95": [
+        0.9184,
+        0.962
+      ],
+      "model_minus_lag": -0.0045,
+      "model_minus_lag_ci95": [
+        -0.0134,
+        0.0045
+      ],
+      "prob_model_beats_lag": 0.1473,
+      "model_minus_local": -0.0022,
+      "model_minus_local_ci95": [
+        -0.0101,
+        0.0056
+      ],
+      "prob_model_beats_local": 0.2541,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2404,
+      "prev_yes": 0.8953,
+      "P_model": 0.9288,
+      "P_lag": 0.9316,
+      "P_local": 0.9295,
+      "TP_model": 1330,
+      "TP_lag": 1334,
+      "TP_local": 1331,
+      "alerts_each": 1432,
+      "recall_model": 0.5532,
+      "recall_lag": 0.5549,
+      "recall_local": 0.5537,
+      "mcnemar_p_model_vs_lag": 0.9083,
+      "only_model_hit": 337,
+      "only_lag_hit": 341,
+      "model_ci95": [
+        0.9022,
+        0.9518
+      ],
+      "lag_ci95": [
+        0.905,
+        0.9546
+      ],
+      "local_ci95": [
+        0.9043,
+        0.9518
+      ],
+      "model_minus_lag": -0.0028,
+      "model_minus_lag_ci95": [
+        -0.0112,
+        0.0056
+      ],
+      "prob_model_beats_lag": 0.2284,
+      "model_minus_local": -0.0007,
+      "model_minus_local_ci95": [
+        -0.0084,
+        0.0063
+      ],
+      "prob_model_beats_local": 0.3888,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 1920,
+      "prev_yes": 0.7151,
+      "P_model": 0.8939,
+      "P_lag": 0.892,
+      "P_local": 0.8939,
+      "TP_model": 480,
+      "TP_lag": 479,
+      "TP_local": 480,
+      "alerts_each": 537,
+      "recall_model": 0.25,
+      "recall_lag": 0.2495,
+      "recall_local": 0.25,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 214,
+      "only_lag_hit": 213,
+      "model_ci95": [
+        0.8585,
+        0.9255
+      ],
+      "lag_ci95": [
+        0.8547,
+        0.9255
+      ],
+      "local_ci95": [
+        0.8566,
+        0.9255
+      ],
+      "model_minus_lag": 0.0018,
+      "model_minus_lag_ci95": [
+        -0.0149,
+        0.0186
+      ],
+      "prob_model_beats_lag": 0.5547,
+      "model_minus_local": -0.0001,
+      "model_minus_local_ci95": [
+        -0.0186,
+        0.0186
+      ],
+      "prob_model_beats_local": 0.4524,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 1920,
+      "prev_yes": 0.7151,
+      "P_model": 0.886,
+      "P_lag": 0.8793,
+      "P_local": 0.8849,
+      "TP_model": 793,
+      "TP_lag": 787,
+      "TP_local": 792,
+      "alerts_each": 895,
+      "recall_model": 0.413,
+      "recall_lag": 0.4099,
+      "recall_local": 0.4125,
+      "mcnemar_p_model_vs_lag": 0.8081,
+      "only_model_hit": 215,
+      "only_lag_hit": 209,
+      "model_ci95": [
+        0.8514,
+        0.9173
+      ],
+      "lag_ci95": [
+        0.8413,
+        0.914
+      ],
+      "local_ci95": [
+        0.8492,
+        0.9162
+      ],
+      "model_minus_lag": 0.0068,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.0201
+      ],
+      "prob_model_beats_lag": 0.8236,
+      "model_minus_local": 0.0012,
+      "model_minus_local_ci95": [
+        -0.0123,
+        0.0145
+      ],
+      "prob_model_beats_local": 0.5359,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 1920,
+      "prev_yes": 0.7151,
+      "P_model": 0.8561,
+      "P_lag": 0.8401,
+      "P_local": 0.8499,
+      "TP_model": 1226,
+      "TP_lag": 1203,
+      "TP_local": 1217,
+      "alerts_each": 1432,
+      "recall_model": 0.6385,
+      "recall_lag": 0.6266,
+      "recall_local": 0.6339,
+      "mcnemar_p_model_vs_lag": 0.2349,
+      "only_model_hit": 183,
+      "only_lag_hit": 160,
+      "model_ci95": [
+        0.8205,
+        0.889
+      ],
+      "lag_ci95": [
+        0.801,
+        0.8757
+      ],
+      "local_ci95": [
+        0.8135,
+        0.8827
+      ],
+      "model_minus_lag": 0.0161,
+      "model_minus_lag_ci95": [
+        0.0056,
+        0.0272
+      ],
+      "prob_model_beats_lag": 0.9983,
+      "model_minus_local": 0.0063,
+      "model_minus_local_ci95": [
+        -0.0028,
+        0.0154
+      ],
+      "prob_model_beats_local": 0.9052,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2048,
+      "prev_yes": 0.7628,
+      "P_model": 0.8771,
+      "P_lag": 0.8827,
+      "P_local": 0.8994,
+      "TP_model": 471,
+      "TP_lag": 474,
+      "TP_local": 483,
+      "alerts_each": 537,
+      "recall_model": 0.23,
+      "recall_lag": 0.2314,
+      "recall_local": 0.2358,
+      "mcnemar_p_model_vs_lag": 0.9263,
+      "only_model_hit": 232,
+      "only_lag_hit": 235,
+      "model_ci95": [
+        0.8417,
+        0.9106
+      ],
+      "lag_ci95": [
+        0.8454,
+        0.9162
+      ],
+      "local_ci95": [
+        0.8641,
+        0.9311
+      ],
+      "model_minus_lag": -0.0055,
+      "model_minus_lag_ci95": [
+        -0.0261,
+        0.0149
+      ],
+      "prob_model_beats_lag": 0.256,
+      "model_minus_local": -0.0221,
+      "model_minus_local_ci95": [
+        -0.041,
+        -0.0037
+      ],
+      "prob_model_beats_local": 0.0055,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2048,
+      "prev_yes": 0.7628,
+      "P_model": 0.8603,
+      "P_lag": 0.8693,
+      "P_local": 0.8782,
+      "TP_model": 770,
+      "TP_lag": 778,
+      "TP_local": 786,
+      "alerts_each": 895,
+      "recall_model": 0.376,
+      "recall_lag": 0.3799,
+      "recall_local": 0.3838,
+      "mcnemar_p_model_vs_lag": 0.7624,
+      "only_model_hit": 264,
+      "only_lag_hit": 272,
+      "model_ci95": [
+        0.8246,
+        0.8927
+      ],
+      "lag_ci95": [
+        0.8346,
+        0.9006
+      ],
+      "local_ci95": [
+        0.8458,
+        0.9073
+      ],
+      "model_minus_lag": -0.0089,
+      "model_minus_lag_ci95": [
+        -0.0246,
+        0.0067
+      ],
+      "prob_model_beats_lag": 0.1115,
+      "model_minus_local": -0.0178,
+      "model_minus_local_ci95": [
+        -0.0335,
+        -0.0022
+      ],
+      "prob_model_beats_local": 0.0104,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2048,
+      "prev_yes": 0.7628,
+      "P_model": 0.8582,
+      "P_lag": 0.8464,
+      "P_local": 0.8603,
+      "TP_model": 1229,
+      "TP_lag": 1212,
+      "TP_local": 1232,
+      "alerts_each": 1432,
+      "recall_model": 0.6001,
+      "recall_lag": 0.5918,
+      "recall_local": 0.6016,
+      "mcnemar_p_model_vs_lag": 0.4289,
+      "only_model_hit": 213,
+      "only_lag_hit": 196,
+      "model_ci95": [
+        0.8268,
+        0.8876
+      ],
+      "lag_ci95": [
+        0.8135,
+        0.8778
+      ],
+      "local_ci95": [
+        0.8296,
+        0.889
+      ],
+      "model_minus_lag": 0.0119,
+      "model_minus_lag_ci95": [
+        0.0021,
+        0.0223
+      ],
+      "prob_model_beats_lag": 0.9895,
+      "model_minus_local": -0.0021,
+      "model_minus_local_ci95": [
+        -0.0098,
+        0.0056
+      ],
+      "prob_model_beats_local": 0.2781,
+      "protocol": "loso",
+      "test_year": "2023",
+      "train_scope": "2024+2025 (CE source)",
+      "train_years": "2024+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9702,
+      "P_lag": 0.9758,
+      "P_local": 0.9721,
+      "TP_model": 521,
+      "TP_lag": 524,
+      "TP_local": 522,
+      "alerts_each": 537,
+      "recall_model": 0.2169,
+      "recall_lag": 0.2182,
+      "recall_local": 0.2173,
+      "mcnemar_p_model_vs_lag": 0.9352,
+      "only_model_hit": 301,
+      "only_lag_hit": 304,
+      "model_ci95": [
+        0.9534,
+        0.9851
+      ],
+      "lag_ci95": [
+        0.959,
+        0.9888
+      ],
+      "local_ci95": [
+        0.9553,
+        0.987
+      ],
+      "model_minus_lag": -0.0056,
+      "model_minus_lag_ci95": [
+        -0.0168,
+        0.0037
+      ],
+      "prob_model_beats_lag": 0.0789,
+      "model_minus_local": -0.0018,
+      "model_minus_local_ci95": [
+        -0.013,
+        0.0093
+      ],
+      "prob_model_beats_local": 0.3082,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9698,
+      "P_lag": 0.9642,
+      "P_local": 0.9654,
+      "TP_model": 868,
+      "TP_lag": 863,
+      "TP_local": 864,
+      "alerts_each": 895,
+      "recall_model": 0.3614,
+      "recall_lag": 0.3593,
+      "recall_local": 0.3597,
+      "mcnemar_p_model_vs_lag": 0.8784,
+      "only_model_hit": 344,
+      "only_lag_hit": 339,
+      "model_ci95": [
+        0.9553,
+        0.9832
+      ],
+      "lag_ci95": [
+        0.9464,
+        0.9799
+      ],
+      "local_ci95": [
+        0.9497,
+        0.9788
+      ],
+      "model_minus_lag": 0.0056,
+      "model_minus_lag_ci95": [
+        -0.0045,
+        0.0156
+      ],
+      "prob_model_beats_lag": 0.8571,
+      "model_minus_local": 0.0045,
+      "model_minus_local_ci95": [
+        -0.0045,
+        0.0134
+      ],
+      "prob_model_beats_local": 0.8129,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 2402,
+      "prev_yes": 0.8946,
+      "P_model": 0.9546,
+      "P_lag": 0.9504,
+      "P_local": 0.9504,
+      "TP_model": 1367,
+      "TP_lag": 1361,
+      "TP_local": 1361,
+      "alerts_each": 1432,
+      "recall_model": 0.5691,
+      "recall_lag": 0.5666,
+      "recall_local": 0.5666,
+      "mcnemar_p_model_vs_lag": 0.8268,
+      "only_model_hit": 264,
+      "only_lag_hit": 258,
+      "model_ci95": [
+        0.9372,
+        0.9707
+      ],
+      "lag_ci95": [
+        0.9316,
+        0.9672
+      ],
+      "local_ci95": [
+        0.933,
+        0.9658
+      ],
+      "model_minus_lag": 0.0042,
+      "model_minus_lag_ci95": [
+        -0.0014,
+        0.0098
+      ],
+      "prob_model_beats_lag": 0.9083,
+      "model_minus_local": 0.0042,
+      "model_minus_local_ci95": [
+        -0.0035,
+        0.0119
+      ],
+      "prob_model_beats_local": 0.8384,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.905,
+      "P_lag": 0.9069,
+      "P_local": 0.8976,
+      "TP_model": 486,
+      "TP_lag": 487,
+      "TP_local": 482,
+      "alerts_each": 537,
+      "recall_model": 0.265,
+      "recall_lag": 0.2655,
+      "recall_local": 0.2628,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 187,
+      "only_lag_hit": 188,
+      "model_ci95": [
+        0.8752,
+        0.933
+      ],
+      "lag_ci95": [
+        0.8771,
+        0.9348
+      ],
+      "local_ci95": [
+        0.8659,
+        0.9274
+      ],
+      "model_minus_lag": -0.0018,
+      "model_minus_lag_ci95": [
+        -0.0223,
+        0.0186
+      ],
+      "prob_model_beats_lag": 0.4006,
+      "model_minus_local": 0.0075,
+      "model_minus_local_ci95": [
+        -0.013,
+        0.0298
+      ],
+      "prob_model_beats_local": 0.7221,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.8927,
+      "P_lag": 0.895,
+      "P_local": 0.8793,
+      "TP_model": 799,
+      "TP_lag": 801,
+      "TP_local": 787,
+      "alerts_each": 895,
+      "recall_model": 0.4357,
+      "recall_lag": 0.4368,
+      "recall_local": 0.4291,
+      "mcnemar_p_model_vs_lag": 0.9551,
+      "only_model_hit": 157,
+      "only_lag_hit": 159,
+      "model_ci95": [
+        0.8637,
+        0.9207
+      ],
+      "lag_ci95": [
+        0.867,
+        0.9218
+      ],
+      "local_ci95": [
+        0.8469,
+        0.9106
+      ],
+      "model_minus_lag": -0.0022,
+      "model_minus_lag_ci95": [
+        -0.0145,
+        0.0101
+      ],
+      "prob_model_beats_lag": 0.3292,
+      "model_minus_local": 0.0135,
+      "model_minus_local_ci95": [
+        0.0,
+        0.0279
+      ],
+      "prob_model_beats_local": 0.9655,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2685,
+      "yes_pos": 1834,
+      "prev_yes": 0.6831,
+      "P_model": 0.852,
+      "P_lag": 0.8464,
+      "P_local": 0.8506,
+      "TP_model": 1220,
+      "TP_lag": 1212,
+      "TP_local": 1218,
+      "alerts_each": 1432,
+      "recall_model": 0.6652,
+      "recall_lag": 0.6609,
+      "recall_local": 0.6641,
+      "mcnemar_p_model_vs_lag": 0.6689,
+      "only_model_hit": 138,
+      "only_lag_hit": 130,
+      "model_ci95": [
+        0.8212,
+        0.8813
+      ],
+      "lag_ci95": [
+        0.8156,
+        0.8764
+      ],
+      "local_ci95": [
+        0.8191,
+        0.8806
+      ],
+      "model_minus_lag": 0.0056,
+      "model_minus_lag_ci95": [
+        -0.0042,
+        0.0154
+      ],
+      "prob_model_beats_lag": 0.8448,
+      "model_minus_local": 0.0013,
+      "model_minus_local_ci95": [
+        -0.0105,
+        0.0126
+      ],
+      "prob_model_beats_local": 0.5659,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7903,
+      "P_lag": 0.8127,
+      "P_local": 0.779,
+      "TP_model": 422,
+      "TP_lag": 434,
+      "TP_local": 416,
+      "alerts_each": 534,
+      "recall_model": 0.2306,
+      "recall_lag": 0.2372,
+      "recall_local": 0.2273,
+      "mcnemar_p_model_vs_lag": 0.6221,
+      "only_model_hit": 243,
+      "only_lag_hit": 255,
+      "model_ci95": [
+        0.7397,
+        0.839
+      ],
+      "lag_ci95": [
+        0.7622,
+        0.8614
+      ],
+      "local_ci95": [
+        0.7266,
+        0.8315
+      ],
+      "model_minus_lag": -0.0225,
+      "model_minus_lag_ci95": [
+        -0.0449,
+        0.0
+      ],
+      "prob_model_beats_lag": 0.0181,
+      "model_minus_local": 0.0111,
+      "model_minus_local_ci95": [
+        -0.0075,
+        0.03
+      ],
+      "prob_model_beats_local": 0.8586,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7989,
+      "P_lag": 0.7933,
+      "P_local": 0.7933,
+      "TP_model": 711,
+      "TP_lag": 706,
+      "TP_local": 706,
+      "alerts_each": 890,
+      "recall_model": 0.3885,
+      "recall_lag": 0.3858,
+      "recall_local": 0.3858,
+      "mcnemar_p_model_vs_lag": 0.8532,
+      "only_model_hit": 236,
+      "only_lag_hit": 231,
+      "model_ci95": [
+        0.7528,
+        0.8438
+      ],
+      "lag_ci95": [
+        0.7449,
+        0.8393
+      ],
+      "local_ci95": [
+        0.7461,
+        0.8393
+      ],
+      "model_minus_lag": 0.0056,
+      "model_minus_lag_ci95": [
+        -0.0067,
+        0.018
+      ],
+      "prob_model_beats_lag": 0.7924,
+      "model_minus_local": 0.0056,
+      "model_minus_local_ci95": [
+        -0.0045,
+        0.0157
+      ],
+      "prob_model_beats_local": 0.8244,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2670,
+      "yes_pos": 1830,
+      "prev_yes": 0.6854,
+      "P_model": 0.7851,
+      "P_lag": 0.7788,
+      "P_local": 0.7774,
+      "TP_model": 1118,
+      "TP_lag": 1109,
+      "TP_local": 1107,
+      "alerts_each": 1424,
+      "recall_model": 0.6109,
+      "recall_lag": 0.606,
+      "recall_local": 0.6049,
+      "mcnemar_p_model_vs_lag": 0.6676,
+      "only_model_hit": 178,
+      "only_lag_hit": 169,
+      "model_ci95": [
+        0.7381,
+        0.8301
+      ],
+      "lag_ci95": [
+        0.7324,
+        0.8237
+      ],
+      "local_ci95": [
+        0.7303,
+        0.823
+      ],
+      "model_minus_lag": 0.0062,
+      "model_minus_lag_ci95": [
+        -0.0028,
+        0.0154
+      ],
+      "prob_model_beats_lag": 0.8951,
+      "model_minus_local": 0.0077,
+      "model_minus_local_ci95": [
+        0.0007,
+        0.0147
+      ],
+      "prob_model_beats_local": 0.9814,
+      "protocol": "loso",
+      "test_year": "2024",
+      "train_scope": "2023+2025 (CE source)",
+      "train_years": "2023+2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9148,
+      "P_lag": 0.9111,
+      "P_local": 0.9148,
+      "TP_model": 494,
+      "TP_lag": 492,
+      "TP_local": 494,
+      "alerts_each": 540,
+      "recall_model": 0.2203,
+      "recall_lag": 0.2194,
+      "recall_local": 0.2203,
+      "mcnemar_p_model_vs_lag": 0.9662,
+      "only_model_hit": 280,
+      "only_lag_hit": 278,
+      "model_ci95": [
+        0.8796,
+        0.9463
+      ],
+      "lag_ci95": [
+        0.8741,
+        0.9444
+      ],
+      "local_ci95": [
+        0.8778,
+        0.9481
+      ],
+      "model_minus_lag": 0.0036,
+      "model_minus_lag_ci95": [
+        -0.0093,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.6523,
+      "model_minus_local": -0.0,
+      "model_minus_local_ci95": [
+        -0.0111,
+        0.013
+      ],
+      "prob_model_beats_local": 0.4254,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.9089,
+      "P_lag": 0.91,
+      "P_local": 0.9022,
+      "TP_model": 818,
+      "TP_lag": 819,
+      "TP_local": 812,
+      "alerts_each": 900,
+      "recall_model": 0.3649,
+      "recall_lag": 0.3653,
+      "recall_local": 0.3622,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 268,
+      "only_lag_hit": 269,
+      "model_ci95": [
+        0.8744,
+        0.94
+      ],
+      "lag_ci95": [
+        0.8756,
+        0.9411
+      ],
+      "local_ci95": [
+        0.8656,
+        0.9345
+      ],
+      "model_minus_lag": -0.0011,
+      "model_minus_lag_ci95": [
+        -0.0122,
+        0.01
+      ],
+      "prob_model_beats_lag": 0.3801,
+      "model_minus_local": 0.0066,
+      "model_minus_local_ci95": [
+        -0.0056,
+        0.02
+      ],
+      "prob_model_beats_local": 0.8267,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 2242,
+      "prev_yes": 0.8304,
+      "P_model": 0.8792,
+      "P_lag": 0.8764,
+      "P_local": 0.8819,
+      "TP_model": 1266,
+      "TP_lag": 1262,
+      "TP_local": 1270,
+      "alerts_each": 1440,
+      "recall_model": 0.5647,
+      "recall_lag": 0.5629,
+      "recall_local": 0.5665,
+      "mcnemar_p_model_vs_lag": 0.8906,
+      "only_model_hit": 240,
+      "only_lag_hit": 236,
+      "model_ci95": [
+        0.8431,
+        0.9125
+      ],
+      "lag_ci95": [
+        0.8396,
+        0.9097
+      ],
+      "local_ci95": [
+        0.8458,
+        0.9153
+      ],
+      "model_minus_lag": 0.0027,
+      "model_minus_lag_ci95": [
+        -0.0049,
+        0.0104
+      ],
+      "prob_model_beats_lag": 0.7381,
+      "model_minus_local": -0.0028,
+      "model_minus_local_ci95": [
+        -0.0097,
+        0.0042
+      ],
+      "prob_model_beats_local": 0.192,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "MA",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8926,
+      "P_lag": 0.8907,
+      "P_local": 0.8981,
+      "TP_model": 482,
+      "TP_lag": 481,
+      "TP_local": 485,
+      "alerts_each": 540,
+      "recall_model": 0.2513,
+      "recall_lag": 0.2508,
+      "recall_local": 0.2529,
+      "mcnemar_p_model_vs_lag": 1.0,
+      "only_model_hit": 209,
+      "only_lag_hit": 208,
+      "model_ci95": [
+        0.8574,
+        0.9259
+      ],
+      "lag_ci95": [
+        0.8537,
+        0.9241
+      ],
+      "local_ci95": [
+        0.8648,
+        0.9296
+      ],
+      "model_minus_lag": 0.0018,
+      "model_minus_lag_ci95": [
+        -0.0111,
+        0.0167
+      ],
+      "prob_model_beats_lag": 0.5476,
+      "model_minus_local": -0.0057,
+      "model_minus_local_ci95": [
+        -0.0241,
+        0.013
+      ],
+      "prob_model_beats_local": 0.2481,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8756,
+      "P_lag": 0.87,
+      "P_local": 0.8811,
+      "TP_model": 788,
+      "TP_lag": 783,
+      "TP_local": 793,
+      "alerts_each": 900,
+      "recall_model": 0.4108,
+      "recall_lag": 0.4082,
+      "recall_local": 0.4135,
+      "mcnemar_p_model_vs_lag": 0.838,
+      "only_model_hit": 194,
+      "only_lag_hit": 189,
+      "model_ci95": [
+        0.84,
+        0.9089
+      ],
+      "lag_ci95": [
+        0.8333,
+        0.9044
+      ],
+      "local_ci95": [
+        0.8467,
+        0.9133
+      ],
+      "model_minus_lag": 0.0055,
+      "model_minus_lag_ci95": [
+        -0.0078,
+        0.0189
+      ],
+      "prob_model_beats_lag": 0.7726,
+      "model_minus_local": -0.0056,
+      "model_minus_local_ci95": [
+        -0.0178,
+        0.0067
+      ],
+      "prob_model_beats_local": 0.1587,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1918,
+      "prev_yes": 0.7104,
+      "P_model": 0.8368,
+      "P_lag": 0.8326,
+      "P_local": 0.8472,
+      "TP_model": 1205,
+      "TP_lag": 1199,
+      "TP_local": 1220,
+      "alerts_each": 1440,
+      "recall_model": 0.6283,
+      "recall_lag": 0.6251,
+      "recall_local": 0.6361,
+      "mcnemar_p_model_vs_lag": 0.7792,
+      "only_model_hit": 162,
+      "only_lag_hit": 156,
+      "model_ci95": [
+        0.7993,
+        0.8729
+      ],
+      "lag_ci95": [
+        0.7931,
+        0.8694
+      ],
+      "local_ci95": [
+        0.8097,
+        0.8819
+      ],
+      "model_minus_lag": 0.0042,
+      "model_minus_lag_ci95": [
+        -0.0056,
+        0.0139
+      ],
+      "prob_model_beats_lag": 0.7707,
+      "model_minus_local": -0.0104,
+      "model_minus_local_ci95": [
+        -0.0188,
+        -0.0021
+      ],
+      "prob_model_beats_local": 0.0071,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "PI",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 3,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8148,
+      "P_lag": 0.8185,
+      "P_local": 0.8148,
+      "TP_model": 440,
+      "TP_lag": 442,
+      "TP_local": 440,
+      "alerts_each": 540,
+      "recall_model": 0.2269,
+      "recall_lag": 0.228,
+      "recall_local": 0.2269,
+      "mcnemar_p_model_vs_lag": 0.9616,
+      "only_model_hit": 215,
+      "only_lag_hit": 217,
+      "model_ci95": [
+        0.7685,
+        0.8593
+      ],
+      "lag_ci95": [
+        0.7704,
+        0.8648
+      ],
+      "local_ci95": [
+        0.7667,
+        0.8593
+      ],
+      "model_minus_lag": -0.0039,
+      "model_minus_lag_ci95": [
+        -0.0222,
+        0.013
+      ],
+      "prob_model_beats_lag": 0.2987,
+      "model_minus_local": -0.0001,
+      "model_minus_local_ci95": [
+        -0.0167,
+        0.0167
+      ],
+      "prob_model_beats_local": 0.446,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 5,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.8011,
+      "P_lag": 0.8056,
+      "P_local": 0.8056,
+      "TP_model": 721,
+      "TP_lag": 725,
+      "TP_local": 725,
+      "alerts_each": 900,
+      "recall_model": 0.3718,
+      "recall_lag": 0.3739,
+      "recall_local": 0.3739,
+      "mcnemar_p_model_vs_lag": 0.8915,
+      "only_model_hit": 240,
+      "only_lag_hit": 244,
+      "model_ci95": [
+        0.7544,
+        0.8456
+      ],
+      "lag_ci95": [
+        0.7578,
+        0.8511
+      ],
+      "local_ci95": [
+        0.7578,
+        0.85
+      ],
+      "model_minus_lag": -0.0045,
+      "model_minus_lag_ci95": [
+        -0.0167,
+        0.0078
+      ],
+      "prob_model_beats_lag": 0.2128,
+      "model_minus_local": -0.0044,
+      "model_minus_local_ci95": [
+        -0.0156,
+        0.0078
+      ],
+      "prob_model_beats_local": 0.1934,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    },
+    {
+      "m": 8,
+      "n": 2700,
+      "yes_pos": 1939,
+      "prev_yes": 0.7181,
+      "P_model": 0.7812,
+      "P_lag": 0.7882,
+      "P_local": 0.7882,
+      "TP_model": 1125,
+      "TP_lag": 1135,
+      "TP_local": 1135,
+      "alerts_each": 1440,
+      "recall_model": 0.5802,
+      "recall_lag": 0.5854,
+      "recall_local": 0.5854,
+      "mcnemar_p_model_vs_lag": 0.6535,
+      "only_model_hit": 196,
+      "only_lag_hit": 206,
+      "model_ci95": [
+        0.7333,
+        0.8278
+      ],
+      "lag_ci95": [
+        0.7389,
+        0.8354
+      ],
+      "local_ci95": [
+        0.7396,
+        0.8354
+      ],
+      "model_minus_lag": -0.007,
+      "model_minus_lag_ci95": [
+        -0.0167,
+        0.0028
+      ],
+      "prob_model_beats_lag": 0.0668,
+      "model_minus_local": -0.0069,
+      "model_minus_local_ci95": [
+        -0.0132,
+        -0.0007
+      ],
+      "prob_model_beats_local": 0.0148,
+      "protocol": "loso",
+      "test_year": "2025",
+      "train_scope": "2023+2024_held2025 (CE source)",
+      "train_years": "2023+2024_held2025",
+      "feature_set": "lags_cerrado_no_drought",
+      "target": "TO",
+      "repro_diff_vs_pub": ""
+    }
+  ],
+  "drought_coverage": {
+    "2023_CE": 0.5457194899817851,
+    "2023_MA": 0.8619307832422587,
+    "2023_PI": 0.7096539162112933,
+    "2023_TO": 0.7129326047358834,
+    "2024_CE": 0.5493624772313297,
+    "2024_MA": 0.853551912568306,
+    "2024_PI": 0.6797814207650273,
+    "2024_TO": 0.6263736263736264,
+    "2025_CE": 0.5818840579710145,
+    "2025_MA": 0.7876811594202898,
+    "2025_PI": 0.6847826086956522,
+    "2025_TO": 0.6681159420289855
+  }
+}
