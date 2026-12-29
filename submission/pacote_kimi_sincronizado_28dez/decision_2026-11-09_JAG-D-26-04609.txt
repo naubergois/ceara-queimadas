@@ -1,0 +1,173 @@
+CC: veraldo@gmail.com
+
+Manuscript Number: JAG-D-26-04609  
+
+Near-Real-Time Wildfire Alerting by Fusing NASA FIRMS, Open-Meteo Drought Indicators, and MapBiomas Land Cover in Semi-Arid Northeast Brazil
+
+Dear  Gois,
+
+Thank you for submitting your manuscript to International Journal of Applied Earth Observation and Geoinformation.
+
+I regret to inform you that the reviewers recommend against publishing your manuscript, and I must therefore reject it.
+To view your reviewer feedback, please log in as an author at https://www.editorialmanager.com/jag/ and navigate to your manuscript in the "Submissions with a Decision" folder under the Author Main Menu. 
+
+For alternative journals that may be more suitable for your manuscript, please refer to our Journal Finder (http://track.editorialmanager.com/CL0/http:%2F%2Fjournalfinder.elsevier.com%3Fdgcid=eman:jf-editor-insuff-imp_email/1/010f01a1c17ac553-7a300564-42c2-4af2-97da-e3868f4b2b1a-000000/z_-1a-BIvmU3dSJ3SoIgyZoETm2VoVePaErj8kosBV8=258)
+.
+
+We appreciate
+you submitting your manuscript to International Journal of Applied Earth Observation and Geoinformation and thank you for giving us the opportunity to consider your work. 
+
+Kind regards,  
+Veraldo Liesenberg  
+Editor-in-Chief  
+
+International Journal of Applied Earth Observation and Geoinformation 
+
+Editor and Reviewer comments:  
+
+Co-EIC
+The manuscript has been thoroughly reviewed by three independent reviewers. Unfortunately, two of the reviewers recommended rejection. While the overall recommendation is to decline the manuscript, we would like to emphasize the constructive nature of the feedback provided. The reviewers have identified areas that require clarification and improvement, which we believe could significantly enhance the quality of the work.
+We value your contributions to the field and hope you will consider JAG for future submissions that are more closely aligned with the
+journal&rsquo;s scope.
+
+Associate Editor: From the consolidated review report, the submission has significant limitations, with Reviewers #2 and #3 recommending reject. The comprehensive comments by the reviewers are appended below.
+
+Reviewer #1: This paper presents an open-source geoinformation workflow that fuses NASA FIRMS activefire detections, Open-Meteo municipal climate indicators, and MapBiomas land-cover classes. Some issues need to be addressed as follows.
+1. Introduction: More intrinsic descriptions and reasons should be given in this manuscript, in terms of the motivations.
+2. The architecture of the proposed framework in Fig. 1 should be revised with more details.
+3. For wildfire detection, authors should refer: 'Immediate remote sensing: Dynamic context-adaptive fusion for Himawari-8/9 10-minute wildfire detection', '10-minute forest early wildfire detection: Fusing multi-type and
+multi-source information via recursive transformer', 'Beyond being wise after the event: Combining spatial, temporal and spectral information for Himawari-8 early-stage wildfire detection'.
+4. The English expression of this manuscript need to be improved.
+
+Reviewer #2: Reviewer's Report on Manuscript:
+Near-Real-Time Wildfire Alerting by Fusing NASA FIRMS, Open-Meteo Drought Indicators, and MapBiomas Land Cover in Semi-Arid Northeast Brazil
+
+The authors proposed a framework by fusing NASA FIRMS active fire detections, Open-Meteo municipal climate indicators, and MapBiomas land-cover classes for wildfire alerting which produces three classes. They showed that their model achieved 84.2% precision and 91.8% recall over the 2025 dry season. They also evaluated state-specific calibration, explored GOES-16 data, and tested a physics-informed neural network on synthetic fire dynamics. While the topic is interesting, the
+presentation, structure, literature review, and figure quality are poor and results are poorly demonstrated. In addition, the validation is limited to the 2025 dry season, and the generalizability across years and regions remains unclear. Also, the high recall and low precision in Maranh&atilde;o and Piau&iacute; (58-60%) potentially generates excessive false alarms. Moreover, synthetic-data performance of NeKo-PIGNN does not show reliable prediction under real-world wildfire conditions. Having these limitations/concerns, I am afraid that I cannot recommend it for publication in JAG in its current form. Please see below my other comments.
+
+Introduction section is short. Please add a few paragraphs to discuss the recent studies that use multi-source data for wildfire pattern analysis and its interconnection with climate, human activity, and land cover in various regions across the world, including the following studies:
+Analyzing wildfire patterns and climate
+interactions in Campania, Italy: A multi-sensor remote sensing study (Ecological Informatics, 2025)
+Predicting fire susceptibility: Integrating environmental factors with knowledge graph and neural network (Int J Appl Earth Obs Geoinf, 2025)
+
+Figure 1 is not in standard format of scholarly journal like JAG. It is for a presentation. The flowchart should detail the workflow of your study including input/outputs, processes, etc. You may use parallelograms for inputs/outputs, boxes for operation, diamonds for conditions, etc. and avoid using graphics. Please use large font size and make it professional and readable. Figure 3 is also poor in quality. Figures 1 and 3 should be reproduced: you may use only one professional flowchart.
+
+The manuscript does not show the study region map and the first figure after flowchart is a grid map that is not recommended here. I suggest using the following structure for better readability and flow:
+1.Introduction,
+2. Materials and Methods, 2.1 Study region, 2.2. Datasets, 2.3 Methods, 3. Results, 4. Discussion, 5. Conclusions.
+
+Sections 3.5-3.9 are very short; each has one or two sentences. Please merge them or use a better way of writing, such as table, algorithm, etc.
+
+Table 3 and Figure 5. There are no maps to demonstrate the hotspots with background terrain maps. Figure 6a shows hot spots but the readers cannot see where they are. The overall quality of this figure is also very poor with tiny font size.
+
+Line 243. You merely mentioned the data split for machine learning models used. The models do not have any introduction, no information of how you trained, validated, and tested and whether you tuned parameters.
+
+Figure 6c. Why the time series from 2026-03-10 to 2026-05-09 are stationary?
+
+The roles of elevation, slope, and aspect in wildfire forecasting are not analyzed nor discussed. What kind of terrain areas susceptible to
+wildfire have?
+
+In the discussion section, please elaborate on uncertainties involved in the input data (spatial resolution, temporal resolution mismatch, data gaps, cloud cover, etc.), model parameters (tuning parameters, sensitivity analysis), etc.
+
+Other comments.
+There are overlapping texts in Table 1.
+
+Figure 4 also has issue. Tiny font size. Texts are overlapping and poor overall quality.
+
+Please check all the references one by one to ensure they have complete information and add doi/url for each of them.
+
+Thank you and regards,
+
+Reviewer #3: General and Major Comments:
+This manuscript presents an open-source wildfire monitoring and alerting workflow for the semi-arid Northeast region of Brazil (specifically the State of Cear&aacute;). The system integrates active fire detections from NASA FIRMS, meteorological indicators from Open-Meteo, and land-cover data from MapBiomas to
+generate three-class municipality-level alerts, while also testing an offline physics-informed graph neural network coupled with a Neural Koopman operator (NeKo-PIGNN) and an unsupervised GOES-16 benchmark.
+
+In its current state, the manuscript lacks a coherent structure and reads more like a technical report than a scientific research paper. Previous studies in the field are only superficially mentioned, making it unclear what specific scientific gap this study fills or how the proposed workflow improves upon existing operational methods. Furthermore, the datasets and remote sensing products are not well explained, with many details either omitted entirely or introduced only in the Results section. Many of the satellite active fire products utilized (such as NASA FIRMS and the GOES-16 ABI Fire Detection and Characterization product) include distinct confidence levels or fire mask classes, yet the authors do not specify how these classes were filtered or
+handled.
+
+Similarly, the methodology is under-explained. The reasoning behind the chosen algorithms, how they operate, and how their inputs and outputs are structured are not clearly articulated (for example, the NeKo-PIGNN module and the arbitrary weights in the heuristic risk classifier). Finally, the visual presentation is unclear: several figures are not readable due to small font sizes and low resolution (e.g., Figure 6), while others are poorly constructed and overinformative (e.g., Figure 4). Given these fundamental issues in structure, methodological transparency, and presentation, I cannot recommend this manuscript for publication.
+
+Specific Comments:
+* Graphical Abstract: The graphical abstract is blurry and low-resolution. It needs to be regenerated at a higher resolution.
+
+* Citation Formatting: Throughout the entire manuscript, in-text citations are formatted incorrectly (likely due to using \citet instead of \citep in LaTeX),
+resulting in author names appearing outside parentheses as part of the sentence when they should be enclosed in parentheses.
+
+* Introduction (General): The introduction lacks quantitative context regarding the fire regime in the study area. Please provide statistics on the frequency, burned area, or number of fires in Cear&aacute; and explain more clearly why wildfire monitoring in this specific region is critical.
+
+* Lines 39-42: The justification for why this new tool is needed is unclear. The text does not explain the role of the local climate drivers or the specific operational benefits gained from fusing these datasets compared to existing platforms.
+
+* Lines 45-49: Software frameworks and agent paradigms such as "LangGraph" and "ReAct" are introduced casually without explanation. Many remote sensing readers will not be familiar with these terms.
+
+* Line 62 (Section 1.1): Placing the main contributions of the
+paper inside a separate subsection (Section 1.1) feels out of place. The contributions and paper organization should flow naturally at the end of the main Introduction section.
+
+* Lines 64-70 (Contributions 1 and 2): Contributions 1 and 2 describe essentially the same workflow and alerting mechanism. They should be merged into a single, concise point.
+
+* Line 71 (Contribution 3): The term "NeKo-PIGNN" is introduced as a core contribution without being defined or explained beforehand, leaving the reader confused about what it actually is.
+
+* Section 2 (Related Work): It is unclear why "Related Work" is separated into a standalone section rather than being integrated into the Introduction to build the motivation for the study.
+
+* Section 2.1 and Table 1: The comparison to previous studies is shallow and uninformative. Rather than just listing systems, explain the specific limitations in their methodologies and how
+your work addresses those gaps. Additionally, the text in Table 1 overlaps across columns, which impedes reading.
+
+* Lines 94-95: There is a formatting error in the citation: "Wooster et al. Wooster et al. (2021)".
+
+* Line 95: The statement that GOES-16 provides a "1-10 min geostationary refresh" is inaccurate for this study region. GOES-16 scans South America (Full Disk) every 10 minutes. Please state the exact temporal resolution relevant to Brazil.
+
+* Line 98: The abbreviation "ML" is used without being defined at first mention.
+
+* Sections 2.2 and 2.3: Neither the satellite products nor the predictive models are adequately explained. A general reader cannot understand how these products work, what physical variables they measure, or what each component contributes to the proposed system.
+
+* Section 3 (Geoinformation Workflow and System Architecture): The content of Section 3 describes the
+data pipeline, risk equations, and system design, which belongs in a consolidated Methodology section rather than being split from Section 4.
+
+* Section 3.1 (Lines 122-124): NASA FIRMS active fire data (both MODIS and VIIRS) categorizes detections by confidence levels (e.g., low, nominal, high). Which confidence categories were retained in this workflow, and how were low-confidence detections handled?
+
+* Section 3.1 (Lines 131-134): Which fire mask categories or classes from the GOES-16 ABI-L2-FDCF product were used? The FDC product is known to suffer from high omission and commission errors, especially in lower confidence classes, so the filtering criteria must be stated explicitly.
+
+* Figure 2: The purpose and methodology behind this figure are unclear. Why was this specific analysis performed, what is ABI Band 13 (wavelength and physical meaning), and which unsupervised model was used to generate the anomaly grid? Furthermore, why are the
+axes labeled as "Latitude index" and "Longitude index"?
+
+* Section 3.2: The operation modes ("Standalone" vs. "Full mode") are written like software documentation. The components and their relevance to the scientific workflow are not explained for a general reader.
+
+* Section 3.4: The explanation of the LangGraph pipeline takes for granted that the reader is familiar with specific Python libraries, data validation schemas (Pydantic), and software engineering syntax (e.g., PipelineState, validate_data). Moreover, line 167 states that the validation node "automatically rejects invalid records," but provides no explanation of the criteria used to define an invalid record.
+
+* Section 3.8 (Equations 2 and 3): What is the scientific or empirical basis for the weights, caps, and thresholds used in the municipal risk and climate risk indices? The equations appear completely arbitrary and require
+justification.
+
+* Line 192: The abbreviation "GNN" is used without being defined in full at its first mention (which actually occurs earlier in Line 88).
+
+* Section 4: The NeKo-PIGNN methodology is under-explained. The exact model architecture, the dimensions and nature of the inputs and outputs, how the physical constraints are formulated, and how this module contributes to the overall system are not clear in the main text.
+
+* Section 4.1: This section fails to mention the sample size (amount of data), temporal span, and exact geographic locations used to train and validate the model.
+
+* Figure 4: The architecture diagram is overly convoluted, and the font sizes inside the blocks are far too small to read. It is very difficult to follow the data flow or understand how the network operates from this graphic.
+
+* Section 6 vs. Section 6.1: The structure of Section 6 is illogical. The section opens by summarizing
+results and referencing internal file paths (docs/experimentos/), and only then introduces the experimental design in Section 6.1 and the reference datasets in Section 6.2.
+Dataset descriptions and experimental design belong in the Methodology section, not the Results section.
+
+* Line 239 (Track B): The text mentions benchmarking on "synthetic then real data (simulated Cear&aacute; dynamics)," but there is no explanation in the main text of how this synthetic fire data was generated.
+
+* Lines 246-251 (Track C): Several algorithms are listed (digital twin assimilation, isolation forest, spatial residual, combined persistence, consensus ensemble), along with raw repository script names (src/unsupervised_fire_goes.py), without any explanation of how these methods work, what data was used to train or calibrate them, how they were tested, or what the detailed results were.
+
+* Figure 5a: The legend includes two entries ("INPE
+2024" and "INPE 2025"), while only a single line is visible on the plot.
+
+* Figure 5b and Figure 6: In Figure 5b ("Diurnal fire activity"), it is unclear whether the plot represents a single-day example, a daily mean, or an aggregation over a specific period. In Figure 6, the panels are small, the text is unreadable, and some of the titles and legends are written in Portuguese rather than English.
+ 
+
+FAQ: How can I reset a forgotten password?
+&#9;https://service.elsevier.com/app/answers/detail/a_id/28452/supporthub/publishing/kw/editorial+manager/
+
+For further assistance, please visit our customer service site: https://service.elsevier.com/app/home/supporthub/publishing/. Here you can search for solutions on a range of topics, find answers to frequently asked questions, and learn more about Editorial Manager via interactive tutorials. You can also talk 24/7 to our customer support team by phone and 24/7
+by live chat and email.
+
+At Elsevier, we want to help all our authors to stay safe when publishing. Please be aware of fraudulent messages requesting money in return for the publication of your paper. If you are publishing open access with Elsevier, bear in mind that we will never request payment before the paper has been accepted. We have prepared some guidelines (https://www.elsevier.com/connect/authors-update/seven-top-tips-on-stopping-apc-scams ) that you may find helpful, including a short video on Identifying fake acceptance letters (https://www.youtube.com/watch?v=o5l8thD9XtE ). Please remember that you can contact Elsevier s Researcher Support team (https://service.elsevier.com/app/home/supporthub/publishing/) at any time if you have questions about your manuscript, and you can log into Editorial Manager to check the status of your manuscript (https://service.elsevier.com/app/answers/detail/a_id/29155/c/10530/supporthub/publishing/kw/status/).
+
+#AU_JAG#
+
+To ensure this email reaches the intended recipient, please do not delete the above code
+
+In compliance with data protection regulations, you may request that we remove your personal registration details at any time.  (Remove my information/details) (https://track.editorialmanager.com/CL0/https:%2F%2Fwww.editorialmanager.com%2Fjag%2Flogin.asp%3Fa=r/1/010f01a1c17ac553-7a300564-42c2-4af2-97da-e3868f4b2b1a-000000/rkCgfVSC-eA4Ettx0bhMUQYxNM4zumnnfKO3qWGTcnM=258). Please contact the publication office if you have any questions.

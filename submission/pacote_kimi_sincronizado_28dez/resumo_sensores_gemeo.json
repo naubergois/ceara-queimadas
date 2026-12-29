@@ -1,0 +1,327 @@
+{
+  "n_municipalities": 624,
+  "composition_target": {
+    "polar_all_focos_jul_dec": 1604381,
+    "shared_platforms_SNP_incl_D_and_MODIS_count": 871395,
+    "share_polar_from_shared_SNP_and_MODIS_platforms": 0.543134704287822,
+    "no_firms_platform_NOAA20_MetOp_count": 732986,
+    "share_polar_from_no_firms_platform_NOAA20_METOP": 0.4568652957121781,
+    "share_MetOp_AVHRR_only": 0.035454795338513735
+  },
+  "physical_overlap": [
+    {
+      "comparison": "FIRMS VIIRS (S-NPP) nom/high vs INPE NPP-375",
+      "n_firms": 622821,
+      "matched_spatial_within_radius_frac": 0.7797168046677938,
+      "matched_same_overpass_dt_le_15min_frac_of_all_firms": 0.662244850446597,
+      "matched_same_overpass_dt_le_5min_frac_of_all_firms": 0.662244850446597,
+      "dt_min_median_among_pairs_le_15min": 1.0,
+      "dt_min_p90_among_pairs_le_15min": 2.0
+    },
+    {
+      "comparison": "FIRMS MODIS nom/high vs INPE MODIS (Terra/Aqua)",
+      "n_firms": 197356,
+      "matched_spatial_within_radius_frac": 0.9341342548491052,
+      "matched_same_overpass_dt_le_15min_frac_of_all_firms": 0.9143932791503678,
+      "matched_same_overpass_dt_le_5min_frac_of_all_firms": 0.9143932791503678,
+      "dt_min_median_among_pairs_le_15min": 1.0,
+      "dt_min_p90_among_pairs_le_15min": 1.0
+    }
+  ],
+  "n_onset_events_jul_dec_1_29dec": 15796,
+  "lead_by_source": [
+    {
+      "source": "FIRMS VIIRS S-NPP (preditor)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 7843,
+      "det_share_same_day": 0.49651810584958217,
+      "hour_first_median_local": 13.283333333333333,
+      "hour_first_iqr_local": [
+        12.716666666666667,
+        13.283333333333333,
+        13.666666666666666
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        -0.016666666666666666,
+        0.0,
+        0.016666666666666666
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.07012622720897616,
+      "lead_no_overlap_available_frac_of_events": 0.3153963028614839,
+      "lead_no_overlap_h_p25_median_p75": [
+        -0.8,
+        0.3,
+        0.4
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        0.03333333333333333,
+        0.3333333333333333
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.5281011641910879
+    },
+    {
+      "source": "FIRMS MODIS (preditor)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 3761,
+      "det_share_same_day": 0.23809825272220816,
+      "hour_first_median_local": 14.216666666666667,
+      "hour_first_iqr_local": [
+        13.616666666666667,
+        14.216666666666667,
+        14.9
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        -1.1,
+        -0.10888888888888888,
+        0.0
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.019675618186652487,
+      "lead_no_overlap_available_frac_of_events": 0.15459610027855153,
+      "lead_no_overlap_h_p25_median_p75": [
+        -1.6958333333333333,
+        -0.8166666666666667,
+        -0.2
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        -0.8666666666666667,
+        -0.7666666666666667
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.19123669123669124
+    },
+    {
+      "source": "INPE NPP-375 (sobreposto)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 7828,
+      "det_share_same_day": 0.4955684983540137,
+      "hour_first_median_local": 13.433333333333334,
+      "hour_first_iqr_local": [
+        13.05,
+        13.433333333333334,
+        13.716666666666667
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.0,
+      "lead_no_overlap_available_frac_of_events": 0.2790579893643961,
+      "lead_no_overlap_h_p25_median_p75": [
+        -0.8833333333333333,
+        0.35,
+        0.4
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        0.35,
+        0.35
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.6299909255898367
+    },
+    {
+      "source": "INPE MODIS (sobreposto)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 3920,
+      "det_share_same_day": 0.24816409217523425,
+      "hour_first_median_local": 14.183333333333334,
+      "hour_first_iqr_local": [
+        13.616666666666667,
+        14.183333333333334,
+        14.9
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        -1.0666666666666667,
+        -0.06666666666666667,
+        0.0
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.0,
+      "lead_no_overlap_available_frac_of_events": 0.15801468726259812,
+      "lead_no_overlap_h_p25_median_p75": [
+        -1.6833333333333333,
+        -0.8166666666666667,
+        -0.19805555555555557
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        -0.8666666666666667,
+        -0.7833333333333333
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.19150641025641027
+    },
+    {
+      "source": "INPE NOAA-20 (nao sobreposto no FIRMS)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 9441,
+      "det_share_same_day": 0.5976829577108128,
+      "hour_first_median_local": 13.216666666666667,
+      "hour_first_iqr_local": [
+        12.733333333333333,
+        13.216666666666667,
+        13.616666666666667
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        -0.38333333333333336,
+        0.0,
+        0.0
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.0,
+      "lead_no_overlap_available_frac_of_events": 0.314066852367688,
+      "lead_no_overlap_h_p25_median_p75": [
+        -0.4166666666666667,
+        -0.36666666666666664,
+        0.8166666666666667
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        -0.36666666666666664,
+        -0.36666666666666664
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.3354162467244507
+    },
+    {
+      "source": "INPE MetOp AVHRR (nao sobreposto)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 803,
+      "det_share_same_day": 0.05083565459610028,
+      "hour_first_median_local": 21.283333333333335,
+      "hour_first_iqr_local": [
+        21.083333333333332,
+        21.283333333333335,
+        21.516666666666666
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        -8.007361111111111,
+        0.0,
+        0.0
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.0,
+      "lead_no_overlap_available_frac_of_events": 0.031463661686502914,
+      "lead_no_overlap_h_p25_median_p75": [
+        -8.828055555555556,
+        -7.7325,
+        0.0
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        -7.866666666666666,
+        -7.55
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.2454728370221328
+    },
+    {
+      "source": "INPE GOES-16 ABI (geoestacionario independente)",
+      "events_total": 15796,
+      "events_detected_by_source_same_day": 1169,
+      "det_share_same_day": 0.07400607748797164,
+      "hour_first_median_local": 16.166666666666668,
+      "hour_first_iqr_local": [
+        14.916666666666666,
+        16.166666666666668,
+        17.416666666666668
+      ],
+      "lead_with_overlap_h_iqr_median_p25_p75": [
+        -4.645,
+        -2.5444444444444443,
+        1.1525
+      ],
+      "frac_earlier_than_ref_by_1min_with_overlap": 0.31308810949529514,
+      "lead_no_overlap_available_frac_of_events": 0.07400607748797164,
+      "lead_no_overlap_h_p25_median_p75": [
+        -4.645,
+        -2.5444444444444443,
+        1.1525
+      ],
+      "lead_no_overlap_median_ci95_mun_boot": [
+        -2.7241666666666666,
+        -2.2480555555555557
+      ],
+      "frac_earlier_than_other_sats_by_1min_given_both_detect": 0.31308810949529514
+    }
+  ],
+  "nextday_lead_from_alert": [
+    {
+      "reference": "INPE polar completo (com sobreposicao)",
+      "positive_mun_days_t1": 132517,
+      "n_pos_with_time": 132423,
+      "lead_from_end_of_day_t_h_p25_median_p75": [
+        1.3169444444444445,
+        12.800277777777778,
+        13.43361111111111
+      ],
+      "share_first_detection_before_12_local": 0.3808779441637782,
+      "share_first_detection_before_15_local": 0.970760366401607
+    },
+    {
+      "reference": "Sem plataformas FIRMS (NOAA-20+MetOp)",
+      "positive_mun_days_t1": 100922,
+      "n_pos_with_time": 100841,
+      "lead_from_end_of_day_t_h_p25_median_p75": [
+        1.533611111111111,
+        12.966944444444444,
+        13.533611111111112
+      ],
+      "share_first_detection_before_12_local": 0.3385924375997858,
+      "share_first_detection_before_15_local": 0.9688817048621097
+    }
+  ],
+  "intraday_goes": [
+    {
+      "state": "ALL",
+      "goes_alerts_before_12_local": 13898,
+      "false_alarm_rate_vs_polar_same_day": 0.047488847316160654,
+      "false_alarm_rate_vs_polar_after_12": 0.06907468700532449,
+      "share_alerts_with_polar_confirmation_after_12": 0.9309253129946755,
+      "lead_goes_to_first_polar_after12_h_p25_median_p75_given_polar_pm": [
+        1.7875,
+        2.466666666666667,
+        3.5031944444444445
+      ],
+      "lead_goes_to_first_polar_after12_mean_h_given_polar_pm": 3.74730277734838,
+      "median_goes_first_hour_local": 10.6
+    },
+    {
+      "state": "CE",
+      "goes_alerts_before_12_local": 939,
+      "false_alarm_rate_vs_polar_same_day": 0.10330138445154424,
+      "false_alarm_rate_vs_polar_after_12": 0.11501597444089462,
+      "share_alerts_with_polar_confirmation_after_12": 0.8849840255591054,
+      "lead_goes_to_first_polar_after12_h_p25_median_p75_given_polar_pm": [
+        1.4133333333333333,
+        1.926111111111111,
+        2.4873611111111114
+      ],
+      "lead_goes_to_first_polar_after12_mean_h_given_polar_pm": 2.144518986495521,
+      "median_goes_first_hour_local": 10.916666666666666
+    },
+    {
+      "state": "PI",
+      "goes_alerts_before_12_local": 5970,
+      "false_alarm_rate_vs_polar_same_day": 0.06884422110552768,
+      "false_alarm_rate_vs_polar_after_12": 0.09463986599664986,
+      "share_alerts_with_polar_confirmation_after_12": 0.9053601340033501,
+      "lead_goes_to_first_polar_after12_h_p25_median_p75_given_polar_pm": [
+        1.7702777777777778,
+        2.4430555555555555,
+        3.3361111111111112
+      ],
+      "lead_goes_to_first_polar_after12_mean_h_given_polar_pm": 3.318699198273204,
+      "median_goes_first_hour_local": 10.666666666666666
+    },
+    {
+      "state": "MA",
+      "goes_alerts_before_12_local": 6989,
+      "false_alarm_rate_vs_polar_same_day": 0.02174846186865076,
+      "false_alarm_rate_vs_polar_after_12": 0.04106452997567611,
+      "share_alerts_with_polar_confirmation_after_12": 0.9589354700243239,
+      "lead_goes_to_first_polar_after12_h_p25_median_p75_given_polar_pm": [
+        1.85,
+        2.6,
+        3.956111111111111
+      ],
+      "lead_goes_to_first_polar_after12_mean_h_given_polar_pm": 4.29169485062502,
+      "median_goes_first_hour_local": 10.583333333333334
+    }
+  ],
+  "notes": [
+    "Datas locais UTC-3 como no manuscrito; timestamps originais UTC convertidos para local apenas na atribuicao do dia e hora local.",
+    "FIRMS preditor do manuscrito usa VIIRS S-NPP e MODIS C6.1; referencia INPE polar harmonizado inclui NPP-375, NOAA-20, MetOp-B/C e MODIS Terra/Aqua.",
+    "Compartilhamento de plataforma/instrumento nao significa algoritmo de deteccao identico: FIRMS C6.1/VNP14IMG e INPE processam com algoritmos proprios.",
+    "Deteccao de foco por satelite NAO e incendio confirmado em campo; antecipacao horaria e entre passagens/plataformas, nao previsao causal independente de ignicao."
+  ]
+}
